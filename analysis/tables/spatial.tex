@@ -1,0 +1,22 @@
+\begin{table}[H]
+\caption{Exploratory geographic SLX associations.\label{tab:spatial}}
+\centering\fontsize{8.6}{10.3}\selectfont
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\toprule
+Bandwidth (km) & Quantity & Estimate & SE & 95\% interval \\
+\midrule
+200 & Own disclosure & 0.0025 & 0.0205 & [-0.0405, 0.0455] \\
+200 & Neighbor disclosure & -0.0275 & 0.0495 & [-0.1315, 0.0765] \\
+200 & Combined association & -0.0250 & 0.0549 & [-0.1403, 0.0902] \\
+400 & Own disclosure & 0.0044 & 0.0224 & [-0.0427, 0.0514] \\
+400 & Neighbor disclosure & -0.0196 & 0.1050 & [-0.2401, 0.2010] \\
+400 & Combined association & -0.0152 & 0.1150 & [-0.2569, 0.2265] \\
+800 & Own disclosure & 0.0055 & 0.0283 & [-0.0540, 0.0651] \\
+800 & Neighbor disclosure & -0.0192 & 0.2500 & [-0.5443, 0.5060] \\
+800 & Combined association & -0.0136 & 0.2700 & [-0.5809, 0.5537] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\begin{adjustwidth}{0cm}{0cm}\footnotesize Each model has 133 observations, firm and year fixed effects, own controls and spatially lagged controls. Weights are row-normalized exponential distance weights with a zero diagonal; 400 km is the primary bandwidth. Combined association equals own plus neighbor coefficients; its interval includes their covariance. Geographic proximity does not establish a buyer--supplier relationship.\end{adjustwidth}
+\end{table}

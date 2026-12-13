@@ -1,0 +1,9 @@
+{
+  "description": "New prespecified transparent dictionary for disclosure measurement, not a reconstruction of the lost 76-word dictionary.",
+  "chinese_terms": ["数字化", "信息化", "人工智能", "机器学习", "深度学习", "神经网络", "云计算", "云平台", "大数据", "数据挖掘", "区块链", "物联网", "工业互联网", "数字孪生", "智能制造", "智能工厂", "智慧工厂", "智能仓储", "智能物流", "智能供应链"],
+  "latin_terms": ["ERP", "MES", "SCM", "PLM", "CRM"],
+  "latin_rule": "case-insensitive exact acronym with no Latin letter immediately before or after",
+  "overlap_rule": "Longest match takes precedence at each position; no double counting of overlapping occurrences",
+  "denominator": "Number of CJK Unified Ideographs in extracted full report body",
+  "broad_terms_excluded_in_robustness": ["数字化", "信息化"]
+}

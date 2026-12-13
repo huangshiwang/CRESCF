@@ -1,0 +1,6 @@
+Quantity,Estimate,95% interval
+Total association,0.0069,"[-0.0363, 0.0404]"
+Direct conditional association,0.0058,"[-0.0369, 0.0374]"
+Cash-cycle indirect,0.0025,"[-0.0034, 0.0108]"
+Partner-structure indirect,-0.0015,"[-0.0100, 0.0042]"
+Joint indirect,0.0010,"[-0.0102, 0.0116]"

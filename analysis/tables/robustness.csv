@@ -1,0 +1,9 @@
+Specification,N,Firms,Estimate,95% interval,p value
+Narrow dictionary,133,19,-0.0358,"[-0.0844, 0.0127]",0.138
+All 36 candidate firms,252,36,0.0104,"[-0.0237, 0.0444]",0.540
+Exclude later-cancelled reports,127,19,0.0079,"[-0.0340, 0.0498]",0.698
+Explicit historical province only,119,18,0.0065,"[-0.0370, 0.0501]",0.755
+Province-cluster inference,133,19,0.0062,"[-0.0419, 0.0543]",0.778
+Uncensored revenue growth,133,19,0.0238,"[-0.0690, 0.1165]",0.597
+Contraction indicator,133,19,0.0582,"[-0.1168, 0.2332]",0.494
+1st/99th percentile winsorization,133,19,0.0043,"[-0.0359, 0.0446]",0.824

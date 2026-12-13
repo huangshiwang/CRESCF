@@ -1,0 +1,325 @@
+% Complete manuscript; exhibit placeholders are expanded by build_manuscript.py.
+\documentclass[sustainability,article,submit,moreauthors]{Definitions/mdpi}
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+\datereceived{ }
+\daterevised{ }
+\dateaccepted{ }
+\datepublished{ }
+\usepackage{amsmath,amssymb,booktabs,multirow,adjustbox,graphicx,array}
+\setlength{\headheight}{20pt}
+\fancyfoot[R]{}
+\fancypagestyle{plain}{\renewcommand{\footrulewidth}{0.4pt}\fancyhead{\null\vspace{8pt}}\fancyfoot[L]{}\fancyfoot[R]{}}
+\Title{Digital Technology Disclosure and Operating Downside in China's Renewable Energy Supply Chain Firms: Evidence from Public Annual Reports}
+\Author{Shiwang Huang$^{1,2}$, Kaiyrbek Makulov$^{2,3,}$*}
+\AuthorNames{Shiwang Huang and Kaiyrbek Makulov}
+\address[1]{%
+$^{1}$ \quad Innovation and Development Research Center, Quanzhou Normal University, Quanzhou 362000, China; huang334@msu.edu (S.H.)\\
+$^{2}$ \quad Michigan State University, East Lansing 48824, United States; Makulov@msu.edu (K.M.)\\
+$^{3}$ \quad Department of Computer Science, Yessenov University, Aktau 130003, Kazakhstan}
+\corres{Correspondence: Makulov@msu.edu}
+\abstract{Digital technologies may support coordination in renewable energy supply chains, but corporate disclosures and financial outcomes provide indirect evidence of this process. We examine whether digital technology disclosure is associated with subsequent operating downside among Chinese listed photovoltaic and wind supply chain firms. Public annual reports, financial statements and the Peking University Digital Financial Inclusion Index are linked using a documented historical business screen. The primary panel contains 19 firms and 133 observations over 2018--2024. Digital disclosure is measured from a released 25-term dictionary in reports for fiscal year $t-2$, each disclosed before the outcome year. Operating downside is the negative part of annual log revenue growth. The firm and year fixed-effects estimate is 0.0062 per standard deviation of disclosure, with a 95\% confidence interval of $[-0.0362,0.0486]$ and a wild-cluster bootstrap $p$ value of 0.757. A common-sample multiple-pathway model does not establish nonzero indirect associations through the reversed cash cycle or partner diversification. Regional moderation, geographic exposure models and descriptive pandemic interactions also remain statistically uncertain. Alternative measurements and the broader candidate cohort do not establish a consistently positive association. Physical external-sales quantities in two firms illustrate why financial contraction and operational disruption must be distinguished. The results limit what can be inferred from disclosure intensity alone and provide a traceable basis for evaluating digital coordination with more direct operational measures.}
+\keyword{digital technology disclosure; operating downside; renewable energy; working capital; partner diversification; digital financial inclusion; public annual reports}
+\begin{document}
+
+\section{Introduction}\label{sec:introduction}
+
+Stable deliveries of renewable energy equipment are important for the energy transition, while financing requirements and interdependent production stages can make these supply chains vulnerable to disruption. The broader investment and deployment context is discussed in the World Energy Outlook~\cite{ref1}, and financing barriers remain relevant to low-carbon innovation~\cite{ref7}. At the firm level, the consequences of a disruption depend on the structure of the supply base and the capabilities available to mitigate it~\cite{ref9}. Whether digital technologies improve a firm's ability to withstand adverse conditions is therefore a practical question for photovoltaic and wind equipment suppliers as well as an empirical question about coordination.
+
+Information systems can reduce the costs of searching, monitoring and transmitting information~\cite{ref14}. These functions could help firms coordinate orders, inventories, payment schedules and counterparties. However, an annual report mentioning such systems does not establish that the systems are implemented effectively or that they prevent disruptions. Firms may describe intended investments, discuss sector trends or emphasize digitalization in response to operating pressure. A reliable empirical assessment must separate the content that is observed in the disclosure from the capability attributed to that content.
+
+The same distinction applies to the outcome. Supply chain resilience involves resistance, adaptation and recovery, and it extends beyond any single accounting ratio~\cite{ref29,ref30}. Reviews identify several dimensions and measurement approaches~\cite{ref31,ref34}; the viability perspective also emphasizes the survival of interconnected supply networks under exceptional conditions~\cite{ref20}. Annual revenue can reflect disruption-related consequences, but it also changes with product prices, demand, business scope and accounting consolidation. Hendricks and Singhal study operating performance in relation to identified supply chain glitches~\cite{HendricksSinghal2005}. Their setting illustrates the importance of observing the disruption itself when interpreting a financial outcome as its consequence.
+
+We study a narrower, directly reproducible question: is the intensity of digital technology disclosure associated with subsequent annual revenue contraction among listed renewable energy supply chain firms? We use a public-document measure of digital disclosure and the negative part of log revenue growth as a measure of operating downside. We then examine statistical pathways involving the cash conversion cycle and partner concentration, moderation by regional digital financial inclusion and geographic exposure to other firms' disclosures. These extensions preserve the coordination perspective while keeping the names of the variables aligned with what the records actually contain.
+
+The data combine a 36-firm candidate frame with a source-based review of business composition in fiscal year 2016. Nineteen firms have documented majority renewable energy business at that baseline and constitute the primary cohort. Public financial statements cover 2015--2024, and 324 full annual reports cover 2016--2024 across the candidate frame. The main analysis uses 133 observations from 2018--2024 after applying the exposure lag. We retain financially distressed firms, distinguish historical report versions from later revisions and make no statistical imputations. The larger candidate frame remains a separately reported sensitivity analysis.
+
+This design makes three contributions. First, it provides a traceable public-data assessment of an often-assumed link between digitalization and operating stability. The reported association changes as firm and time effects are introduced, making the distinction between descriptive correlations and conditional estimates empirically consequential. Second, the pathway analysis estimates both intermediate variables on one common sample and reconciles coefficient products with the total-minus-direct difference. Third, the regional and geographic analyses retain the covariance needed for valid conditional intervals and explicitly separate geographic proximity from observed supply relationships. These contributions concern measurement and evidence about coordination; they do not depend on obtaining a positive coefficient.
+
+\section{Coordination Perspective and Research Expectations}\label{sec:theory}
+
+\subsection{Digital disclosure and operating stability}
+
+Resources and the ability to reconfigure them are central to organizational adaptation~\cite{ref53,ref54}. In supply chains, visibility into orders, inventories and partner conditions can help firms adjust production and funding decisions before local problems spread. Collaboration and relational competencies may support this adjustment~\cite{ref37,ref64}. Digital systems could facilitate those functions by reducing delays in information exchange and supporting more consistent records across organizational boundaries.
+
+These arguments imply a positive association between effective digital coordination and the ability to avoid sales contraction. They do not imply that the frequency of digital terminology in a report must have the same association. Disclosure can be a noisy signal of capability, and the investments described can be costly or incomplete. Operating stability may also depend on flexibility and redundancy that are not visible in a keyword count~\cite{ref66}. We therefore examine the expectation that higher prior digital disclosure is associated with less severe subsequent operating downside, while allowing the observed coefficient to be positive, negative or statistically unresolved.
+
+\subsection{Working capital and partner structure}
+
+Financial supply chain management concerns the movement and availability of funds across firms~\cite{ref50,ref51}. Information integration could improve collection, inventory planning and the timing of payments. The cash conversion cycle describes the length of time for which operating funds remain committed, and it is established in working-capital research~\cite{Deloof2003}. We use its negative value, scaled by 365, to avoid the mathematical singularities created by reciprocal transformations. A shorter cycle is consistent with several financing improvements, but can also result from delaying payments to suppliers. The measure is consequently a cash-cycle position, not a validated measure of cooperative financing.
+
+Digital information exchange could also make it easier to coordinate a wider set of counterparties. A more dispersed customer or supplier portfolio may reduce dependence on one partner, yet concentration can support durable relationships and relationship-specific investment. The relational view emphasizes gains arising from cooperation rather than simply the number of partners~\cite{ref60}. Value co-creation concerns joint participation in creating value~\cite{ref41}; customer and supplier concentration do not directly measure that process. We therefore examine partner diversification as an observable structural characteristic and do not relabel it as value co-creation.
+
+The empirical expectation is that prior digital disclosure may be associated with intermediate changes in cash-cycle position and partner diversification, which in turn may be associated with operating downside. Neither the signs nor the existence of these paths are assumed from the variable definitions. Correlated organizational choices, demand conditions and bargaining power may generate the same patterns without a causal transmission mechanism.
+
+\subsection{Regional context and geographic association}
+
+The benefits of information systems may depend on complementary resources and the operating context, consistent with a contingent resource-based perspective~\cite{ref72}. Regional digital finance may affect the conditions under which firms and their partners make payments or access financial services. The Peking University Digital Financial Inclusion Index provides a documented regional measure of this context~\cite{GuoEtAl2020}. It does not measure the entire institutional environment or directly observe credit received by each firm. We examine whether the disclosure slope varies with this index without presuming that all changes in regional digital finance improve coordination.
+
+Nearby firms may face common infrastructure, labor markets and demand conditions. Their disclosures may also reflect shared industry narratives. Geographic exposure is therefore worth examining, but physical proximity alone cannot identify suppliers, customers or knowledge transfers. We use a spatially lagged explanatory-variable model to describe geographic associations, reserving supply-network spillover claims for settings with actual transactional links. Figure~\ref{fig:framework} summarizes the variables and their timing. Arrows denote candidate statistical associations.
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig01_framework.jpg}
+\caption{Coordination perspective linking disclosure, operating downside, candidate pathways, regional context and geographic exposure.\label{fig:framework}}
+\end{figure}
+
+\section{Data and Research Design}\label{sec:methods}
+
+\subsection{Public sources and sample construction}
+
+The candidate frame consists of Shanghai and Shenzhen listed firms in the photovoltaic equipment and wind equipment categories of a public financial-data provider, restricted to firms listed by 31 December 2016. The frame contains 36 firms. Because the retrieved classification can reflect later changes in business, we independently review each firm's 2016 annual report. A firm enters the primary cohort only when renewable energy business exceeds half of reported revenue, based on an explicit share or documented revenue arithmetic. Seven inclusions use arithmetic, including one conservative lower bound based on clearly described end uses. The released business-review file records the numerator, denominator or reported share, source passage, PDF page and report hash for each decision.
+
+This screen retains 19 firms, comprising 11 photovoltaic and eight wind supply chain firms, including materials suppliers and component manufacturers. Thirteen candidates have other principal activities or a documented nonrenewable majority, while four have mixed or insufficiently allocated end uses. Those 17 firms remain in the broader candidate-frame analysis. No firm is excluded because its financial status, outcome or estimated coefficient is unfavorable. The frame is nevertheless conditional on the provider's retrieval-time coverage and classifications. It is not a census of all firms historically active in these industries, and firms absent from that frame cannot be recovered by the business screen.
+
+Full Chinese annual reports for fiscal years 2016--2024 are obtained from CNINFO.\footnote{Public disclosure portal: \url{https://www.cninfo.com.cn/}. Retrieval was completed on 12 December 2026; report-level URLs, announcement identifiers, dates and SHA-256 hashes are released.} We retain the earliest historically public full report for each firm-year and distinguish summaries, translations and later revisions. All 324 candidate-frame reports are available and pass the full-document checks. Twenty originals were subsequently marked cancelled; their status and the later-version metadata are preserved, and a sensitivity analysis excludes affected exposure observations. Earliest disclosures avoid using later report wording as if it had been public at the original date.
+
+The public statement endpoint supplies balance sheets, income statements and cash-flow statements for 2015--2024, with 360 unique firm-year records in each table.\footnote{Eastmoney public financial-statement endpoint: \url{https://datacenter-web.eastmoney.com/api/data/v1/get}. Query parameters, raw responses, financial field names and hashes are included in the data archive.} Consolidated revenue is the observed \texttt{TOTAL\_OPERATE\_INCOME} field throughout the retrieved panel. Financial values are the provider's retrieved vintage and may incorporate restatements; they are not claimed to be an archive of unrevised historical releases. The extra financial year supplies the opening balances needed for cash-cycle calculations.
+
+Regional data come from the official province-level Digital Financial Inclusion Index release for 2011--2023.\footnote{Official release: \url{https://idf.pku.edu.cn/zsbz/bjdxszphjrzs/index.htm}. The downloaded workbook contains 403 province-year observations, with 31 provinces per year.} The one-year-lagged index covers all outcome years through 2024 without extrapolating a 2024 index. Province is taken from the corresponding historical annual-report address when possible, using a public city-to-province lookup. Explicit report provinces are resolved in 293 of 324 reports; unresolved cases use a flagged provider-profile province. Thirteen primary observations use that fallback for the lagged regional index. A sensitivity check requires explicit historical provinces for both relevant lags, leaving 119 observations from 18 firms.
+
+The analysis panel contains 19 firms observed in each of seven outcome years, 2018--2024, giving 133 observations. This balance follows observed coverage, not imputation. Two primary observations lack an unambiguous partner-diversification input, reducing all pathway equations to one common sample of 131 observations. Table~\ref{tab:sources} summarizes the sample flow. Data records are joined on stock code and fiscal year; unique-key checks and source timestamps are retained.
+
+\begin{table}[H]
+\caption{Data coverage and analysis samples.\label{tab:sources}}
+\centering\small
+\begin{tabularx}{\textwidth}{Xrr}
+\toprule
+Source or analysis stage & Firms & Records \\
+\midrule
+Candidate frame listed by the end of 2016 & 36 & 36 \\
+Full annual reports, fiscal years 2016--2024 & 36 & 324 \\
+Each financial-statement table, 2015--2024 & 36 & 360 \\
+Primary historical renewable-majority cohort & 19 & 19 \\
+Primary outcome panel, 2018--2024 & 19 & 133 \\
+Common complete-case pathway panel & 19 & 131 \\
+Broader candidate outcome panel, 2018--2024 & 36 & 252 \\
+Pandemic descriptive panel, 2016--2024 & 19 & 171 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Outcome and digital disclosure}
+
+Let $R_{it}$ denote positive consolidated revenue for firm $i$ in fiscal year $t$. We define annual growth $g_{it}$ and operating downside $Y_{it}$ as
+\begin{equation}
+g_{it}=\log R_{it}-\log R_{i,t-1},\qquad
+Y_{it}=\min\{0,g_{it}\}.\label{eq:outcome}
+\end{equation}
+Higher $Y$ means less annual contraction, with zero assigned to every noncontracting observation. The measure deliberately does not reward growth above zero. It is an operating-downside outcome rather than a composite resilience index or an indicator of a verified supply interruption. Separate sensitivity models use uncensored $g$ and an indicator equal to one when $g<0$. The latter reverses the direction of desirability.
+
+Text-based measures are used in research on enterprise digitalization and liquidity~\cite{LiuLiu2023,LiuZhuCheng2024}. Our operationalization uses a newly specified, fully released dictionary of 20 Chinese terms and five Latin acronyms. The Chinese terms cover digitalization, informatization, artificial intelligence, machine learning, deep learning, neural networks, cloud computing, cloud platforms, big data, data mining, blockchain, the Internet of Things, the industrial Internet, digital twins, intelligent manufacturing, intelligent factories, smart factories, intelligent warehousing, intelligent logistics and intelligent supply chains. The acronyms are ERP, MES, SCM, PLM and CRM. The literal Chinese strings and English glosses are supplied with the code; this is not a claim to reproduce another paper's dictionary.
+
+We normalize PDF text using Unicode NFKC, remove repeated running headers, footers and isolated page-number lines, and join whitespace between adjacent Chinese characters. Matches are literal, longest-first and nonoverlapping. Acronyms are case-insensitive and cannot adjoin other Latin letters. Each separate occurrence is counted once; repetitions in distinct passages remain occurrences. For $K_{is}$ dictionary matches and $L_{is}$ Chinese characters in the cleaned full report for fiscal year $s$, disclosure intensity is
+\begin{equation}
+D^{\mathrm{raw}}_{is}=\log\left(1+10{,}000\frac{K_{is}}{L_{is}}\right).\label{eq:disclosure}
+\end{equation}
+The denominator makes report length explicit but does not correct for all differences in reporting style. Whole reports include risk discussions and plans as well as descriptions of operations, so $D^{\mathrm{raw}}$ measures disclosure rather than verified implementation. A narrower dictionary removes the broad digitalization and informatization terms. We do not classify an absence of matches as evidence that a firm has no digital systems.
+
+For outcome year $t$, the main exposure comes from the report for fiscal year $t-2$ and must have been publicly disclosed before 1 January of $t$. This date check is satisfied for every included observation. We standardize this lagged disclosure using the mean 0.5469 and sample standard deviation 0.3513 in the primary 133-observation panel, obtaining $D_{i,t-2}$. The narrower measure is standardized separately. Retaining these scaling constants in the broader-cohort check keeps its coefficient on the primary exposure scale.
+
+\subsection{Intermediate variables, context and controls}
+
+The cash conversion cycle uses average opening and closing receivables, inventories and payables. Let $A^{r}$, $I$, $A^{p}$ and $C$ denote receivables, inventory, payables and positive operating cost. Bars denote the average of the current and preceding balance-sheet values. We define
+\begin{align}
+CCC_{is}&=365\left(\frac{\overline{A^{r}}_{is}}{R_{is}}+
+                 \frac{\overline I_{is}}{C_{is}}-
+                 \frac{\overline{A^{p}}_{is}}{C_{is}}\right),\\
+M^{C}_{is}&=-CCC_{is}/365.\label{eq:cashcycle}
+\end{align}
+This linear sign reversal has no reciprocal singularity. A higher value means a shorter cash cycle. It does not establish that buyers and suppliers have coordinated financing or that a short cycle benefits both sides of a transaction.
+
+For explicitly reported customer and supplier top-five concentration percentages, $CR5^C$ and $CR5^S$, partner diversification is
+\begin{equation}
+M^{P}_{is}=1-\frac{CR5^C_{is}+CR5^S_{is}}{200}.\label{eq:partners}
+\end{equation}
+The extraction procedure accepts only aggregate annual shares with labels agreeing on the party and denominator. Individual counterparties, related-party shares, half-year figures and approximate risk thresholds are rejected. Across the candidate reports, 321 customer and 321 supplier shares can be resolved. Unresolved values remain missing. Sixteen values from eight fixed report pairs have been compared with independent manual readings and agree after parser checks; this bounded check is not an estimate of general extraction accuracy. Concentration changes can reflect bargaining, demand or accounting scope, so $M^P$ describes the distribution of reported counterparties rather than collaborative quality.
+
+The contextual variable $F_{i,t-1}$ is the aggregate digital financial inclusion index in the firm's matched province and fiscal year $t-1$, standardized with primary-panel mean 369.3446 and standard deviation 55.2792. Controls $X_{i,t-2}$ are log total assets, total liabilities divided by assets, monetary funds divided by assets and log revenue, all measured in fiscal year $t-2$. These variables account for financial size and position without including the intermediate variables in the primary regression. The main analysis leaves observed values untrimmed; a separately reported sensitivity winsorizes the outcome and controls at the first and 99th percentiles.
+
+\subsection{Panel specification and statistical inference}
+
+The primary model is
+\begin{equation}
+Y_{it}=\alpha_i+\lambda_t+\beta D_{i,t-2}+\gamma'X_{i,t-2}+\varepsilon_{it},\label{eq:main}
+\end{equation}
+where $\alpha_i$ and $\lambda_t$ are firm and year fixed effects. Six specifications progressively distinguish the bivariate association, controls and time-invariant or common-time differences. The last replaces common time effects with sector-by-year effects while retaining firm effects. Every column uses the same 133 observations. Fixed effects address particular forms of observed-panel dependence, but do not remove time-varying omitted variables or establish exogenous technology adoption~\cite{ref77,ref78,ref95}.
+
+Standard errors are clustered by firm, with a finite-sample correction and $t$ inference using 18 cluster degrees of freedom~\cite{CameronMiller2015}. The primary coefficient also receives a restricted Rademacher wild-cluster bootstrap test using 999 draws and seed 4728493~\cite{CameronGelbachMiller2008}. The regional model is checked using the 10 baseline-province clusters; its restricted wild-bootstrap test enumerates all $2^{10}=1024$ sign assignments. The small number of clusters is made explicit rather than treating 133 observations as independent firms.
+
+\subsection{Common-sample statistical pathways}
+
+For $k\in\{C,P\}$, the two intermediate equations and the joint outcome equation are
+\begin{align}
+M^k_{i,t-1}&=\alpha_i^k+\lambda_t^k+a_kD_{i,t-2}+\eta_k'X_{i,t-2}+u^k_{it},\\
+Y_{it}&=\alpha_i^Y+\lambda_t^Y+c'D_{i,t-2}+b_CM^C_{i,t-1}+b_PM^P_{i,t-1}
+          +\eta_Y'X_{i,t-2}+v_{it}.\label{eq:pathways}
+\end{align}
+The reduced outcome equation estimates total coefficient $c$ with the same observations, controls and fixed effects. For these linear models, the identity
+\begin{equation}
+c-c'=a_Cb_C+a_Pb_P\label{eq:identity}
+\end{equation}
+must hold up to numerical precision. We check it for the fitted sample and every bootstrap resample. The common sample contains 131 observations; all 999 firm-cluster resamples retain whole firm histories, and repeated firms are given separate fixed-effect identifiers. Percentile intervals are reported for each product, their sum and the total and direct coefficients, following the multiple-pathway resampling approach~\cite{ref81}. The separate single-intermediate equations are also released.
+
+An insignificant total association does not by itself rule out an indirect association~\cite{ref80}. Nonetheless, causal mediation requires stronger identification conditions than temporal ordering and a coefficient identity~\cite{ImaiKeeleTingley2010}. We interpret the products as statistical pathway associations. We do not report mediated percentages when an uncertain total coefficient makes those ratios unstable.
+
+\subsection{Context, group differences and geographic exposure}
+
+The contextual model adds $F_{i,t-1}$ and $D_{i,t-2}F_{i,t-1}$ to Equation~\ref{eq:main}. At standardized context $f$, the disclosure slope and its variance are
+\begin{align}
+m(f)&=\widehat\beta_D+f\widehat\beta_{DF},\\
+\widehat{\mathrm{Var}}[m(f)]&=\widehat{\mathrm{Var}}(\widehat\beta_D)
+  +f^2\widehat{\mathrm{Var}}(\widehat\beta_{DF})
+  +2f\widehat{\mathrm{Cov}}(\widehat\beta_D,\widehat\beta_{DF}).\label{eq:margin}
+\end{align}
+We plot pointwise intervals over the observed index range and show both firm- and province-cluster inference. These are not simultaneous confidence bands. Group contrasts are estimated with pooled interactions for wind versus photovoltaic firms and large versus small firms. Size membership is fixed using the primary cohort's 2016 asset median. We report raw $p$ values and a Holm adjustment across the two exploratory group contrasts; no conclusion is based on comparing significance stars from separate samples.
+
+Geographic associations are estimated with the SLX approach~\cite{HalleckVegaElhorst2015}:
+\begin{equation}
+Y_t=\alpha+\lambda_t\boldsymbol{1}+\beta D_{t-2}+\theta W_tD_{t-2}
+       +X_{t-2}\gamma+W_tX_{t-2}\delta+e_t.\label{eq:slx}
+\end{equation}
+Here $\alpha$ contains firm effects and $W_t$ is formed from the province centers associated with exposure-year addresses.\footnote{Public province boundaries and administrative centers: \url{https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json}. Retrieved source files and city lookups are retained with the scripts.} If $d_{ij,t}$ is great-circle distance in kilometers, off-diagonal raw weights are $\exp(-d_{ij,t}/h)$, diagonal weights are zero and each row is divided by its sum. The primary bandwidth is $h=400$ km, with 200 and 800 km checks. Firms in the same province have $d=0$, so their off-diagonal raw weight is one; no arbitrary positive distance is assigned. Every row has eligible neighbors under this kernel. Annual matrices and their firm ordering are released.
+
+The model includes spatial lags of all four controls and has no endogenous spatial lag of the outcome. The own coefficient $\beta$, neighbor coefficient $\theta$ and sum $\beta+\theta$ describe associations. The variance of the sum retains their covariance. There is no spatial feedback multiplier in this specification, and the sum is not interpreted as a supply-network causal effect.
+
+\subsection{Pandemic trajectories and physical quantities}
+
+We examine pandemic-era revenue patterns using a separate 171-observation panel for the same 19 firms over 2016--2024. Disclosure from fiscal year 2018, publicly released before 2020, is standardized once across firms and interacted with year indicators in a log-revenue model with firm and year effects. Fiscal year 2019 is the reference. This describes whether trajectories differ by prior disclosure; the common pandemic is not a randomized treatment, and the earlier observations precede measurement of the 2018 exposure. We report all year interactions and joint tests rather than treating nonsignificant pre-period differences as proof of parallel trends.
+
+To assess the interpretation of the financial outcome, we additionally inspect external sales measured in rated MW for comparable products in LONGi and Goldwind over 2019--2022. Product, unit, external-sales definition and footnotes are retained. The cases were chosen for an independently documented physical measure, not as a representative validation sample. The distinction between financial results and capability measures is also consistent with multidimensional resilience assessment and survey-based scale development~\cite{ref45,ref73}.
+
+\section{Results}\label{sec:results}
+
+\subsection{Distributions and primary panel estimates}
+
+There are 42 contracting firm-years among the 133 primary observations, or 31.6\%. The mean operating-downside value is $-0.0777$, with standard deviation 0.1708; the remaining 91 observations have zero downside by construction. Table~\ref{tab:descriptives} also reports the intermediate variables and controls. Partner diversification is observed for 131 observations, whereas all variables in the primary regression are complete. Figure~\ref{fig:profiles} shows variation in disclosure over report years and in the annual incidence of contraction. These descriptive series do not hold firm composition, prices or other conditions constant beyond the fixed cohort. Panel (a) covers reports for fiscal years 2016--2024; later reports are descriptive and do not serve as exposures for earlier outcomes.
+
+@@TABLE_descriptives@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig02_profiles.jpg}
+\caption{Annual profiles: (a) report disclosure intensity and (b) firm years with sales contraction.\label{fig:profiles}}
+\end{figure}
+
+The bivariate disclosure coefficient is $-0.0302$ ($p=0.018$), but its magnitude and precision change as controls and fixed effects are introduced. With both firm and year effects, the primary coefficient is 0.0062, with a firm-clustered standard error of 0.0202, $p=0.763$ and a 95\% interval of $[-0.0362,0.0486]$. The restricted wild-cluster bootstrap gives $p=0.757$. Thus, the observed negative bivariate association does not persist as a statistically precise conditional association; nor does the positive primary point estimate establish an operating benefit.
+
+The sector-by-year specification gives 0.0085, with a 95\% interval of $[-0.0318,0.0488]$. All six specifications appear in Table~\ref{tab:main_models} and Figure~\ref{fig:main}. Because the main outcome is a clipped log-growth measure, 0.0062 is not a percentage reduction in the probability of disruption. Its interval remains compatible with both adverse and beneficial conditional associations of substantive size. The estimates do not establish equivalence to zero.
+
+@@TABLE_main_models@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig03_main_models.jpg}
+\caption{Digital disclosure coefficients and 95\% confidence intervals across six panel specifications.\label{fig:main}}
+\end{figure}
+
+\subsection{Common-sample pathway estimates}
+
+The total disclosure coefficient on the common 131-observation sample is 0.006859, compared with 0.005824 after including both intermediate variables. The first-stage disclosure coefficients are $-0.0165$ for the reversed cash cycle ($p=0.427$) and 0.0148 for partner diversification ($p=0.268$). In the joint outcome equation, the cash-cycle and partner coefficients are $-0.1525$ ($p=0.100$) and $-0.0998$ ($p=0.595$), respectively. These values are shown in Table~\ref{tab:pathway_equations}; a shorter observed cash cycle is therefore not estimated to have the simple positive conditional relationship that a financing-coordination interpretation would presume.
+
+@@TABLE_pathway_equations@@
+
+The coefficient products are 0.002517 for the cash-cycle path and $-0.001482$ for the partner path, summing to 0.001035. The difference between this sum and the total-minus-direct coefficient is below $10^{-15}$. Bootstrap intervals for both products and their sum include zero (Table~\ref{tab:pathways}; Figure~\ref{fig:pathways}). The cash-cycle interval is $[-0.0034,0.0108]$, and the partner interval is $[-0.0100,0.0042]$. These results neither identify independent causal contributions nor establish the expected positive coordination channels. The separate-path fits are retained in the replication outputs so that their interpretation is not substituted for the simultaneous decomposition.
+
+@@TABLE_pathways@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig04_pathways.jpg}
+\caption{Joint pathway decomposition with 95\% bootstrap intervals.\label{fig:pathways}}
+\end{figure}
+
+\subsection{Regional moderation and group contrasts}
+
+The interaction between digital disclosure and regional digital financial inclusion is $-0.0075$. Its firm-clustered 95\% interval is $[-0.0372,0.0222]$ ($p=0.601$), while province clustering gives $[-0.0518,0.0368]$ ($p=0.710$). Exact province sign enumeration gives a wild-bootstrap $p$ value of 0.701. Figure~\ref{fig:margins} plots the conditional slope across the observed lagged index range, approximately 248.69--473.83. Both pointwise intervals include zero throughout that range. The horizontal axis displays the raw index, while regression interactions use its standardized value. A positive amplification claim is therefore not supported by these estimates.
+
+The wind-versus-photovoltaic slope difference is 0.0372 ($p=0.249$). The large-versus-small difference, based on fixed 2016 size groups, is $-0.0868$ with nominal $p=0.045$. Its Holm-adjusted $p$ value across the two group contrasts is 0.091. Table~\ref{tab:context_groups} retains both values: the size result is a nominal exploratory difference, rather than a familywise 5\% finding. We do not interpret the lack of a sector difference as proof that both sectors have identical slopes.
+
+@@TABLE_context_groups@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=.94\textwidth]{figures/fig05_marginal_effects.jpg}
+\caption{Conditional disclosure slopes with 95\% intervals across the observed regional digital finance range.\label{fig:margins}}
+\end{figure}
+
+\subsection{Measurement and specification checks}
+
+Table~\ref{tab:robustness} reports every planned sensitivity. Removing the two broad dictionary terms gives a coefficient of $-0.0358$, with a 95\% interval of $[-0.0844,0.0127]$. The sign change indicates that the disclosure measurement matters, even though this interval also includes zero. The full 36-firm candidate panel gives 0.0104 with interval $[-0.0237,0.0444]$. Because that broader panel includes firms with different historical business composition, it addresses frame sensitivity rather than expanding the primary population without qualification.
+
+Excluding later-cancelled exposure reports leaves 127 observations and gives 0.0079. Requiring explicit historical provinces leaves 119 observations from 18 firms and gives 0.0065. Province-cluster inference for the primary model also retains a wide interval. Neither restriction turns the primary estimate into a statistically precise positive association.
+
+Using uncensored log revenue growth gives 0.0238 with interval $[-0.0690,0.1165]$. The contraction-indicator model gives 0.0582 with interval $[-0.1168,0.2332]$; a positive coefficient here indicates more frequent contraction, unlike a positive coefficient for the main downside outcome. The winsorized specification gives 0.0043. These checks consistently retain substantial uncertainty, but their point estimates should not be described as uniformly beneficial.
+
+@@TABLE_robustness@@
+
+\subsection{Geographic associations}
+
+At the primary 400 km bandwidth, the own disclosure coefficient is 0.0044 with a 95\% interval of $[-0.0427,0.0514]$. The neighbor coefficient is $-0.0196$, with interval $[-0.2401,0.2010]$. Their sum is $-0.0152$, and its covariance-aware interval is $[-0.2569,0.2265]$. Table~\ref{tab:spatial} and Figure~\ref{fig:spatial} show the corresponding 200 and 800 km estimates. Neighbor and combined intervals become especially wide at the larger bandwidth. All panels use the same horizontal scale.
+
+The estimates do not establish positive geographic externalities. The neighbor term also contains the characteristics of firms sharing broad regional conditions; it does not identify a response transmitted through an observed customer or supplier. The matrix construction avoids an artificial 50 km within-province distance and has no empty neighbor rows, but those engineering properties do not turn geographic proximity into a supply network.
+
+@@TABLE_spatial@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig06_spatial.jpg}
+\caption{Geographic SLX estimates: (a) 200 km, (b) 400 km and (c) 800 km bandwidths.\label{fig:spatial}}
+\end{figure}
+
+\subsection{Pandemic patterns and operational comparisons}
+
+Figure~\ref{fig:pandemic} presents indexed revenue trajectories and continuous interactions with the 2018 disclosure measure. Panel (a) averages firm revenue indices within the fixed 2018 disclosure groups. The high- and low-disclosure grouping in panel (a) is for display only; the model in panel (b) uses the continuous standardized exposure. The 2020 interaction relative to 2019 is $-0.1087$, with interval $[-0.2495,0.0320]$. The 2021 estimate is $-0.1348$, with interval $[-0.3711,0.1016]$, and all other individual intervals also include zero. The joint test for 2020--2024 gives $F(5,18)=1.102$ and $p=0.393$. The joint test for 2016--2018 gives $p=0.348$, which does not establish parallel trends or validate a disruption-recovery construct. The data do not provide a precise differential pandemic trajectory associated with prior disclosure.
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig07_pandemic.jpg}
+\caption{Descriptive pandemic comparisons: (a) indexed revenue trajectories and (b) continuous disclosure interactions.\label{fig:pandemic}}
+\end{figure}
+
+The physical measures provide a different perspective (Table~\ref{tab:physical_cases}; Figure~\ref{fig:cases}). LONGi's external module sales, measured in rated MW, rise from 7394.47 MW in 2019 to 46,083.30 MW in 2022. Goldwind's external turbine sales, also measured in rated MW, rise in 2020, fall from 12,931.66 MW to 10,683.22 MW in 2021 and rebound to 13,870.64 MW in 2022. However, Goldwind's consolidated revenue falls from RMB 50.901 billion in 2021 to RMB 46.437 billion in 2022 while its physical external sales increase. The revenue and quantity measures therefore do not move together in every year.
+
+Product prices, mix and business scope can separate these measures, and the two-company comparison does not isolate those explanations. LONGi also reports that its 2022 sales include entrusted processing, so exact scope comparability is qualified. We retain the quantities and footnotes rather than treating revenue contraction as direct evidence of an interruption or using the two cases to validate the entire panel measure. The two panels use different vertical scales, and the MW totals are not pooled across products.
+
+@@TABLE_physical_cases@@
+
+\begin{figure}[H]
+\centering\includegraphics[width=\textwidth]{figures/fig08_operational_cases.jpg}
+\caption{Revenue and external sales indexed to 2019: (a) LONGi modules and (b) Goldwind turbines.\label{fig:cases}}
+\end{figure}
+
+\section{Discussion}\label{sec:discussion}
+
+The primary model does not establish a positive association between disclosure intensity and subsequent operating downside. The negative bivariate coefficient becomes imprecise after controls and fixed effects, while the primary positive point estimate remains compatible with both signs. This pattern is consistent with substantial differences between firms and over time influencing the raw correlation. It does not demonstrate which omitted process explains that change, and it does not imply that implemented digital coordination lacks value.
+
+The pathway results clarify the limits of financial and structural proxies. A shorter cash cycle can arise from faster collection, lower inventories or longer supplier payment periods. These changes have different implications for relationships and resilience. Likewise, a more dispersed counterpart portfolio can reduce concentration risk while weakening some relationship-specific advantages. Neither variable alone measures cooperative financing or co-created value. Their uncertain coefficient products suggest that the expected channels are not established in this panel, rather than that all possible coordination mechanisms are absent.
+
+Regional digital finance and geographic exposure add context without resolving these measurement limits. The conditional disclosure slope is imprecise throughout the observed regional range. Geographic coefficients do not establish positive externalities, and common regional conditions remain a plausible source of dependence. The pandemic and physical-quantity checks further show why routine financial statements cannot by themselves distinguish resistance, recovery and unrelated changes in sales. These findings support keeping the coordination theory conceptually separate from the evidence available in a public corporate panel.
+
+For managers, the analysis gives no estimated guarantee that increasing digital disclosures will stabilize revenue. A useful evaluation would connect specific information systems to orders fulfilled, delivery delays, inventory availability, supplier payment terms and product-level quantities. Such records would make it possible to examine whether improved visibility corresponds to operating changes, rather than whether a narrative becomes more digitally oriented. For policymakers, the regional results do not establish that financial digitalization amplifies firm-level benefits. Investment decisions should therefore rely on operational evidence beyond the conditional associations estimated here.
+
+Several limits define the scope of the findings. The historical business screen improves the match between the cohort and the renewable supply chain question, but it does not remove retrieval-frame selection or survivorship. Nineteen firms and 10 baseline provinces provide limited independent variation for inference. The text measure covers disclosed terminology, and operating downside covers nominal consolidated sales rather than verified disruption. Retrieved financial values can include restatements, while report text retains its earliest disclosed version. Some province matches require a flagged fallback, and the sensitivity excludes those observations without resolving all location uncertainty. Finally, firm and year effects do not rule out reverse causality, time-varying managerial choices or common shocks. No credible exclusion restriction or exogenous adoption design is available in these records, so instrumental-variable or dynamic-panel claims are not attached to the estimates.
+
+\section{Conclusions}\label{sec:conclusion}
+
+Using public corporate records, we examine digital technology disclosure, operating downside and candidate coordination pathways in 19 Chinese renewable energy supply chain firms over 2018--2024. The primary disclosure coefficient is 0.0062 with a 95\% interval of $[-0.0362,0.0486]$. The common-sample cash-cycle and partner-diversification paths, regional interaction and geographic exposure estimates also remain statistically uncertain. The nominal size-group contrast does not meet a 5\% threshold after adjustment across the two group tests.
+
+These findings do not establish the expected positive coordination association, and their uncertainty should not be converted into a claim of no technology effect. The principal implication is that digitally oriented annual-report language, financial cash-cycle position and partner dispersion require careful interpretation when studying supply chain resilience. The released source manifest, extraction rules, derived panel, estimation code and covariance-aware exhibits provide a basis for further work using direct implementation and disruption records.
+
+\supplementary{The accompanying data and code archive contains the candidate cohort and historical business review; the literal 25-term dictionary; report identifiers, dates, URLs and hashes; derived text and partner features; financial and regional source records; analysis panels; all estimated specifications and bootstrap draws; spatial matrices with firm orderings; physical-quantity source notes; and reproduction scripts. Full third-party annual-report PDFs remain available through the source URLs and are not redistributed in the compact archive.}
+\authorcontributions{Conceptualization, S.H.; methodology, K.M.; software, S.H.; validation, K.M.; formal analysis, S.H.; investigation, S.H.; resources, K.M.; data curation, S.H.; writing, original draft, S.H.; writing, review and editing, K.M.; visualization, S.H.; supervision, K.M.; project administration, S.H.; funding acquisition, S.H. All authors have read and agreed to the published version of the manuscript.}
+\funding{This research was funded by the Overseas Research and Further Education Program for Young and Middle-aged Backbone Teachers from Universities in Fujian Province, the Fujian Provincial High-level Talent and Young Excellent Talent Cultivation Funding Project, and the High-level Talent Scientific Research Funding Project of Quanzhou Normal University (Grant No.\ H20011).}
+\institutionalreview{Not applicable. The study uses public corporate disclosures and aggregated regional indicators and does not involve human participants.}
+\informedconsent{Not applicable.}
+\dataavailability{The derived data, source manifests and computational materials are supplied in the accompanying replication archive. Public annual reports are retrievable from CNINFO using the released report-level URLs and hashes. Public financial-statement queries and the official Peking University regional-index source are documented in the archive. Third-party source terms continue to apply. No repository accession or persistent identifier is claimed.}
+\acknowledgments{Computational assistance was used to organize public documents, draft extraction and analysis code, and edit language. The numerical statements are linked to the released scripts and saved outputs.}
+\conflictsofinterest{The authors declare no conflicts of interest.}
+
+\reftitle{References}
+\begin{thebibliography}{99}
+@@BIBLIOGRAPHY@@
+\end{thebibliography}
+\PublishersNote{}
+\end{document}

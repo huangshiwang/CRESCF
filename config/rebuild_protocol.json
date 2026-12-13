@@ -1,0 +1,114 @@
+{
+  "version": "public-rebuild-2-pre-estimation-business-audit",
+  "locked_date": "2026-12-12",
+  "authorization": "The author reported the original data lost and authorized a rebuild using public real data, without CSMAR or Wind access.",
+  "aim": "Rebuild a traceable observational study of digital technology disclosure, working capital, partner structure and operating resilience; do not reproduce the old manuscript's estimates or significance by construction.",
+  "population": "Public candidate cohort: 36 retrospective Shanghai/Shenzhen PV/wind-equipment issuers listed by 2016. Primary analysis is restricted to issuers with independently documented majority renewable-energy business in FY2016, based on source annual-report revenue composition. Mixed/unclear classifications are excluded from this primary cohort, never assigned by current company name. The 36-candidate panel is a prespecified broader-cohort sensitivity. This remains a current-classification/survivor-conditioned frame, not a full historical census.",
+  "cohort_file": "work/public_probe/selected_firms.json",
+  "reports": {
+    "fiscal_years": [
+      2016,
+      2024
+    ],
+    "version": "earliest full Chinese annual report for each fiscal year",
+    "missing": "record unavailability; no fabricated reports or text"
+  },
+  "financials": {
+    "years": [
+      2015,
+      2024
+    ],
+    "source": "Eastmoney public financial-statement endpoints",
+    "vintage": "as retrieved, retaining report and notice dates; historical restatements may differ from original annual reports"
+  },
+  "primary_outcome": {
+    "name": "downside_sales_growth",
+    "definition": "min(0, log(revenue_t/revenue_t_minus_1)); higher values indicate less annual sales contraction, with zero for no contraction",
+    "interpretation": "Firm operating-downside proxy, not directly observed supply-chain disruption or system-wide resilience"
+  },
+  "alternative_outcomes": [
+    "log revenue growth",
+    "indicator of annual revenue contraction"
+  ],
+  "digital_exposure": {
+    "name": "DTD",
+    "definition": "log(1+10000*nonoverlapping dictionary matches/number of Chinese characters)",
+    "dictionary_file": "work/digital_dictionary.json",
+    "timing": "Fiscal t-2 report must have disclosure_date earlier than January 1 of outcome year t; baseline outcomes 2018-2024",
+    "interpretation": "Disclosure intensity, not proven technology implementation",
+    "robustness": "Exclude the broad words digitalization and informatization from the dictionary"
+  },
+  "controls": {
+    "lag": 2,
+    "variables": [
+      "log total assets",
+      "total liabilities / total assets",
+      "cash / total assets",
+      "log revenue"
+    ]
+  },
+  "primary_model": "OLS with firm and year fixed effects, common complete-case sample and firm-clustered standard errors; report every prespecified model regardless of sign or significance",
+  "main_table_columns": [
+    "bivariate",
+    "pooled with controls",
+    "firm FE with controls",
+    "year FE with controls",
+    "firm and year FE with controls",
+    "firm FE and sector-by-year FE with controls"
+  ],
+  "missingness": "No primary imputation. Publish variable-specific missingness and sample flow. Do not create a balanced panel by imputation.",
+  "mechanisms": {
+    "timing": "DTD_(t-2), mediator_(t-1), outcome_t; controls at t-2",
+    "working_capital": "negative cash conversion cycle / 365, using average receivables, inventories and payables; this measures working-capital efficiency, not an independently validated financing-coordination index",
+    "partner_structure": "1 - (customer_CR5 + supplier_CR5)/2, from explicit annual-report percentages; this measures partner diversification, not measured value co-creation",
+    "model": "Separate and simultaneous linear statistical pathway models on explicit common complete-case samples; verify total-minus-direct equals sum of coefficient products to numerical precision",
+    "uncertainty": "999 firm-cluster bootstrap replications, fixed seed 4728493; no causal mediation claim"
+  },
+  "context": {
+    "measure": "Official PKU province-level Digital Financial Inclusion Index",
+    "years_available": [
+      2011,
+      2023
+    ],
+    "model_lag": 1,
+    "interpretation": "Digital financial context, not the NERI institutional environment",
+    "moderation": "DTD interaction with standardized lagged index; retain full coefficient covariance for pointwise intervals; province-cluster sensitivity"
+  },
+  "spatial": {
+    "model": "Exploratory SLX model, no endogenous spatial lag of the outcome",
+    "locations": "Province reported in the corresponding historical annual report, using publicly documented province/city names; any unresolved profile-based fallback is explicitly flagged and excluded in a sensitivity check.",
+    "kernel": "row-normalized exp(-province-capital distance/400km), zero diagonal; same-province distances are zero, not an arbitrary positive assigned distance",
+    "sensitivity_bandwidth_km": [
+      200,
+      800
+    ],
+    "interpretation": "Geographic associations, not observed buyer-supplier effects"
+  },
+  "heterogeneity": [
+    "fixed PV versus wind classification",
+    "baseline firm-size groups fixed from 2016, estimated with pooled interactions"
+  ],
+  "pandemic_checks": "Descriptive firm sales trajectories and interactions with the 2018 report exposure published before 2020; do not call the common pandemic shock a randomized treatment or claim causal DID identification",
+  "physical_measurement_check": "Attempt independently documented production/sales volumes for explicitly comparable products; retain source pages, units and footnotes; mark unavailable or noncomparable values as missing",
+  "outliers": "No outcome-dependent exclusions. Main results untrimmed; one prespecified 1/99 percentile sensitivity only, reported alongside the main model.",
+  "validation": [
+    "unique firm-year keys",
+    "financial/report identifiers and timestamps retained",
+    "report disclosure precedes outcome year",
+    "CR5 percentages between 0 and 100",
+    "source manifests and hashes",
+    "mediation identity",
+    "marginal-effect covariance",
+    "spatial direct plus indirect equals total",
+    "all tables and plots generated from a single saved result object"
+  ],
+  "disallowed": [
+    "synthetic observations presented as real",
+    "matching original printed coefficients",
+    "significance-based sample or variable selection",
+    "filling the unavailable 2024 PKU index by extrapolation",
+    "claiming lost source data or analyses have been recovered"
+  ],
+  "primary_cohort_file": "data/derived/baseline_business_review.csv",
+  "pre_estimation_amendment": "Before any regressions or outcome associations, independent FY2016 source review identified firms whose then-principal business was land development, software, glass or other activities. Restrict the primary target population by documented >50% renewable revenue and preserve the full candidate cohort as sensitivity. This amendment repairs historical population validity, not a significance-based choice; candidate corpus and prior protocol are preserved."
+}
