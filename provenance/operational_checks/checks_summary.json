@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-12-12T02:21:22.284663+00:00",
+  "operational_rows": 8,
+  "operational_csv": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\derived\\operational_case_checks.csv",
+  "cr5_pairs": 8,
+  "parser_snapshot_sha256": "cd18ea7a536f9b7136389deacfffa41238c5b1f65a5a95f27606fe7ce8421275",
+  "cr5_matches": 15,
+  "cr5_discrepancies": [
+    {
+      "code": "603218",
+      "year": 2024,
+      "source_customer_cr5_pct": 53.16,
+      "source_supplier_cr5_pct": 32.94,
+      "customer_pdf_page": 18,
+      "supplier_pdf_page": 18,
+      "report_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223390701.PDF",
+      "report_sha256": "d98e59aa753e1302c4f14f232ec387f86bf366d40a17766492cbdf3b0ec3079b",
+      "customer_source_excerpt": "前五名客户销售额249,644.06万元，占年度销售总额53.16%；其中前五名客户销售额中关联方销售额0万元，占年度销售总额0。报告期内向单个客户的销售比例超过总额的50%、前5名客户中存在新增客户的或严重依赖于少数客户的情形□适用√不适",
+      "parser_customer_cr5_pct": "",
+      "parser_customer_status": "ambiguous",
+      "customer_comparison": "missing_but_source_resolvable",
+      "supplier_source_excerpt": "前五名供应商采购额99,399.02万元，占年度采购总额32.94%；其中前五名供应商采购额中关联方采购额0万元，占年度采购总额0。报告期内向单个供应商的采购比例超过总额的50%、前5名供应商中存在新增供应商的或严重依赖于少数供应商的情形□",
+      "parser_supplier_cr5_pct": "32.94",
+      "parser_supplier_status": "unique_labelled_value",
+      "supplier_comparison": "match",
+      "note": "Initial parser snapshot had customer CR5 missing as ambiguous. The annual CR5 is explicitly 53.16% on p18; the p27 approximate half-year share near 50% and the single-customer 50% threshold are different quantities."
+    }
+  ],
+  "raw_source_manifest_unchanged": true,
+  "root_parser_outputs_unchanged": true,
+  "scope": "Two-company illustrative measurement check and eight fixed CR5 source checks; no regressions or representative validation."
+}

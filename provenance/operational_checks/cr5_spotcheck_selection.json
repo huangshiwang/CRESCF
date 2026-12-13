@@ -1,0 +1,38 @@
+{
+  "chosen_utc": "2026-12-12T02:16:45.908082+00:00",
+  "selection_rule": "Fixed before reading report_features.csv; four PV/four wind and four SZ/four SH firms across seven fiscal years; no numerical-result selection.",
+  "pairs": [
+    [
+      "002056",
+      2018
+    ],
+    [
+      "300118",
+      2022
+    ],
+    [
+      "600438",
+      2021
+    ],
+    [
+      "601012",
+      2019
+    ],
+    [
+      "002202",
+      2020
+    ],
+    [
+      "300443",
+      2019
+    ],
+    [
+      "601218",
+      2017
+    ],
+    [
+      "603218",
+      2024
+    ]
+  ]
+}

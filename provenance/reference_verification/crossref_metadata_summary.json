@@ -1,0 +1,1900 @@
+[
+  {
+    "key": "ref7",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.rser.2017.04.007",
+    "DOI": "10.1016/j.rser.2017.04.007",
+    "title": [
+      "Mobilizing private finance for low-carbon innovation – A systematic review of barriers and solutions"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Friedemann",
+        "family": "Polzin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          9
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Renewable and Sustainable Energy Reviews"
+    ],
+    "volume": "77",
+    "issue": null,
+    "page": "525-535",
+    "publisher": "Elsevier BV",
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1364032117305099"
+      }
+    }
+  },
+  {
+    "key": "ref9",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fj.1540-5915.2007.00151.x",
+    "DOI": "10.1111/j.1540-5915.2007.00151.x",
+    "title": [
+      "The Severity of Supply Chain Disruptions: Design Characteristics and Mitigation Capabilities"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Christopher W.",
+        "family": "Craighead",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jennifer",
+        "family": "Blackhurst",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Johnny",
+        "family": "Rungtusanatham",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Robert B.",
+        "family": "Handfield",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2007,
+          2
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2007,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Decision Sciences"
+    ],
+    "volume": "38",
+    "issue": "1",
+    "page": "131-156",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-5915.2007.00151.x"
+      }
+    }
+  },
+  {
+    "key": "ref14",
+    "evidence_url": "https://api.crossref.org/works/10.1257%2Fjel.20171452",
+    "DOI": "10.1257/jel.20171452",
+    "title": [
+      "Digital Economics"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Avi",
+        "family": "Goldfarb",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Toronto and NBER."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Catherine",
+        "family": "Tucker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Massachusetts Institute of Technology Sloan School of Management and NBER."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          3,
+          1
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          3,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Economic Literature"
+    ],
+    "volume": "57",
+    "issue": "1",
+    "page": "3-43",
+    "publisher": "American Economic Association",
+    "resource": {
+      "primary": {
+        "URL": "https://pubs.aeaweb.org/doi/10.1257/jel.20171452"
+      }
+    }
+  },
+  {
+    "key": "ref20",
+    "evidence_url": "https://api.crossref.org/works/10.1080%2F00207543.2020.1750727",
+    "DOI": "10.1080/00207543.2020.1750727",
+    "title": [
+      "Viability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4932-9627",
+        "authenticated-orcid": false,
+        "given": "Dmitry",
+        "family": "Ivanov",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Berlin School of Economics and Law, Supply Chain and Operations Management, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0527-4716",
+        "authenticated-orcid": false,
+        "given": "Alexandre",
+        "family": "Dolgui",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "IMT Atlantique, LS2N - CNRS, Nantes, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          15
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          18
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Production Research"
+    ],
+    "volume": "58",
+    "issue": "10",
+    "page": "2904-2915",
+    "publisher": "Informa UK Limited",
+    "resource": {
+      "primary": {
+        "URL": "https://www.tandfonline.com/doi/full/10.1080/00207543.2020.1750727"
+      }
+    }
+  },
+  {
+    "key": "ref29",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2F09574090410700275",
+    "DOI": "10.1108/09574090410700275",
+    "title": [
+      "Building the Resilient Supply Chain"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Christopher",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Helen",
+        "family": "Peck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          7,
+          1
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2004,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "The International Journal of Logistics Management"
+    ],
+    "volume": "15",
+    "issue": "2",
+    "page": "1-14",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/ijlm/article/15/2/1-14/133299"
+      }
+    }
+  },
+  {
+    "key": "ref30",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2F09574090910954873",
+    "DOI": "10.1108/09574090910954873",
+    "title": [
+      "Understanding the concept of supply chain resilience"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Serhiy Y.",
+        "family": "Ponomarov",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mary C.",
+        "family": "Holcomb",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2009,
+          5,
+          22
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2009,
+          5,
+          22
+        ]
+      ]
+    },
+    "container-title": [
+      "The International Journal of Logistics Management"
+    ],
+    "volume": "20",
+    "issue": "1",
+    "page": "124-143",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/ijlm/article/20/1/124-143/136917"
+      }
+    }
+  },
+  {
+    "key": "ref31",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FIJPDLM-05-2013-0128",
+    "DOI": "10.1108/ijpdlm-05-2013-0128",
+    "title": [
+      "Research on the phenomenon of supply chain resilience"
+    ],
+    "subtitle": [
+      "A systematic review and paths for further investigation"
+    ],
+    "author": [
+      {
+        "given": "Nils-Ole",
+        "family": "Hohenstein",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Edda",
+        "family": "Feisel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Evi",
+        "family": "Hartmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Larry",
+        "family": "Giunipero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          2
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Physical Distribution &amp; Logistics Management"
+    ],
+    "volume": "45",
+    "issue": "1/2",
+    "page": "90-117",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/ijpdlm/article/45/1-2/90-117/162101"
+      }
+    }
+  },
+  {
+    "key": "ref34",
+    "evidence_url": "https://api.crossref.org/works/10.1080%2F00207543.2015.1037934",
+    "DOI": "10.1080/00207543.2015.1037934",
+    "title": [
+      "Supply chain resilience: definition, review and theoretical foundations for further study"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Benjamin R.",
+        "family": "Tukamuhabwa",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Management Science, Lancaster University Management School, Lancaster University, Lancaster, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Stevenson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Management Science, Lancaster University Management School, Lancaster University, Lancaster, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jerry",
+        "family": "Busby",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Management Science, Lancaster University Management School, Lancaster University, Lancaster, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marta",
+        "family": "Zorzini",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Management Science, Lancaster University Management School, Lancaster University, Lancaster, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          30
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          9,
+          17
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Production Research"
+    ],
+    "volume": "53",
+    "issue": "18",
+    "page": "5592-5623",
+    "publisher": "Informa UK Limited",
+    "resource": {
+      "primary": {
+        "URL": "https://www.tandfonline.com/doi/full/10.1080/00207543.2015.1037934"
+      }
+    }
+  },
+  {
+    "key": "ref37",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FSCM-11-2014-0386",
+    "DOI": "10.1108/scm-11-2014-0386",
+    "title": [
+      "The role of collaboration in supply chain resilience"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Kirstin",
+        "family": "Scholten",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sanne",
+        "family": "Schilder",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          6,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          6,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Supply Chain Management: An International Journal"
+    ],
+    "volume": "20",
+    "issue": "4",
+    "page": "471-484",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/scm/article/20/4/471-484/342633"
+      }
+    }
+  },
+  {
+    "key": "ref41",
+    "evidence_url": "https://api.crossref.org/works/10.1002%2Fdir.20015",
+    "DOI": "10.1002/dir.20015",
+    "title": [
+      "Co-creation experiences: The next practice in value creation"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "C.K.",
+        "family": "Prahalad",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Harvey C. Fruehauf Professor of Business Administration at the University of Michigan Business School in Ann Arbor"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Venkat",
+        "family": "Ramaswamy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Michael R. and Mary Kay Hallman Fellow of Electronic Business and Professor of Marketing at the University of Michigan Business School"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2004,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Interactive Marketing"
+    ],
+    "volume": "18",
+    "issue": "3",
+    "page": "5-14",
+    "publisher": "SAGE Publications",
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.1002/dir.20015"
+      }
+    }
+  },
+  {
+    "key": "ref45",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjbl.12009",
+    "DOI": "10.1111/jbl.12009",
+    "title": [
+      "Ensuring Supply Chain Resilience: Development and Implementation of an Assessment Tool"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Timothy J.",
+        "family": "Pettit",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "U.S. Air Force Academy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keely L.",
+        "family": "Croxton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Ohio State University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joseph",
+        "family": "Fiksel",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The Ohio State University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2013,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Business Logistics"
+    ],
+    "volume": "34",
+    "issue": "1",
+    "page": "46-76",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jbl.12009"
+      }
+    }
+  },
+  {
+    "key": "ref50",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.ijpe.2013.05.031",
+    "DOI": "10.1016/j.ijpe.2013.05.031",
+    "title": [
+      "Focusing the financial flow of supply chains: An empirical investigation of financial supply chain management"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "David A.",
+        "family": "Wuttke",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Constantin",
+        "family": "Blome",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Henke",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2013,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Production Economics"
+    ],
+    "volume": "145",
+    "issue": "2",
+    "page": "773-789",
+    "publisher": "Elsevier BV",
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0925527313002740"
+      }
+    }
+  },
+  {
+    "key": "ref51",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FSCM-11-2015-0436",
+    "DOI": "10.1108/scm-11-2015-0436",
+    "title": [
+      "Does finance solve the supply chain financing problem?"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Federico",
+        "family": "Caniato",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luca Mattia",
+        "family": "Gelsomino",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alessandro",
+        "family": "Perego",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefano",
+        "family": "Ronchi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          8,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          8,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Supply Chain Management: An International Journal"
+    ],
+    "volume": "21",
+    "issue": "5",
+    "page": "534-549",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/scm/article/21/5/534-549/355767"
+      }
+    }
+  },
+  {
+    "key": "ref53",
+    "evidence_url": "https://api.crossref.org/works/10.1177%2F014920639101700108",
+    "DOI": "10.1177/014920639101700108",
+    "title": [
+      "Firm Resources and Sustained Competitive Advantage"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Barney",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Texas A&M University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1991,
+          3
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1991,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Management"
+    ],
+    "volume": "17",
+    "issue": "1",
+    "page": "99-120",
+    "publisher": "SAGE Publications",
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.1177/014920639101700108"
+      }
+    }
+  },
+  {
+    "key": "ref54",
+    "evidence_url": "https://api.crossref.org/works/10.1002%2F%28SICI%291097-0266%28199708%2918%3A7%3C509%3A%3AAID-SMJ882%3E3.0.CO%3B2-Z",
+    "DOI": "10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z",
+    "title": [
+      "Dynamic capabilities and strategic management"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "David J.",
+        "family": "Teece",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gary",
+        "family": "Pisano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amy",
+        "family": "Shuen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1997,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1997,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Strategic Management Journal"
+    ],
+    "volume": "18",
+    "issue": "7",
+    "page": "509-533",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z"
+      }
+    }
+  },
+  {
+    "key": "ref60",
+    "evidence_url": "https://api.crossref.org/works/10.5465%2Famr.1998.1255632",
+    "DOI": "10.2307/259056",
+    "title": [
+      "The Relational View: Cooperative Strategy and Sources of Interorganizational Competitive Advantage"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Jeffrey H.",
+        "family": "Dyer",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Harbir",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1998,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1998,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "The Academy of Management Review"
+    ],
+    "volume": "23",
+    "issue": "4",
+    "page": "660",
+    "publisher": "Academy of Management",
+    "resource": {
+      "primary": {
+        "URL": "http://www.jstor.org/stable/259056?origin=crossref"
+      }
+    }
+  },
+  {
+    "key": "ref64",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FIJPDLM-08-2012-0243",
+    "DOI": "10.1108/ijpdlm-08-2012-0243",
+    "title": [
+      "The influence of relational competencies on supply chain resilience: a relational view"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Andreas",
+        "family": "Wieland",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carl Marcus",
+        "family": "Wallenburg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          5,
+          17
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2013,
+          5,
+          17
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Physical Distribution &amp; Logistics Management"
+    ],
+    "volume": "43",
+    "issue": "4",
+    "page": "300-320",
+    "publisher": "Emerald",
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/ijpdlm/article/43/4/300-320/162541"
+      }
+    }
+  },
+  {
+    "key": "ref72",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjscm.12050",
+    "DOI": "10.1111/jscm.12050",
+    "title": [
+      "A Contingent Resource‐Based Perspective of Supply Chain Resilience and Robustness"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Emma",
+        "family": "Brandon‐Jones",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brian",
+        "family": "Squire",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Bath"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chad W.",
+        "family": "Autry",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Tennessee"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kenneth J.",
+        "family": "Petersen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Tennessee"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          6,
+          23
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2014,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Supply Chain Management"
+    ],
+    "volume": "50",
+    "issue": "3",
+    "page": "55-73",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jscm.12050"
+      }
+    }
+  },
+  {
+    "key": "ref73",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.jom.2014.11.002",
+    "DOI": "10.1016/j.jom.2014.11.002",
+    "title": [
+      "Firm's resilience to supply chain disruptions: Scale development and empirical examination"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Saurabh",
+        "family": "Ambulkar",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jennifer",
+        "family": "Blackhurst",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Scott",
+        "family": "Grawe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          11,
+          18
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Operations Management"
+    ],
+    "volume": "33-34",
+    "issue": "1",
+    "page": "111-122",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2014.11.002"
+      }
+    }
+  },
+  {
+    "key": "ref80",
+    "evidence_url": "https://api.crossref.org/works/10.1086%2F651257",
+    "DOI": "10.1086/651257",
+    "title": [
+      "Reconsidering Baron and Kenny: Myths and Truths about Mediation Analysis"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Xinshu",
+        "family": "Zhao",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "suffix": "Jr.",
+        "given": "John G.",
+        "family": "Lynch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qimei",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2010,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Consumer Research"
+    ],
+    "volume": "37",
+    "issue": "2",
+    "page": "197-206",
+    "publisher": "Oxford University Press (OUP)",
+    "resource": {
+      "primary": {
+        "URL": "https://academic.oup.com/jcr/article-lookup/doi/10.1086/651257"
+      }
+    }
+  },
+  {
+    "key": "ref81",
+    "evidence_url": "https://api.crossref.org/works/10.3758%2FBRM.40.3.879",
+    "DOI": "10.3758/brm.40.3.879",
+    "title": [
+      "Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Kristopher J.",
+        "family": "Preacher",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew F.",
+        "family": "Hayes",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Behavior Research Methods"
+    ],
+    "volume": "40",
+    "issue": "3",
+    "page": "879-891",
+    "publisher": "Springer Science and Business Media LLC",
+    "resource": {
+      "primary": {
+        "URL": "http://link.springer.com/10.3758/BRM.40.3.879"
+      }
+    }
+  },
+  {
+    "key": "ref95",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2FB978-0-44-453594-8.00007-0",
+    "DOI": "10.1016/b978-0-44-453594-8.00007-0",
+    "title": [
+      "Endogeneity in Empirical Corporate Finance1"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Michael R.",
+        "family": "Roberts",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Toni M.",
+        "family": "Whited",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": [
+      "Handbook of the Economics of Finance"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "493-572",
+    "publisher": "Elsevier",
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780444535948000070"
+      }
+    }
+  },
+  {
+    "key": "Deloof2003",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2F1468-5957.00008",
+    "DOI": "10.1111/1468-5957.00008",
+    "title": [
+      "Does Working Capital Management Affect Profitability of Belgian Firms?"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Marc",
+        "family": "Deloof",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2003,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Business Finance &amp; Accounting"
+    ],
+    "volume": "30",
+    "issue": "3-4",
+    "page": "573-588",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/1468-5957.00008"
+      }
+    }
+  },
+  {
+    "key": "HalleckVegaElhorst2015",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjors.12188",
+    "DOI": "10.1111/jors.12188",
+    "title": [
+      "THE SLX MODEL"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "Solmaria",
+        "family": "Halleck Vega",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Economics and Business University of Groningen  PO Box 800, 9700 AV Groningen The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J. Paul",
+        "family": "Elhorst",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Economics and Business University of Groningen  PO Box 800, 9700 AV Groningen The Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          2,
+          6
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Regional Science"
+    ],
+    "volume": "55",
+    "issue": "3",
+    "page": "339-363",
+    "publisher": "Wiley",
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jors.12188"
+      }
+    }
+  },
+  {
+    "key": "CameronMiller2015",
+    "evidence_url": "https://api.crossref.org/works/10.3368%2Fjhr.50.2.317",
+    "DOI": "10.3368/jhr.50.2.317",
+    "title": [
+      "A Practitioner’s Guide to Cluster-Robust Inference"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "A.",
+        "family": "Colin Cameron",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Douglas L.",
+        "family": "Miller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Human Resources"
+    ],
+    "volume": "50",
+    "issue": "2",
+    "page": "317-372",
+    "publisher": "University of Wisconsin Press",
+    "resource": {
+      "primary": {
+        "URL": "http://jhr.uwpress.org/lookup/doi/10.3368/jhr.50.2.317"
+      }
+    }
+  },
+  {
+    "key": "CameronGelbachMiller2008",
+    "evidence_url": "https://api.crossref.org/works/10.1162%2Frest.90.3.414",
+    "DOI": "10.1162/rest.90.3.414",
+    "title": [
+      "Bootstrap-Based Improvements for Inference with Clustered Errors"
+    ],
+    "subtitle": [],
+    "author": [
+      {
+        "given": "A. Colin",
+        "family": "Cameron",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonah B.",
+        "family": "Gelbach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Douglas L.",
+        "family": "Miller",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Review of Economics and Statistics"
+    ],
+    "volume": "90",
+    "issue": "3",
+    "page": "414-427",
+    "publisher": "MIT Press",
+    "resource": {
+      "primary": {
+        "URL": "https://direct.mit.edu/rest/article/90/3/414-427/57731"
+      }
+    }
+  }
+]

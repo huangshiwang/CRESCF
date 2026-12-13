@@ -1,0 +1,40 @@
+{
+  "record": {
+    "stock_code": "002202",
+    "org_id": "9900003947",
+    "fiscal_year": 2019,
+    "title": "2019年年度报告",
+    "disclosure_date": "2020-04-01",
+    "url": "https://static.cninfo.com.cn/finalpage/2020-04-01/1207441353.PDF",
+    "announcement_id": "1207441353",
+    "fetched_utc": "2026-12-12T02:00:24.070388+00:00",
+    "pdf_bytes": 13012383,
+    "sha256": "cd8bfc12caf489bc3e4b9d23fefe4721a1022fe346575034af9e541c0793632a",
+    "pdf_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2019.pdf",
+    "pages": 323,
+    "extracted_characters": 352980,
+    "chinese_characters": 148736,
+    "later_cancelled": false,
+    "latest_full_version": {
+      "announcementId": "1207441353",
+      "announcementTitle": "2019年年度报告",
+      "disclosure_date": "2020-04-01",
+      "full_pdf_url": "https://static.cninfo.com.cn/finalpage/2020-04-01/1207441353.PDF",
+      "later_cancelled": false
+    },
+    "content_full_report_verified": true,
+    "content_selection_note": null,
+    "cover_title_text_detected": true,
+    "status": "ok",
+    "selection": "earliest",
+    "text_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2019.txt",
+    "metadata_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2019.metadata.json"
+  },
+  "candidates": [
+    {
+      "page": 16,
+      "term": "对外销售机组",
+      "excerpt": "8%，连续\n\n九年排名全国第一；全球新增装机容量8.25GW，海上装机610MW，全球市场份额14%，全球排名稳居前\n\n三位。\n\n1）风力发电机组生产与销售\n\n报告期内，公司风力发电机组及零部件销售收入为人民币2,886,969.52万元，同比上升29.81%；2019\n\n年实现对外销售机组容量8,171.02MW,同比上升39.41%，其中2.5S机组销售容量明显增加，销售容量占比\n\n由2018年的12.71%增至28.80%。\n\n下表为公司2019年及2018年产品销售明细：\n\n机型 2019年 2018年 销售容量变动（%）\n\n销售台数 销售容量（MW） 销售台数 销售容量（MW）\n\n6.0S 39 253.3 9 54.00 369.07 \n\n3.0S 220 701.02 114 342.00 104.98 \n\n2.5S 945 2,353.00 298 745.00 215.84 \n\n2.0S 2250 4,732.90 2180 4,360.00 8.55 \n\n1.5MW 74 130.80 240 360.00 -63.67 \n\n合计 3528 8,171.02 2841 5,861.00 39.41 \n\n报告期内，公司在手订单量稳步增长，截至2019年12月31日，公司外部待执行订单总量为14444.77MW，\n\n分别为：1.5MW机组372.3MW，2S平台产品3832.10MW，2.5S平台产品7402.70MW，3S平台产品2372.17MW，\n\n6S平台产品457.50MW，8MW机组8MW；公司外部中标未签订单5835.91MW，包括2S平台产品257.6MW，\n\n2.5S平台产品910.8MW，3S平台产品3462.21MW，6S平台产品1205.3MW；在手外部订单共计20280.68MW。\n\n2）技术研发及产品认证\n\n高"
+    }
+  ]
+}

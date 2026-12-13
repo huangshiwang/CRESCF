@@ -1,0 +1,54 @@
+{
+  "financial_firm_years": 360,
+  "annual_reports": 324,
+  "candidate_outcome_rows": 252,
+  "main_complete_case_rows": 252,
+  "main_firms": 19,
+  "outcome_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "primary_rows": 133,
+  "primary_firms": 19,
+  "baseline_business_classifications": {
+    "true": 19,
+    "false": 13,
+    "unknown": 4
+  },
+  "missing_counts_before_complete_case": {
+    "downside_sales_growth": 0,
+    "dtd_l2": 0,
+    "log_assets_l2": 0,
+    "leverage_l2": 0,
+    "cash_assets_l2": 0,
+    "log_revenue_l2": 0,
+    "working_capital_efficiency_l1": 0,
+    "partner_diversification_l1": 3,
+    "index_aggregate_l1": 0
+  },
+  "report_province_explicit": 293,
+  "province_fallback_outcome_rows": 24,
+  "primary_province_fallback_rows": 13,
+  "scaling": {
+    "dtd_l2": {
+      "mean": 0.5468945895546076,
+      "sd": 0.3512791876322071
+    },
+    "dtd_narrow_l2": {
+      "mean": 0.290678813821613,
+      "sd": 0.2897704931716676
+    },
+    "index_aggregate_l1": {
+      "mean": 369.3446400392073,
+      "sd": 55.27924378507241
+    }
+  },
+  "protocol_sha256": "37a9ec10f26182dea15c4fcab48a3ed41f60d68da84288b8a50cf4234f384466",
+  "imputation": "none",
+  "context_2024_imputed": false
+}

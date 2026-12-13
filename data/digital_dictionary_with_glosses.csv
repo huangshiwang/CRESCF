@@ -1,0 +1,26 @@
+﻿literal_term,language,English_gloss,excluded_from_narrow_dictionary
+数字化,Chinese,Digitalization,True
+信息化,Chinese,Informatization,True
+人工智能,Chinese,Artificial intelligence,False
+机器学习,Chinese,Machine learning,False
+深度学习,Chinese,Deep learning,False
+神经网络,Chinese,Neural networks,False
+云计算,Chinese,Cloud computing,False
+云平台,Chinese,Cloud platforms,False
+大数据,Chinese,Big data,False
+数据挖掘,Chinese,Data mining,False
+区块链,Chinese,Blockchain,False
+物联网,Chinese,Internet of Things,False
+工业互联网,Chinese,Industrial Internet,False
+数字孪生,Chinese,Digital twins,False
+智能制造,Chinese,Intelligent manufacturing,False
+智能工厂,Chinese,Intelligent factories,False
+智慧工厂,Chinese,Smart factories,False
+智能仓储,Chinese,Intelligent warehousing,False
+智能物流,Chinese,Intelligent logistics,False
+智能供应链,Chinese,Intelligent supply chains,False
+ERP,Latin acronym,ERP,False
+MES,Latin acronym,MES,False
+SCM,Latin acronym,SCM,False
+PLM,Latin acronym,PLM,False
+CRM,Latin acronym,CRM,False

@@ -1,0 +1,2646 @@
+{
+  "summary": {
+    "status": "PASS_completed_numerical_models",
+    "timestamp_utc": "2026-12-12T02:40:34.269054+00:00",
+    "method": "Independent NumPy QR/FWL; firm/province cluster score sandwich; no root estimator imports",
+    "checks_passed": 332,
+    "checks_failed": 0,
+    "input_hashes": {
+      "code/run_analysis.py": "2f29a9aa1870c88289a24907febd3f91b0f00fd257b590c76acd31c7a037f30c",
+      "code/build_panel.py": "27f8bb8a65ca31a059222f418c63ce7984eeaf933b6c401dfa1f84aadd94ff8e",
+      "config/rebuild_protocol.json": "37a9ec10f26182dea15c4fcab48a3ed41f60d68da84288b8a50cf4234f384466",
+      "data/derived/analysis_panel.csv": "161a0cd7839736d4ab5c9734a757c3358b0d5eec228ff890274d0511cc5ccb40",
+      "analysis/results.json": "e7b2495ecd0d9fab0d5317efffce9ccebd3f15238af53e4705fb5573c317c36c",
+      "analysis/pathway_cluster_bootstrap.csv": "1af8478c77daee6e39fd7be6dad450277b00615f0ba4d8b52eeaac4733b2dece",
+      "analysis/marginal_effects.csv": "93c53e7d7033e2c139a529709e77c37243fcef9fc539bf9f67a0e6d6395f8450",
+      "data/derived/observed_firm_year_panel.csv": "9bb2c0ef345f30ac0e400d38b07f3f98bd4acf50fbcfeda882ca72e2c3ac884a",
+      "data/derived/report_features.csv": "bc401613664c8bff8046eca0bb54503c5f15e23bbd0238deaf5ec39ed0cf72df",
+      "data/derived/baseline_business_review.csv": "20f1d3fecce3352c05d4295215382f6c890bbfde0c475c871886261d6c38f146",
+      "data/derived/panel_construction_check.json": "e05751f6f23b51c4651681e04b02c465640d38b7d04a64b4abfe4e6af469c963"
+    },
+    "primary_M5": {
+      "b": 0.006193367532351721,
+      "se": 0.020186075505708667,
+      "p": 0.762506053935574,
+      "ci": [
+        -0.0362160034035598,
+        0.04860273846826325
+      ],
+      "n": 133,
+      "clusters": 19,
+      "k_including_FE": 30,
+      "cluster_correction": 1.3527508090614888,
+      "t_df": 18,
+      "wild": {
+        "p": 0.757,
+        "replications": 999
+      }
+    },
+    "pathway": {
+      "n": 131,
+      "identity_gap": -1.235990476633475e-17,
+      "bootstrap_replayed": 999,
+      "missing_primary_rows": [
+        {
+          "code": "002202",
+          "year": 2018
+        },
+        {
+          "code": "002202",
+          "year": 2019
+        }
+      ]
+    },
+    "marginal_effects": {
+      "firm": {
+        "clusters": 19,
+        "df": 18,
+        "t_critical": 2.10092204024096,
+        "cross_covariance": 0.00011947154209991474
+      },
+      "province": {
+        "clusters": 10,
+        "df": 9,
+        "t_critical": 2.2621571628540993,
+        "cross_covariance": 0.0001591830342208885
+      }
+    },
+    "spatial_matrices": [
+      {
+        "year": 2018,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2019,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2020,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2021,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2022,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2023,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2024,
+        "bandwidth_km": 200,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2018,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2019,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2020,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2021,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2022,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2023,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2024,
+        "bandwidth_km": 400,
+        "n": 19,
+        "row_sum_min": 0.9999999999999996,
+        "row_sum_max": 1.0,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2018,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2019,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2020,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2021,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2022,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2023,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      },
+      {
+        "year": 2024,
+        "bandwidth_km": 800,
+        "n": 19,
+        "row_sum_min": 0.9999999999999998,
+        "row_sum_max": 1.0000000000000002,
+        "isolated_rows": 0
+      }
+    ],
+    "group_firms": "{(0, 0): 4, (0, 1): 7, (1, 0): 6, (1, 1): 2}",
+    "explicit_fallbacks": {
+      "raw_reported_revenue_alternate_field_rows": 360,
+      "primary_profile_province_l1_rows": 13,
+      "primary_profile_province_l2_rows": 12,
+      "statistical_imputation_detected": false
+    },
+    "limits": [
+      "Protocol hash and local pre-fit log/mtime chronology checked; these do not prove historical preregistration.",
+      "No independent re-verification of all 324 source extractions or causal identification.",
+      "Prespecified pandemic interaction/trajectory work is absent from the audited run_analysis.py/results.json; flag to coordinator separately.",
+      "SLX beta+theta is the common simultaneous-exposure-shift association because W is row stochastic; it is not an endogenous-spatial-lag impact estimate."
+    ]
+  },
+  "checks": [
+    {
+      "name": "results bind current panel/protocol",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "unique keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "observed balanced financial grid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "sample dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary annual grid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary business mapping",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "sample metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "balance raw key coverage",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "balance raw fields unchanged",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 19.591676306299
+      }
+    },
+    {
+      "name": "income raw key coverage",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "income raw fields unchanged",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 14.242251799599
+      }
+    },
+    {
+      "name": "cashflow raw key coverage",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cashflow raw fields unchanged",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 4.38179096327
+      }
+    },
+    {
+      "name": "revenue reported-field fallback",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 14.242251799599
+      }
+    },
+    {
+      "name": "annual log sales growth",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.143591274072492e-15,
+        "tolerance": 5.4937208213735e-10
+      }
+    },
+    {
+      "name": "downside definition",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.2328607646512284e-10
+      }
+    },
+    {
+      "name": "partner diversification definition",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.326672684688674e-17,
+        "tolerance": 1.8782999999999999e-10
+      }
+    },
+    {
+      "name": "DTD transform",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 3.510452923901511e-10
+      }
+    },
+    {
+      "name": "working capital definition",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.4210854715202004e-14,
+        "tolerance": 2.038059135545373e-08
+      }
+    },
+    {
+      "name": "working_capital_efficiency lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2.038059135545373e-08
+      }
+    },
+    {
+      "name": "analysis working_capital_efficiency lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.4444930621696353e-08
+      }
+    },
+    {
+      "name": "partner_diversification lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.8782999999999999e-10
+      }
+    },
+    {
+      "name": "analysis partner_diversification lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.8782999999999999e-10
+      }
+    },
+    {
+      "name": "index_aggregate lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 4.7483408538197303e-08
+      }
+    },
+    {
+      "name": "analysis index_aggregate lag 1",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 4.7483408538197303e-08
+      }
+    },
+    {
+      "name": "dtd lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.510452923901511e-10
+      }
+    },
+    {
+      "name": "analysis dtd lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.510452923901511e-10
+      }
+    },
+    {
+      "name": "dtd_narrow lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.4508354107934286e-10
+      }
+    },
+    {
+      "name": "analysis dtd_narrow lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.4508354107934286e-10
+      }
+    },
+    {
+      "name": "log_assets lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2.6703957177420407e-09
+      }
+    },
+    {
+      "name": "analysis log_assets lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2.6703957177420407e-09
+      }
+    },
+    {
+      "name": "leverage lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.971941552579646e-10
+      }
+    },
+    {
+      "name": "analysis leverage lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.971941552579646e-10
+      }
+    },
+    {
+      "name": "cash_assets lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.6030905275486834e-10
+      }
+    },
+    {
+      "name": "analysis cash_assets lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.5230305581541396e-10
+      }
+    },
+    {
+      "name": "log_revenue lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2.668206395541003e-09
+      }
+    },
+    {
+      "name": "analysis log_revenue lag 2",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2.668206395541003e-09
+      }
+    },
+    {
+      "name": "all main disclosures precede outcome",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "disclosure fiscal lag",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dtd_l2 mean",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.5468945895546076e-10
+      }
+    },
+    {
+      "name": "dtd_l2 sd",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.351279187632207e-10
+      }
+    },
+    {
+      "name": "dtd_l2 standardization",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.3322676295501878e-15,
+        "tolerance": 6.589737176239342e-10
+      }
+    },
+    {
+      "name": "dtd_narrow_l2 mean",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.290678813821613e-10
+      }
+    },
+    {
+      "name": "dtd_narrow_l2 sd",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.2897704931716677e-10
+      }
+    },
+    {
+      "name": "dtd_narrow_l2 standardization",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.881784197001252e-16,
+        "tolerance": 8.454715534794229e-10
+      }
+    },
+    {
+      "name": "index_aggregate_l1 mean",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.703446400392073e-08
+      }
+    },
+    {
+      "name": "index_aggregate_l1 sd",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 5.627924378507241e-09
+      }
+    },
+    {
+      "name": "index_aggregate_l1 standardization",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 3.1826799257139776e-10
+      }
+    },
+    {
+      "name": "2024 context remains missing",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no main missing-value completion",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "wind fixed within firm",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "large_2016 fixed within firm",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "province_baseline fixed within firm",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "sector interaction",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 3.618238504970591e-10
+      }
+    },
+    {
+      "name": "size interaction",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 5.43092849212664e-10
+      }
+    },
+    {
+      "name": "DFI interaction",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 7.767972761393612e-10
+      }
+    },
+    {
+      "name": "fixed baseline size threshold",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 2e-10
+      }
+    },
+    {
+      "name": "M1 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M1 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.0408340855860843e-17,
+        "tolerance": 1.0301526132317496e-10
+      }
+    },
+    {
+      "name": "M1 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.469446951953614e-18,
+        "tolerance": 1.0116244801934898e-10
+      }
+    },
+    {
+      "name": "M1 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.0183333198184389e-10
+      }
+    },
+    {
+      "name": "M1 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.0816681711721685e-17,
+        "tolerance": 1.0545747398765969e-10
+      }
+    },
+    {
+      "name": "M1 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.469446951953614e-18,
+        "tolerance": 1.0057304865869024e-10
+      }
+    },
+    {
+      "name": "M1 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.421010862427522e-20,
+        "tolerance": 1.0001351285397688e-10
+      }
+    },
+    {
+      "name": "M2 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M2 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.427014310692812e-15,
+        "tolerance": 1.3077592516117036e-10
+      }
+    },
+    {
+      "name": "M2 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.1601392309949e-15,
+        "tolerance": 1.1820855784866868e-10
+      }
+    },
+    {
+      "name": "M2 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.84297022087776e-14,
+        "tolerance": 1.901801528510252e-10
+      }
+    },
+    {
+      "name": "M2 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.765254609153999e-14,
+        "tolerance": 1.5059034369814725e-10
+      }
+    },
+    {
+      "name": "M2 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.6653345369377348e-14,
+        "tolerance": 1.3597618301181613e-10
+      }
+    },
+    {
+      "name": "M2 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.45029690981724e-15,
+        "tolerance": 1.0331551578928314e-10
+      }
+    },
+    {
+      "name": "M3 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M3 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.079270337660091e-15,
+        "tolerance": 1.4429650955183507e-10
+      }
+    },
+    {
+      "name": "M3 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.43689570931383e-16,
+        "tolerance": 1.3026215878361334e-10
+      }
+    },
+    {
+      "name": "M3 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.731148640577885e-14,
+        "tolerance": 1.7364744259421406e-10
+      }
+    },
+    {
+      "name": "M3 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.1086244689504383e-15,
+        "tolerance": 2.0787494592559983e-10
+      }
+    },
+    {
+      "name": "M3 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.994405055138486e-15,
+        "tolerance": 1.5410676676951351e-10
+      }
+    },
+    {
+      "name": "M3 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.506607338885857e-15,
+        "tolerance": 1.0915798254244624e-10
+      }
+    },
+    {
+      "name": "M4 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M4 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.5265566588595902e-15,
+        "tolerance": 1.3029147116712316e-10
+      }
+    },
+    {
+      "name": "M4 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.8936241463762826e-14,
+        "tolerance": 1.1640022223880433e-10
+      }
+    },
+    {
+      "name": "M4 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.163615203138903e-14,
+        "tolerance": 1.8400432048383738e-10
+      }
+    },
+    {
+      "name": "M4 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.068967385251199e-14,
+        "tolerance": 1.4775859919836733e-10
+      }
+    },
+    {
+      "name": "M4 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.888556143749611e-14,
+        "tolerance": 1.4232676098800787e-10
+      }
+    },
+    {
+      "name": "M4 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.681083216022785e-15,
+        "tolerance": 1.0268967289482172e-10
+      }
+    },
+    {
+      "name": "M5 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M5 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.051514762044462e-15,
+        "tolerance": 1.4398266279576437e-10
+      }
+    },
+    {
+      "name": "M5 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.6375789613221059e-15,
+        "tolerance": 1.249547166309003e-10
+      }
+    },
+    {
+      "name": "M5 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2434497875801753e-14,
+        "tolerance": 1.7625060539355617e-10
+      }
+    },
+    {
+      "name": "M5 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.3298697960381105e-15,
+        "tolerance": 1.9472075322676215e-10
+      }
+    },
+    {
+      "name": "M5 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.548717289613705e-15,
+        "tolerance": 1.773051186270691e-10
+      }
+    },
+    {
+      "name": "M5 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.257283745649602e-16,
+        "tolerance": 1.0622737882128533e-10
+      }
+    },
+    {
+      "name": "M6 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "M6 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-15,
+        "tolerance": 1.3720798982192784e-10
+      }
+    },
+    {
+      "name": "M6 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.275957200481571e-15,
+        "tolerance": 1.2319173022317216e-10
+      }
+    },
+    {
+      "name": "M6 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.8318679906315083e-14,
+        "tolerance": 1.6626159104081735e-10
+      }
+    },
+    {
+      "name": "M6 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.718447854656915e-15,
+        "tolerance": 1.8593200699911264e-10
+      }
+    },
+    {
+      "name": "M6 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.2148511043888e-15,
+        "tolerance": 1.799560164467334e-10
+      }
+    },
+    {
+      "name": "M6 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.218860082308204e-15,
+        "tolerance": 1.0537856350744397e-10
+      }
+    },
+    {
+      "name": "M5 wild bootstrap p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.7570000000000002e-10
+      }
+    },
+    {
+      "name": "M5 remains nonsignificant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mechanism sample size",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.802513859341161e-15,
+        "tolerance": 1.1681259518685975e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.887379141862766e-15,
+        "tolerance": 1.2254360589259484e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.2148511043888e-15,
+        "tolerance": 1.465428213110701e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.886579864025407e-15,
+        "tolerance": 1.3054976329939875e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.771561172376096e-15,
+        "tolerance": 1.6417495367311825e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 first stage covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.534839501805891e-16,
+        "tolerance": 1.0508214166640638e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.609823385706477e-15,
+        "tolerance": 1.4183400201190707e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1657341758564144e-15,
+        "tolerance": 1.2722705544265037e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.4416913763379853e-15,
+        "tolerance": 1.8236439998999986e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-15,
+        "tolerance": 1.9265008665993574e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.4424906541753444e-15,
+        "tolerance": 1.8425812122047027e-10
+      }
+    },
+    {
+      "name": "working_capital_efficiency_l1 separate covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.8319360745321376e-16,
+        "tolerance": 1.0741312548077156e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "partner_diversification_l1 first stage b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.0269562977782698e-15,
+        "tolerance": 1.2271537626068875e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.3592239273284576e-16,
+        "tolerance": 1.1130880259305525e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.328271240363392e-15,
+        "tolerance": 1.7073416060110958e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.922618282587337e-16,
+        "tolerance": 1.3452344488918045e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.4988010832439613e-15,
+        "tolerance": 1.4607680062900477e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 first stage covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.009720053354542e-17,
+        "tolerance": 1.0127889016088694e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "partner_diversification_l1 separate b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.6367796834847468e-15,
+        "tolerance": 1.4178876499900887e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2628786905111156e-15,
+        "tolerance": 1.2598618536930413e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.992007221626409e-15,
+        "tolerance": 1.6739750127480205e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.219646771412954e-15,
+        "tolerance": 1.9386689882932674e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.218847493575595e-15,
+        "tolerance": 1.777417501988846e-10
+      }
+    },
+    {
+      "name": "partner_diversification_l1 separate covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.787836793695988e-16,
+        "tolerance": 1.0675281830047836e-10
+      }
+    },
+    {
+      "name": "pathway total common sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pathway total common b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.9976021664879227e-15,
+        "tolerance": 1.4444875861468068e-10
+      }
+    },
+    {
+      "name": "pathway total common se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.743006318923108e-16,
+        "tolerance": 1.2497581158013184e-10
+      }
+    },
+    {
+      "name": "pathway total common p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.659739592076221e-15,
+        "tolerance": 1.7407397709888814e-10
+      }
+    },
+    {
+      "name": "pathway total common low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.7755575615628914e-15,
+        "tolerance": 1.950578913505527e-10
+      }
+    },
+    {
+      "name": "pathway total common high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.219646771412954e-15,
+        "tolerance": 1.7687957129119762e-10
+      }
+    },
+    {
+      "name": "pathway total common covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.551480720094148e-16,
+        "tolerance": 1.0623791164086247e-10
+      }
+    },
+    {
+      "name": "pathway joint common sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pathway joint common b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.942091015256665e-15,
+        "tolerance": 1.3964972714223232e-10
+      }
+    },
+    {
+      "name": "pathway joint common se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.0824674490095276e-15,
+        "tolerance": 1.2820922912411326e-10
+      }
+    },
+    {
+      "name": "pathway joint common p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2989609388114332e-14,
+        "tolerance": 1.7584268543163125e-10
+      }
+    },
+    {
+      "name": "pathway joint common low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.774758283725532e-15,
+        "tolerance": 1.909909969265881e-10
+      }
+    },
+    {
+      "name": "pathway joint common high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.107825191113079e-15,
+        "tolerance": 1.8516258700298487e-10
+      }
+    },
+    {
+      "name": "pathway joint common covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.565928356572215e-16,
+        "tolerance": 1.0795760607776721e-10
+      }
+    },
+    {
+      "name": "pathway exact linear identity",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.235990476633475e-17,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "bootstrap fixed repetitions and finite values",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all saved bootstrap identities",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.0018708912772354e-15,
+        "tolerance": 1.0173436919561976e-10
+      }
+    },
+    {
+      "name": "all saved bootstrap product sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.0083080204115191e-16,
+        "tolerance": 1.0173436919561976e-10
+      }
+    },
+    {
+      "name": "independent complete bootstrap replay",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.266986070033951e-15,
+        "tolerance": 1.0771142809435821e-09
+      }
+    },
+    {
+      "name": "total saved point",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.47198095326695e-16,
+        "tolerance": 1.0068593069467591e-10
+      }
+    },
+    {
+      "name": "total percentile interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.020562075079397e-17,
+        "tolerance": 1.0404289846478028e-10
+      }
+    },
+    {
+      "name": "direct saved point",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.5822039778921066e-16,
+        "tolerance": 1.0058238993500904e-10
+      }
+    },
+    {
+      "name": "direct percentile interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.0373682929424891e-10
+      }
+    },
+    {
+      "name": "working_capital saved point",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.8138576458356397e-17,
+        "tolerance": 1.0025174060604389e-10
+      }
+    },
+    {
+      "name": "working_capital percentile interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.719519468096792e-17,
+        "tolerance": 1.0108419286966111e-10
+      }
+    },
+    {
+      "name": "partner_structure saved point",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.168404344971009e-17,
+        "tolerance": 1.0014819984637702e-10
+      }
+    },
+    {
+      "name": "partner_structure percentile interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.194034422677078e-17,
+        "tolerance": 1.0099959410283106e-10
+      }
+    },
+    {
+      "name": "joint_indirect saved point",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.982261990806649e-17,
+        "tolerance": 1.0010354075966688e-10
+      }
+    },
+    {
+      "name": "joint_indirect percentile interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.938893903907228e-17,
+        "tolerance": 1.0116053208873674e-10
+      }
+    },
+    {
+      "name": "marginal observed grid",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.684341886080802e-14,
+        "tolerance": 4.7483408538197303e-08
+      }
+    },
+    {
+      "name": "marginal standardized grid",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 3.1826799257139776e-10
+      }
+    },
+    {
+      "name": "firm moderation sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "firm moderation b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3584246494910985e-15,
+        "tolerance": 1.4908130309495343e-10
+      }
+    },
+    {
+      "name": "firm moderation se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.88935542158697e-14,
+        "tolerance": 1.2275142685431932e-10
+      }
+    },
+    {
+      "name": "firm moderation p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.283063041541027e-14,
+        "tolerance": 1.6010866055509432e-10
+      }
+    },
+    {
+      "name": "firm moderation low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.928590951498336e-14,
+        "tolerance": 1.9688027722012291e-10
+      }
+    },
+    {
+      "name": "firm moderation high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.222800053024002e-14,
+        "tolerance": 1.7033787861505868e-10
+      }
+    },
+    {
+      "name": "firm moderation covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.874046025259986e-15,
+        "tolerance": 1.0517627423907443e-10
+      }
+    },
+    {
+      "name": "firm marginal variance positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "firm marginal effect",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.5317608292875207e-15,
+        "tolerance": 1.0278940527909515e-10
+      }
+    },
+    {
+      "name": "firm marginal lower CI",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.43689570931383e-16,
+        "tolerance": 1.0857790900489981e-10
+      }
+    },
+    {
+      "name": "firm marginal upper CI",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.0261570199409107e-15,
+        "tolerance": 1.0883238800354984e-10
+      }
+    },
+    {
+      "name": "province moderation sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "province moderation b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3584246494910985e-15,
+        "tolerance": 1.4908130309495343e-10
+      }
+    },
+    {
+      "name": "province moderation se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2989609388114332e-14,
+        "tolerance": 1.2797957327930494e-10
+      }
+    },
+    {
+      "name": "province moderation p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.8310687127941492e-14,
+        "tolerance": 1.70997866563447e-10
+      }
+    },
+    {
+      "name": "province moderation low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.086420008457935e-14,
+        "tolerance": 2.0328758902861024e-10
+      }
+    },
+    {
+      "name": "province moderation high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.7922109069322687e-14,
+        "tolerance": 1.8610983692434089e-10
+      }
+    },
+    {
+      "name": "province moderation covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.472117121068209e-15,
+        "tolerance": 1.0782856520891996e-10
+      }
+    },
+    {
+      "name": "province marginal variance positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "province marginal effect",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.5317608292875207e-15,
+        "tolerance": 1.0278940527909515e-10
+      }
+    },
+    {
+      "name": "province marginal lower CI",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.71445146547012e-16,
+        "tolerance": 1.1120655285937094e-10
+      }
+    },
+    {
+      "name": "province marginal upper CI",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.040034807748725e-15,
+        "tolerance": 1.1154030245164013e-10
+      }
+    },
+    {
+      "name": "moderation exact wild province p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.701171875e-10
+      }
+    },
+    {
+      "name": "W 2018/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2018/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2018/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2018/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2018/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2019/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2019/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2019/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2020/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2020/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2020/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2021/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2021/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2021/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2022/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2022/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2022/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2023/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2023/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2023/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/200 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/200 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.3306690738754696e-16,
+        "tolerance": 1.5498540996157394e-10
+      }
+    },
+    {
+      "name": "W 2024/200 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2024/200 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2024/200 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 200 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 200 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.375077994860476e-14,
+        "tolerance": 1.7488855255571504e-08
+      }
+    },
+    {
+      "name": "SLX 200 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.83026943495679e-15,
+        "tolerance": 1.4887737315874099e-08
+      }
+    },
+    {
+      "name": "SLX 200 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.107825191113079e-14,
+        "tolerance": 1.9043009284786238e-08
+      }
+    },
+    {
+      "name": "SLX 200 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.5757174171303632e-14,
+        "tolerance": 2.7757610309399587e-08
+      }
+    },
+    {
+      "name": "SLX 200 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.1744385725905886e-14,
+        "tolerance": 1.663721983045133e-08
+      }
+    },
+    {
+      "name": "SLX 200 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 8.881784197001252e-15,
+        "tolerance": 1.2388997606898816e-08
+      }
+    },
+    {
+      "name": "SLX 200 beta plus theta and covariance interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.982925100842749e-15,
+        "tolerance": 1.1402813981813622e-08
+      }
+    },
+    {
+      "name": "W 2018/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2018/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2018/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2018/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2018/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2019/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2019/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2019/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2020/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2020/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2020/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2021/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2021/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2021/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2022/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2022/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2022/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2023/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2023/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2023/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/400 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/400 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 1.25429878102935e-10
+      }
+    },
+    {
+      "name": "W 2024/400 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.440892098500626e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2024/400 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2024/400 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 400 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 400 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.286637876939949e-14,
+        "tolerance": 2.145160023287814e-08
+      }
+    },
+    {
+      "name": "SLX 400 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.816769371198461e-14,
+        "tolerance": 2.0207927781967034e-08
+      }
+    },
+    {
+      "name": "SLX 400 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.829470157119431e-14,
+        "tolerance": 1.8990900225841442e-08
+      }
+    },
+    {
+      "name": "SLX 400 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.0250467969162855e-13,
+        "tolerance": 4.28976606952007e-08
+      }
+    },
+    {
+      "name": "SLX 400 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2667644710973036e-13,
+        "tolerance": 2.955413853062726e-08
+      }
+    },
+    {
+      "name": "SLX 400 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.3944401189291966e-13,
+        "tolerance": 2.0420178960185432e-08
+      }
+    },
+    {
+      "name": "SLX 400 beta plus theta and covariance interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.9373391779708982e-14,
+        "tolerance": 1.2568626243939971e-08
+      }
+    },
+    {
+      "name": "W 2018/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2018/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2018/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2018/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2018/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2019/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2019/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2019/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2019/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2020/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2020/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2020/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2020/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2021/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2021/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2021/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2021/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2022/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2022/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2022/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2022/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2023/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2023/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2023/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2023/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/800 order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "W 2024/800 independent geometry",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.551115123125783e-17,
+        "tolerance": 1.1320338645169506e-10
+      }
+    },
+    {
+      "name": "W 2024/800 row sums",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2e-12
+      }
+    },
+    {
+      "name": "W 2024/800 diagonal",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-12
+      }
+    },
+    {
+      "name": "W 2024/800 valid entries",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 800 sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "SLX 800 b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.284661597215745e-14,
+        "tolerance": 2.7015500763453213e-08
+      }
+    },
+    {
+      "name": "SLX 800 se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.181721801112872e-13,
+        "tolerance": 3.8943611425662e-08
+      }
+    },
+    {
+      "name": "SLX 800 p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.1371793224034263e-13,
+        "tolerance": 1.939739133097899e-08
+      }
+    },
+    {
+      "name": "SLX 800 low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.3313794511304877e-12,
+        "tolerance": 8.027839678884589e-08
+      }
+    },
+    {
+      "name": "SLX 800 high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.3082868122182845e-12,
+        "tolerance": 6.468424260649065e-08
+      }
+    },
+    {
+      "name": "SLX 800 covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.5775826745521044e-12,
+        "tolerance": 9.377326423597118e-08
+      }
+    },
+    {
+      "name": "SLX 800 beta plus theta and covariance interval",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.518607710224387e-14,
+        "tolerance": 1.5809386345690633e-08
+      }
+    },
+    {
+      "name": "sector pooled interaction sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "sector pooled interaction b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.161737786669619e-15,
+        "tolerance": 1.4595271136015686e-10
+      }
+    },
+    {
+      "name": "sector pooled interaction se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.9984014443252818e-15,
+        "tolerance": 1.2426972579331865e-10
+      }
+    },
+    {
+      "name": "sector pooled interaction p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.11972669919669e-14,
+        "tolerance": 1.664075949562484e-10
+      }
+    },
+    {
+      "name": "sector pooled interaction low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.049916206369744e-15,
+        "tolerance": 1.9694151318994454e-10
+      }
+    },
+    {
+      "name": "sector pooled interaction high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.88418203051333e-15,
+        "tolerance": 1.7867981534396773e-10
+      }
+    },
+    {
+      "name": "sector pooled interaction covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2797922444018894e-15,
+        "tolerance": 1.0589019590082875e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_size pooled interaction b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.7755575615628914e-15,
+        "tolerance": 1.4872785308591629e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.970645868709653e-15,
+        "tolerance": 1.2289451090826322e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 6.994405055138486e-15,
+        "tolerance": 1.4849453789023568e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 3.219646771412954e-15,
+        "tolerance": 1.9682743565362355e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 4.884981308350689e-15,
+        "tolerance": 1.6422930809758544e-10
+      }
+    },
+    {
+      "name": "baseline_size pooled interaction covariance",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.342948306008566e-16,
+        "tolerance": 1.0524158629728584e-10
+      }
+    },
+    {
+      "name": "all fixed main models saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all implemented sensitivity models saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cancelled-report sensitivity sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "explicit-province sensitivity sample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "root inputs unchanged during audit",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

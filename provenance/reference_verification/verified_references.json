@@ -1,0 +1,1336 @@
+{
+  "ref1": {
+    "key": "ref1",
+    "metadata_status": "verified",
+    "type": "techreport",
+    "title": "World Energy Outlook 2023",
+    "authors": [
+      {
+        "literal": "International Energy Agency"
+      }
+    ],
+    "year": 2023,
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "doi": "",
+    "publisher": "International Energy Agency",
+    "address": "Paris, France",
+    "url": "https://www.iea.org/reports/world-energy-outlook-2023",
+    "evidence_url": "https://www.iea.org/reports/world-energy-outlook-2023/overview-and-key-findings",
+    "evidence_urls": [
+      "https://www.iea.org/reports/world-energy-outlook-2023",
+      "https://www.iea.org/reports/world-energy-outlook-2023/overview-and-key-findings"
+    ],
+    "verification_method": "IEA's official report and its explicit Cite report instruction.",
+    "original_record": "IEA.\n\\textit{World Energy Outlook 2023};\nOECD Publishing: Paris, France, 2023.",
+    "corrections_and_limits": [
+      "The reusable entry follows IEA's own canonical web-report citation: IEA (2023), World Energy Outlook 2023, IEA, Paris. The legacy OECD Publishing wording is not retained for this official IEA web edition; this does not assert that no OECD-distributed edition exists."
+    ],
+    "relevance": "Energy-transition and energy-security background; use its 2023 statements with their original time scope, not as an estimate of the rebuilt sample.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref1}\nInternational Energy Agency.\n\\textit{World Energy Outlook 2023}; International Energy Agency: Paris, France, 2023.\n\\url{https://www.iea.org/reports/world-energy-outlook-2023}"
+  },
+  "ref7": {
+    "key": "ref7",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Mobilizing private finance for low-carbon innovation – A systematic review of barriers and solutions",
+    "authors": [
+      {
+        "family": "Polzin",
+        "given": "Friedemann"
+      }
+    ],
+    "year": 2017,
+    "journal": "Renewable and Sustainable Energy Reviews",
+    "volume": "77",
+    "issue": "",
+    "pages": "525-535",
+    "doi": "10.1016/j.rser.2017.04.007",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1364032117305099",
+    "publisher": "Elsevier BV",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.rser.2017.04.007",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016%2Fj.rser.2017.04.007"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Polzin, F.\nMobilizing private finance for low-carbon innovation: a systematic review of barriers and solutions.\n\\textit{Renew.\\ Sustain.\\ Energy Rev.} \\textbf{2017}, \\textit{77}, 525--535.",
+    "corrections_and_limits": [],
+    "relevance": "Review of finance barriers to low-carbon innovation; general motivation rather than a direct estimate for the current firms.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref7}\nPolzin, F.\nMobilizing private finance for low-carbon innovation -- A systematic review of barriers and solutions.\n\\textit{Renewable and Sustainable Energy Reviews} \\textbf{2017}, \\textit{77}, 525--535.\n\\url{https://doi.org/10.1016/j.rser.2017.04.007}"
+  },
+  "ref9": {
+    "key": "ref9",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "The Severity of Supply Chain Disruptions: Design Characteristics and Mitigation Capabilities",
+    "authors": [
+      {
+        "family": "Craighead",
+        "given": "Christopher W."
+      },
+      {
+        "family": "Blackhurst",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Rungtusanatham",
+        "given": "M. Johnny"
+      },
+      {
+        "family": "Handfield",
+        "given": "Robert B."
+      }
+    ],
+    "year": 2007,
+    "journal": "Decision Sciences",
+    "volume": "38",
+    "issue": "1",
+    "pages": "131-156",
+    "doi": "10.1111/j.1540-5915.2007.00151.x",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-5915.2007.00151.x",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fj.1540-5915.2007.00151.x",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1111%2Fj.1540-5915.2007.00151.x"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Craighead, C.W.; Blackhurst, J.; Rungtusanatham, M.J.; Handfield, R.B.\nThe severity of supply chain disruptions: design characteristics and mitigation capabilities.\n\\textit{Decis.\\ Sci.} \\textbf{2007}, \\textit{38}, 131--156.",
+    "corrections_and_limits": [],
+    "relevance": "Operational supply-chain disruption severity and mitigation concepts; does not validate a generic financial ratio as observed recovery.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref9}\nCraighead, C.W.; Blackhurst, J.; Rungtusanatham, M.J.; Handfield, R.B.\nThe Severity of Supply Chain Disruptions: Design Characteristics and Mitigation Capabilities.\n\\textit{Decision Sciences} \\textbf{2007}, \\textit{38}, 131--156.\n\\url{https://doi.org/10.1111/j.1540-5915.2007.00151.x}"
+  },
+  "ref14": {
+    "key": "ref14",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Digital Economics",
+    "authors": [
+      {
+        "family": "Goldfarb",
+        "given": "Avi"
+      },
+      {
+        "family": "Tucker",
+        "given": "Catherine"
+      }
+    ],
+    "year": 2019,
+    "journal": "Journal of Economic Literature",
+    "volume": "57",
+    "issue": "1",
+    "pages": "3-43",
+    "doi": "10.1257/jel.20171452",
+    "url": "https://pubs.aeaweb.org/doi/10.1257/jel.20171452",
+    "publisher": "American Economic Association",
+    "evidence_url": "https://api.crossref.org/works/10.1257%2Fjel.20171452",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1257%2Fjel.20171452"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Goldfarb, A.; Tucker, C.\nDigital economics.\n\\textit{J.\\ Econ.\\ Lit.} \\textbf{2019}, \\textit{57}, 3--43.",
+    "corrections_and_limits": [],
+    "relevance": "Economic consequences of digital technology; conceptual background, not validation of a specific annual-report dictionary.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref14}\nGoldfarb, A.; Tucker, C.\nDigital Economics.\n\\textit{Journal of Economic Literature} \\textbf{2019}, \\textit{57}, 3--43.\n\\url{https://doi.org/10.1257/jel.20171452}"
+  },
+  "ref20": {
+    "key": "ref20",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Viability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak",
+    "authors": [
+      {
+        "family": "Ivanov",
+        "given": "Dmitry"
+      },
+      {
+        "family": "Dolgui",
+        "given": "Alexandre"
+      }
+    ],
+    "year": 2020,
+    "journal": "International Journal of Production Research",
+    "volume": "58",
+    "issue": "10",
+    "pages": "2904-2915",
+    "doi": "10.1080/00207543.2020.1750727",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/00207543.2020.1750727",
+    "publisher": "Informa UK Limited",
+    "evidence_url": "https://api.crossref.org/works/10.1080%2F00207543.2020.1750727",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1080%2F00207543.2020.1750727"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Ivanov, D.; Dolgui, A.\nViability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak.\n\\textit{Int.\\ J.\\ Prod.\\ Res.} \\textbf{2020}, \\textit{58}, 2904--2915.",
+    "corrections_and_limits": [],
+    "relevance": "Network viability/survivability concepts motivated by COVID-19; not an empirical estimate of these firms' disruption recovery.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref20}\nIvanov, D.; Dolgui, A.\nViability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak.\n\\textit{International Journal of Production Research} \\textbf{2020}, \\textit{58}, 2904--2915.\n\\url{https://doi.org/10.1080/00207543.2020.1750727}"
+  },
+  "ref29": {
+    "key": "ref29",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Building the Resilient Supply Chain",
+    "authors": [
+      {
+        "family": "Christopher",
+        "given": "Martin"
+      },
+      {
+        "family": "Peck",
+        "given": "Helen"
+      }
+    ],
+    "year": 2004,
+    "journal": "The International Journal of Logistics Management",
+    "volume": "15",
+    "issue": "2",
+    "pages": "1-14",
+    "doi": "10.1108/09574090410700275",
+    "url": "http://www.emerald.com/ijlm/article/15/2/1-14/133299",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2F09574090410700275",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2F09574090410700275"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Christopher, M.; Peck, H.\nBuilding the resilient supply chain.\n\\textit{Int.\\ J.\\ Logist.\\ Manag.} \\textbf{2004}, \\textit{15}, 1--14.",
+    "corrections_and_limits": [],
+    "relevance": "Supply-chain resilience concepts and managerial mechanisms; does not establish that ordinary accounting performance is a recovery measure.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref29}\nChristopher, M.; Peck, H.\nBuilding the Resilient Supply Chain.\n\\textit{The International Journal of Logistics Management} \\textbf{2004}, \\textit{15}, 1--14.\n\\url{https://doi.org/10.1108/09574090410700275}"
+  },
+  "ref30": {
+    "key": "ref30",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Understanding the concept of supply chain resilience",
+    "authors": [
+      {
+        "family": "Ponomarov",
+        "given": "Serhiy Y."
+      },
+      {
+        "family": "Holcomb",
+        "given": "Mary C."
+      }
+    ],
+    "year": 2009,
+    "journal": "The International Journal of Logistics Management",
+    "volume": "20",
+    "issue": "1",
+    "pages": "124-143",
+    "doi": "10.1108/09574090910954873",
+    "url": "http://www.emerald.com/ijlm/article/20/1/124-143/136917",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2F09574090910954873",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2F09574090910954873"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Ponomarov, S.Y.; Holcomb, M.C.\nUnderstanding the concept of supply chain resilience.\n\\textit{Int.\\ J.\\ Logist.\\ Manag.} \\textbf{2009}, \\textit{20}, 124--143.",
+    "corrections_and_limits": [],
+    "relevance": "Conceptual definition of supply-chain resilience; useful to distinguish resilience from ordinary performance.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref30}\nPonomarov, S.Y.; Holcomb, M.C.\nUnderstanding the concept of supply chain resilience.\n\\textit{The International Journal of Logistics Management} \\textbf{2009}, \\textit{20}, 124--143.\n\\url{https://doi.org/10.1108/09574090910954873}"
+  },
+  "ref31": {
+    "key": "ref31",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Research on the phenomenon of supply chain resilience: A systematic review and paths for further investigation",
+    "authors": [
+      {
+        "family": "Hohenstein",
+        "given": "Nils-Ole"
+      },
+      {
+        "family": "Feisel",
+        "given": "Edda"
+      },
+      {
+        "family": "Hartmann",
+        "given": "Evi"
+      },
+      {
+        "family": "Giunipero",
+        "given": "Larry"
+      }
+    ],
+    "year": 2015,
+    "journal": "International Journal of Physical Distribution & Logistics Management",
+    "volume": "45",
+    "issue": "1/2",
+    "pages": "90-117",
+    "doi": "10.1108/ijpdlm-05-2013-0128",
+    "url": "http://www.emerald.com/ijpdlm/article/45/1-2/90-117/162101",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FIJPDLM-05-2013-0128",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2FIJPDLM-05-2013-0128"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Hohenstein, N.O.; Feisel, E.; Hartmann, E.; Giunipero, L.\nResearch on the phenomenon of supply chain resilience: a systematic review and paths for further investigation.\n\\textit{Int.\\ J.\\ Phys.\\ Distrib.\\ Logist.\\ Manag.} \\textbf{2015}, \\textit{45}, 90--117.",
+    "corrections_and_limits": [
+      "Crossref stores the systematic-review phrase in its subtitle field; both title and subtitle are retained."
+    ],
+    "relevance": "Review of operational supply-chain resilience; background and construct boundaries rather than validation of the rebuilt proxy.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref31}\nHohenstein, N.-O.; Feisel, E.; Hartmann, E.; Giunipero, L.\nResearch on the phenomenon of supply chain resilience: A systematic review and paths for further investigation.\n\\textit{International Journal of Physical Distribution \\& Logistics Management} \\textbf{2015}, \\textit{45}, 90--117.\n\\url{https://doi.org/10.1108/ijpdlm-05-2013-0128}"
+  },
+  "ref34": {
+    "key": "ref34",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Supply chain resilience: definition, review and theoretical foundations for further study",
+    "authors": [
+      {
+        "family": "Tukamuhabwa",
+        "given": "Benjamin R."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Mark"
+      },
+      {
+        "family": "Busby",
+        "given": "Jerry"
+      },
+      {
+        "family": "Zorzini",
+        "given": "Marta"
+      }
+    ],
+    "year": 2015,
+    "journal": "International Journal of Production Research",
+    "volume": "53",
+    "issue": "18",
+    "pages": "5592-5623",
+    "doi": "10.1080/00207543.2015.1037934",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/00207543.2015.1037934",
+    "publisher": "Informa UK Limited",
+    "evidence_url": "https://api.crossref.org/works/10.1080%2F00207543.2015.1037934",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1080%2F00207543.2015.1037934"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Tukamuhabwa, B.R.; Stevenson, M.; Busby, J.; Zorzini, M.\nSupply chain resilience: definition, review and theoretical foundations for further study.\n\\textit{Int.\\ J.\\ Prod.\\ Res.} \\textbf{2015}, \\textit{53}, 5592--5623.",
+    "corrections_and_limits": [],
+    "relevance": "Definition/review/theoretical foundations for supply-chain resilience; not a direct source for accounting-index weights.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref34}\nTukamuhabwa, B.R.; Stevenson, M.; Busby, J.; Zorzini, M.\nSupply chain resilience: definition, review and theoretical foundations for further study.\n\\textit{International Journal of Production Research} \\textbf{2015}, \\textit{53}, 5592--5623.\n\\url{https://doi.org/10.1080/00207543.2015.1037934}"
+  },
+  "ref37": {
+    "key": "ref37",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "The role of collaboration in supply chain resilience",
+    "authors": [
+      {
+        "family": "Scholten",
+        "given": "Kirstin"
+      },
+      {
+        "family": "Schilder",
+        "given": "Sanne"
+      }
+    ],
+    "year": 2015,
+    "journal": "Supply Chain Management: An International Journal",
+    "volume": "20",
+    "issue": "4",
+    "pages": "471-484",
+    "doi": "10.1108/scm-11-2014-0386",
+    "url": "http://www.emerald.com/scm/article/20/4/471-484/342633",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FSCM-11-2014-0386",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2FSCM-11-2014-0386"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Scholten, K.; Schilder, S.\nThe role of collaboration in supply chain resilience.\n\\textit{Supply Chain Manag.} \\textbf{2015}, \\textit{20}, 471--484.",
+    "corrections_and_limits": [],
+    "relevance": "Collaboration and supply-chain resilience; conceptual mechanism support, not evidence of actual collaboration measured by a financial ratio.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref37}\nScholten, K.; Schilder, S.\nThe role of collaboration in supply chain resilience.\n\\textit{Supply Chain Management: An International Journal} \\textbf{2015}, \\textit{20}, 471--484.\n\\url{https://doi.org/10.1108/scm-11-2014-0386}"
+  },
+  "ref41": {
+    "key": "ref41",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Co-creation experiences: The next practice in value creation",
+    "authors": [
+      {
+        "family": "Prahalad",
+        "given": "C.K."
+      },
+      {
+        "family": "Ramaswamy",
+        "given": "Venkat"
+      }
+    ],
+    "year": 2004,
+    "journal": "Journal of Interactive Marketing",
+    "volume": "18",
+    "issue": "3",
+    "pages": "5-14",
+    "doi": "10.1002/dir.20015",
+    "url": "https://journals.sagepub.com/doi/10.1002/dir.20015",
+    "publisher": "SAGE Publications",
+    "evidence_url": "https://api.crossref.org/works/10.1002%2Fdir.20015",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1002%2Fdir.20015"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Prahalad, C.K.; Ramaswamy, V.\nCo-creation experiences: the next practice in value creation.\n\\textit{J.\\ Interact.\\ Mark.} \\textbf{2004}, \\textit{18}, 5--14.",
+    "corrections_and_limits": [],
+    "relevance": "Optional customer co-creation/experience background. Omit if customer experience or value co-creation is no longer analyzed; it is not evidence for digital disclosure or working-capital measurement.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref41}\nPrahalad, C.K.; Ramaswamy, V.\nCo-creation experiences: The next practice in value creation.\n\\textit{Journal of Interactive Marketing} \\textbf{2004}, \\textit{18}, 5--14.\n\\url{https://doi.org/10.1002/dir.20015}"
+  },
+  "ref45": {
+    "key": "ref45",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Ensuring Supply Chain Resilience: Development and Implementation of an Assessment Tool",
+    "authors": [
+      {
+        "family": "Pettit",
+        "given": "Timothy J."
+      },
+      {
+        "family": "Croxton",
+        "given": "Keely L."
+      },
+      {
+        "family": "Fiksel",
+        "given": "Joseph"
+      }
+    ],
+    "year": 2013,
+    "journal": "Journal of Business Logistics",
+    "volume": "34",
+    "issue": "1",
+    "pages": "46-76",
+    "doi": "10.1111/jbl.12009",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jbl.12009",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjbl.12009",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1111%2Fjbl.12009"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Pettit, T.J.; Croxton, K.L.; Fiksel, J.\nEnsuring supply chain resilience: development and implementation of an assessment tool.\n\\textit{J.\\ Bus.\\ Logist.} \\textbf{2013}, \\textit{34}, 46--76.",
+    "corrections_and_limits": [],
+    "relevance": "A supply-chain resilience assessment tool; relevant construct background but its tool is not interchangeable with a financial proxy.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref45}\nPettit, T.J.; Croxton, K.L.; Fiksel, J.\nEnsuring Supply Chain Resilience: Development and Implementation of an Assessment Tool.\n\\textit{Journal of Business Logistics} \\textbf{2013}, \\textit{34}, 46--76.\n\\url{https://doi.org/10.1111/jbl.12009}"
+  },
+  "ref50": {
+    "key": "ref50",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Focusing the financial flow of supply chains: An empirical investigation of financial supply chain management",
+    "authors": [
+      {
+        "family": "Wuttke",
+        "given": "David A."
+      },
+      {
+        "family": "Blome",
+        "given": "Constantin"
+      },
+      {
+        "family": "Henke",
+        "given": "Michael"
+      }
+    ],
+    "year": 2013,
+    "journal": "International Journal of Production Economics",
+    "volume": "145",
+    "issue": "2",
+    "pages": "773-789",
+    "doi": "10.1016/j.ijpe.2013.05.031",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0925527313002740",
+    "publisher": "Elsevier BV",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.ijpe.2013.05.031",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016%2Fj.ijpe.2013.05.031"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Wuttke, D.A.; Blome, C.; Henke, M.\nFocusing the financial flow of supply chains: an empirical investigation of financial supply chain management.\n\\textit{Int.\\ J.\\ Prod.\\ Econ.} \\textbf{2013}, \\textit{145}, 773--789.",
+    "corrections_and_limits": [],
+    "relevance": "Financial supply-chain management and financial flows. Ordinary accounting ratios alone do not identify adoption of a supply-chain-finance program.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref50}\nWuttke, D.A.; Blome, C.; Henke, M.\nFocusing the financial flow of supply chains: An empirical investigation of financial supply chain management.\n\\textit{International Journal of Production Economics} \\textbf{2013}, \\textit{145}, 773--789.\n\\url{https://doi.org/10.1016/j.ijpe.2013.05.031}"
+  },
+  "ref51": {
+    "key": "ref51",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Does finance solve the supply chain financing problem?",
+    "authors": [
+      {
+        "family": "Caniato",
+        "given": "Federico"
+      },
+      {
+        "family": "Gelsomino",
+        "given": "Luca Mattia"
+      },
+      {
+        "family": "Perego",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Ronchi",
+        "given": "Stefano"
+      }
+    ],
+    "year": 2016,
+    "journal": "Supply Chain Management: An International Journal",
+    "volume": "21",
+    "issue": "5",
+    "pages": "534-549",
+    "doi": "10.1108/scm-11-2015-0436",
+    "url": "http://www.emerald.com/scm/article/21/5/534-549/355767",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FSCM-11-2015-0436",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2FSCM-11-2015-0436"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Caniato, F.; Gelsomino, L.M.; Perego, A.; Ronchi, S.\nDoes finance solve the supply chain financing problem?\n\\textit{Supply Chain Manag.} \\textbf{2016}, \\textit{21}, 534--549.",
+    "corrections_and_limits": [],
+    "relevance": "Exploratory case evidence on supply-chain-finance adoption; a working-capital ratio is not direct evidence of such adoption.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref51}\nCaniato, F.; Gelsomino, L.M.; Perego, A.; Ronchi, S.\nDoes finance solve the supply chain financing problem?\n\\textit{Supply Chain Management: An International Journal} \\textbf{2016}, \\textit{21}, 534--549.\n\\url{https://doi.org/10.1108/scm-11-2015-0436}"
+  },
+  "ref53": {
+    "key": "ref53",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Firm Resources and Sustained Competitive Advantage",
+    "authors": [
+      {
+        "family": "Barney",
+        "given": "Jay"
+      }
+    ],
+    "year": 1991,
+    "journal": "Journal of Management",
+    "volume": "17",
+    "issue": "1",
+    "pages": "99-120",
+    "doi": "10.1177/014920639101700108",
+    "url": "https://journals.sagepub.com/doi/10.1177/014920639101700108",
+    "publisher": "SAGE Publications",
+    "evidence_url": "https://api.crossref.org/works/10.1177%2F014920639101700108",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1177%2F014920639101700108"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Barney, J.\nFirm resources and sustained competitive advantage.\n\\textit{J.\\ Manage.} \\textbf{1991}, \\textit{17}, 99--120.",
+    "corrections_and_limits": [],
+    "relevance": "Resource-based theory; conceptual framing only, not identification or measurement validation.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref53}\nBarney, J.\nFirm Resources and Sustained Competitive Advantage.\n\\textit{Journal of Management} \\textbf{1991}, \\textit{17}, 99--120.\n\\url{https://doi.org/10.1177/014920639101700108}"
+  },
+  "ref54": {
+    "key": "ref54",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Dynamic capabilities and strategic management",
+    "authors": [
+      {
+        "family": "Teece",
+        "given": "David J."
+      },
+      {
+        "family": "Pisano",
+        "given": "Gary"
+      },
+      {
+        "family": "Shuen",
+        "given": "Amy"
+      }
+    ],
+    "year": 1997,
+    "journal": "Strategic Management Journal",
+    "volume": "18",
+    "issue": "7",
+    "pages": "509-533",
+    "doi": "10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1002%2F%28SICI%291097-0266%28199708%2918%3A7%3C509%3A%3AAID-SMJ882%3E3.0.CO%3B2-Z",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1002%2F%28SICI%291097-0266%28199708%2918%3A7%3C509%3A%3AAID-SMJ882%3E3.0.CO%3B2-Z"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Teece, D.J.; Pisano, G.; Shuen, A.\nDynamic capabilities and strategic management.\n\\textit{Strateg.\\ Manage.\\ J.} \\textbf{1997}, \\textit{18}, 509--533.",
+    "corrections_and_limits": [],
+    "relevance": "Dynamic-capabilities theory; conceptual framing only, not evidence that report word counts measure deployed capabilities.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref54}\nTeece, D.J.; Pisano, G.; Shuen, A.\nDynamic capabilities and strategic management.\n\\textit{Strategic Management Journal} \\textbf{1997}, \\textit{18}, 509--533.\n\\url{https://doi.org/10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z}"
+  },
+  "ref60": {
+    "key": "ref60",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "The Relational View: Cooperative Strategy and Sources of Interorganizational Competitive Advantage",
+    "authors": [
+      {
+        "family": "Dyer",
+        "given": "Jeffrey H."
+      },
+      {
+        "family": "Singh",
+        "given": "Harbir"
+      }
+    ],
+    "year": 1998,
+    "journal": "The Academy of Management Review",
+    "volume": "23",
+    "issue": "4",
+    "pages": "660-679",
+    "doi": "10.5465/amr.1998.1255632",
+    "url": "https://journals.aom.org/doi/10.5465/amr.1998.1255632",
+    "publisher": "Academy of Management",
+    "evidence_url": "https://api.crossref.org/works/10.5465%2Famr.1998.1255632",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.5465%2Famr.1998.1255632",
+      "https://journals.aom.org/doi/10.5465/amr.1998.1255632",
+      "https://journals.aom.org/toc/amr/23/4"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Dyer, J.H.; Singh, H.\nThe relational view: cooperative strategy and sources of interorganizational competitive advantage.\n\\textit{Acad.\\ Manage.\\ Rev.} \\textbf{1998}, \\textit{23}, 660--679.",
+    "corrections_and_limits": [
+      "The requested AOM DOI resolves in Crossref to the JSTOR DOI record, which lists only first page 660. The AOM publisher issue contents independently confirms pages 660-679; the AOM landing page confirms its own DOI and authors."
+    ],
+    "relevance": "Relational rents and interfirm resources/routines; conceptual framing, not a direct validation of a firm-level accounting proxy.",
+    "alternate_doi": "10.2307/259056",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref60}\nDyer, J.H.; Singh, H.\nThe Relational View: Cooperative Strategy and Sources of Interorganizational Competitive Advantage.\n\\textit{The Academy of Management Review} \\textbf{1998}, \\textit{23}, 660--679.\n\\url{https://doi.org/10.5465/amr.1998.1255632}"
+  },
+  "ref64": {
+    "key": "ref64",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "The influence of relational competencies on supply chain resilience: a relational view",
+    "authors": [
+      {
+        "family": "Wieland",
+        "given": "Andreas"
+      },
+      {
+        "family": "Wallenburg",
+        "given": "Carl Marcus"
+      }
+    ],
+    "year": 2013,
+    "journal": "International Journal of Physical Distribution & Logistics Management",
+    "volume": "43",
+    "issue": "4",
+    "pages": "300-320",
+    "doi": "10.1108/ijpdlm-08-2012-0243",
+    "url": "http://www.emerald.com/ijpdlm/article/43/4/300-320/162541",
+    "publisher": "Emerald",
+    "evidence_url": "https://api.crossref.org/works/10.1108%2FIJPDLM-08-2012-0243",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1108%2FIJPDLM-08-2012-0243"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Wieland, A.; Wallenburg, C.M.\nThe influence of relational competencies on supply chain resilience: a relational view.\n\\textit{Int.\\ J.\\ Phys.\\ Distrib.\\ Logist.\\ Manag.} \\textbf{2013}, \\textit{43}, 300--320.",
+    "corrections_and_limits": [],
+    "relevance": "Relational competencies and resilience; conceptual mechanism support, not direct measurement of these competencies in the rebuilt data.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref64}\nWieland, A.; Wallenburg, C.M.\nThe influence of relational competencies on supply chain resilience: a relational view.\n\\textit{International Journal of Physical Distribution \\& Logistics Management} \\textbf{2013}, \\textit{43}, 300--320.\n\\url{https://doi.org/10.1108/ijpdlm-08-2012-0243}"
+  },
+  "ref66": {
+    "key": "ref66",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "A Supply Chain View of the Resilient Enterprise",
+    "authors": [
+      {
+        "family": "Sheffi",
+        "given": "Yossi"
+      },
+      {
+        "family": "Rice",
+        "given": "James B.",
+        "suffix": "Jr."
+      }
+    ],
+    "year": 2005,
+    "journal": "MIT Sloan Management Review",
+    "volume": "47",
+    "issue": "1",
+    "pages": "41-48",
+    "doi": "",
+    "url": "https://shop.sloanreview.mit.edu/store/a-supply-chain-view-of-the-resilient-enterprise",
+    "evidence_url": "https://web.mit.edu/scresponse/repository/Sheffi_Rice_SC_View_of_the_Resilient_Enterprise_Fall_2005.pdf",
+    "evidence_urls": [
+      "https://shop.sloanreview.mit.edu/store/a-supply-chain-view-of-the-resilient-enterprise",
+      "https://web.mit.edu/scresponse/repository/Sheffi_Rice_SC_View_of_the_Resilient_Enterprise_Fall_2005.pdf"
+    ],
+    "verification_method": "Publisher store metadata and MIT-hosted original reprint identify authors, Fall 2005 Volume 47 Number 1, and printed article pages 41-48.",
+    "original_record": "Sheffi, Y.; Rice, J.B.\nA supply chain view of the resilient enterprise.\n\\textit{MIT Sloan Manag.\\ Rev.} \\textbf{2005}, \\textit{47}, 41--48.",
+    "corrections_and_limits": [
+      "Retain Rice Jr.'s suffix. No DOI was verified, so no DOI is invented."
+    ],
+    "relevance": "Observed disruption phases, recovery, redundancy and flexibility; useful for explaining why an identifiable disruption and recovery trajectory differ from ordinary financial performance.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref66}\nSheffi, Y.; Rice, J.B., Jr.\nA Supply Chain View of the Resilient Enterprise.\n\\textit{MIT Sloan Management Review} \\textbf{2005}, \\textit{47}, 41--48.\n\\url{https://shop.sloanreview.mit.edu/store/a-supply-chain-view-of-the-resilient-enterprise}"
+  },
+  "ref72": {
+    "key": "ref72",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "A Contingent Resource‐Based Perspective of Supply Chain Resilience and Robustness",
+    "authors": [
+      {
+        "family": "Brandon‐Jones",
+        "given": "Emma"
+      },
+      {
+        "family": "Squire",
+        "given": "Brian"
+      },
+      {
+        "family": "Autry",
+        "given": "Chad W."
+      },
+      {
+        "family": "Petersen",
+        "given": "Kenneth J."
+      }
+    ],
+    "year": 2014,
+    "journal": "Journal of Supply Chain Management",
+    "volume": "50",
+    "issue": "3",
+    "pages": "55-73",
+    "doi": "10.1111/jscm.12050",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jscm.12050",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjscm.12050",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1111%2Fjscm.12050"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Brandon-Jones, E.; Squire, B.; Autry, C.W.; Petersen, K.J.\nA contingent resource-based perspective of supply chain resilience and robustness.\n\\textit{J.\\ Supply Chain Manag.} \\textbf{2014}, \\textit{50}, 55--73.",
+    "corrections_and_limits": [],
+    "relevance": "Supply-chain resilience/robustness and resource contingencies; conceptual distinction rather than a validated financial outcome measure.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref72}\nBrandon-Jones, E.; Squire, B.; Autry, C.W.; Petersen, K.J.\nA Contingent Resource-Based Perspective of Supply Chain Resilience and Robustness.\n\\textit{Journal of Supply Chain Management} \\textbf{2014}, \\textit{50}, 55--73.\n\\url{https://doi.org/10.1111/jscm.12050}"
+  },
+  "ref73": {
+    "key": "ref73",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Firm's resilience to supply chain disruptions: Scale development and empirical examination",
+    "authors": [
+      {
+        "family": "Ambulkar",
+        "given": "Saurabh"
+      },
+      {
+        "family": "Blackhurst",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Grawe",
+        "given": "Scott"
+      }
+    ],
+    "year": 2015,
+    "journal": "Journal of Operations Management",
+    "volume": "33-34",
+    "issue": "1",
+    "pages": "111-122",
+    "doi": "10.1016/j.jom.2014.11.002",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2014.11.002",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.jom.2014.11.002",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016%2Fj.jom.2014.11.002"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Ambulkar, S.; Blackhurst, J.; Grawe, S.\nFirm's resilience to supply chain disruptions: scale development and empirical examination.\n\\textit{J.\\ Oper.\\ Manag.} \\textbf{2015}, \\textit{33--34}, 111--122.",
+    "corrections_and_limits": [
+      "Use the 2015 journal-volume year. Crossref's first online publication date is 18 November 2014, while published-print is January 2015; the original citation's 2015 year is correct."
+    ],
+    "relevance": "Scale development for firm resilience to supply-chain disruptions; the survey scale is not the same measure as an accounting resilience proxy.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref73}\nAmbulkar, S.; Blackhurst, J.; Grawe, S.\nFirm's resilience to supply chain disruptions: Scale development and empirical examination.\n\\textit{Journal of Operations Management} \\textbf{2015}, \\textit{33--34}, 111--122.\n\\url{https://doi.org/10.1016/j.jom.2014.11.002}"
+  },
+  "ref77": {
+    "key": "ref77",
+    "metadata_status": "verified",
+    "type": "book",
+    "title": "Econometric Analysis of Cross Section and Panel Data",
+    "authors": [
+      {
+        "family": "Wooldridge",
+        "given": "Jeffrey M."
+      }
+    ],
+    "year": 2010,
+    "edition": "2",
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "extent_pages": 1096,
+    "publisher": "The MIT Press",
+    "address": "Cambridge, MA, USA",
+    "isbn": "9780262232586",
+    "doi": "",
+    "url": "https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/",
+    "evidence_url": "https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/",
+    "evidence_urls": [
+      "https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/"
+    ],
+    "verification_method": "Primary MIT Press catalog verifies author, title, second edition, hardcover ISBN, 1 October 2010 publication date and 1096-page extent.",
+    "original_record": "Wooldridge, J.M.\n\\textit{Econometric Analysis of Cross Section and Panel Data}, 2nd ed.;\nMIT Press: Cambridge, MA, USA, 2010.",
+    "corrections_and_limits": [
+      "Original core metadata agrees. The complete book text was not inspected; catalog verification is not a claim to have checked every econometric theorem or a specific uncited page."
+    ],
+    "relevance": "Standard cross-section/panel econometric assumptions and methods; generic methods reference, not proof of identification in this application.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref77}\nWooldridge, J.M.\n\\textit{Econometric Analysis of Cross Section and Panel Data}, 2nd ed.; The MIT Press: Cambridge, MA, USA, 2010.\n\\url{https://mitpress.mit.edu/9780262232586/econometric-analysis-of-cross-section-and-panel-data/}"
+  },
+  "ref78": {
+    "key": "ref78",
+    "metadata_status": "verified",
+    "type": "book",
+    "title": "Mostly Harmless Econometrics: An Empiricist's Companion",
+    "authors": [
+      {
+        "family": "Angrist",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Pischke",
+        "given": "Jörn-Steffen"
+      }
+    ],
+    "year": 2009,
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "extent_pages": 392,
+    "publisher": "Princeton University Press",
+    "address": "Princeton, NJ, USA",
+    "isbn": "9780691120355",
+    "doi": "",
+    "url": "https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics",
+    "evidence_url": "https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics",
+    "evidence_urls": [
+      "https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics",
+      "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1"
+    ],
+    "verification_method": "Primary Princeton University Press paperback catalog verifies author names, title, ISBN, 4 January 2009 publication and 2009 copyright.",
+    "original_record": "Angrist, J.D.; Pischke, J.S.\n\\textit{Mostly Harmless Econometrics: An Empiricist's Companion};\nPrinceton University Press: Princeton, NJ, USA, 2009.",
+    "corrections_and_limits": [
+      "The paperback edition is explicitly dated 2009. A different ebook product page displays 15 December 2008 release and 2009 copyright; this is an edition/date distinction, not a reason to change the print citation to 2008. Preserve the hyphen in Pischke's given name when producing initials. Full book text was not inspected."
+    ],
+    "relevance": "Applied econometric identification and inference; fixed effects alone do not establish a causal effect.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref78}\nAngrist, J.D.; Pischke, J.-S.\n\\textit{Mostly Harmless Econometrics: An Empiricist's Companion}; Princeton University Press: Princeton, NJ, USA, 2009.\n\\url{https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics}"
+  },
+  "ref80": {
+    "key": "ref80",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Reconsidering Baron and Kenny: Myths and Truths about Mediation Analysis",
+    "authors": [
+      {
+        "family": "Zhao",
+        "given": "Xinshu"
+      },
+      {
+        "family": "Lynch",
+        "given": "John G.",
+        "suffix": "Jr."
+      },
+      {
+        "family": "Chen",
+        "given": "Qimei"
+      }
+    ],
+    "year": 2010,
+    "journal": "Journal of Consumer Research",
+    "volume": "37",
+    "issue": "2",
+    "pages": "197-206",
+    "doi": "10.1086/651257",
+    "url": "https://academic.oup.com/jcr/article-lookup/doi/10.1086/651257",
+    "publisher": "Oxford University Press (OUP)",
+    "evidence_url": "https://api.crossref.org/works/10.1086%2F651257",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1086%2F651257"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Zhao, X.; Lynch, J.G.; Chen, Q.\nReconsidering Baron and Kenny: myths and truths about mediation analysis.\n\\textit{J.\\ Consum.\\ Res.} \\textbf{2010}, \\textit{37}, 197--206.",
+    "corrections_and_limits": [
+      "Retain author John G. Lynch Jr.'s suffix, omitted in the legacy entry."
+    ],
+    "relevance": "Mediation taxonomy and testing; statistical mediation terminology does not remove observational identification requirements.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref80}\nZhao, X.; Lynch, J.G., Jr.; Chen, Q.\nReconsidering Baron and Kenny: Myths and Truths about Mediation Analysis.\n\\textit{Journal of Consumer Research} \\textbf{2010}, \\textit{37}, 197--206.\n\\url{https://doi.org/10.1086/651257}"
+  },
+  "ref81": {
+    "key": "ref81",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models",
+    "authors": [
+      {
+        "family": "Preacher",
+        "given": "Kristopher J."
+      },
+      {
+        "family": "Hayes",
+        "given": "Andrew F."
+      }
+    ],
+    "year": 2008,
+    "journal": "Behavior Research Methods",
+    "volume": "40",
+    "issue": "3",
+    "pages": "879-891",
+    "doi": "10.3758/brm.40.3.879",
+    "url": "http://link.springer.com/10.3758/BRM.40.3.879",
+    "publisher": "Springer Science and Business Media LLC",
+    "evidence_url": "https://api.crossref.org/works/10.3758%2FBRM.40.3.879",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.3758%2FBRM.40.3.879",
+      "https://link.springer.com/article/10.3758/BRM.40.3.879",
+      "https://quantpsy.org/pubs/preacher_hayes_2008b.pdf"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Preacher, K.J.; Hayes, A.F.\nAsymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models.\n\\textit{Behav.\\ Res.\\ Methods} \\textbf{2008}, \\textit{40}, 879--891.",
+    "corrections_and_limits": [
+      "This is the same previously verified PreacherHayes2008 work. Cite one key, not duplicate bibliography entries. The author-hosted original was checked in the earlier source-verification task."
+    ],
+    "relevance": "Multiple-mediator estimation and resampling; same-sample linear OLS total/direct/indirect decomposition and coefficient identity. Bootstrap uncertainty does not itself establish causality.",
+    "aliases": [
+      "PreacherHayes2008"
+    ],
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref81}\nPreacher, K.J.; Hayes, A.F.\nAsymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models.\n\\textit{Behavior Research Methods} \\textbf{2008}, \\textit{40}, 879--891.\n\\url{https://doi.org/10.3758/brm.40.3.879}"
+  },
+  "ref95": {
+    "key": "ref95",
+    "metadata_status": "verified",
+    "type": "incollection",
+    "title": "Endogeneity in Empirical Corporate Finance",
+    "authors": [
+      {
+        "family": "Roberts",
+        "given": "Michael R."
+      },
+      {
+        "family": "Whited",
+        "given": "Toni M."
+      }
+    ],
+    "year": 2013,
+    "journal": "",
+    "volume": "2",
+    "issue": "",
+    "pages": "493-572",
+    "doi": "10.1016/b978-0-44-453594-8.00007-0",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/B9780444535948000070",
+    "publisher": "Elsevier",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2FB978-0-44-453594-8.00007-0",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016%2FB978-0-44-453594-8.00007-0",
+      "https://www.sciencedirect.com/science/article/abs/pii/B9780444535948000070",
+      "https://shop.elsevier.com/books/handbook-of-the-economics-of-finance/constantinides/978-0-444-53594-8"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "Roberts, M.R.; Whited, T.M.\nEndogeneity in empirical corporate finance.\nIn \\textit{Handbook of the Economics of Finance};\nConstantinides, G.M., Harris, M., Stulz, R.M., Eds.; Elsevier: Amsterdam, The Netherlands, 2013; Volume~2, pp.~493--572.",
+    "corrections_and_limits": [
+      "Crossref appends a superscript footnote marker as the digit 1 in the title; this is not title text and is removed. The publisher chapter page confirms 2013, Volume 2 Part A and pages 493-572; the publisher's Volume 2A catalog confirms editors. The legacy Volume 2 is made more specific as Part A."
+    ],
+    "relevance": "Sources and treatment of endogeneity in corporate finance; a methodological warning/reference rather than a remedy implemented merely by citation.",
+    "booktitle": "Handbook of the Economics of Finance",
+    "part": "A",
+    "chapter": "7",
+    "editors": [
+      {
+        "family": "Constantinides",
+        "given": "George M."
+      },
+      {
+        "family": "Harris",
+        "given": "Milton"
+      },
+      {
+        "family": "Stulz",
+        "given": "Rene M."
+      }
+    ],
+    "address": "Amsterdam, The Netherlands",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ref95}\nRoberts, M.R.; Whited, T.M.\nEndogeneity in Empirical Corporate Finance.\nIn \\textit{Handbook of the Economics of Finance}; Constantinides, G.M.; Harris, M.; Stulz, R.M., Eds.; Elsevier: Amsterdam, The Netherlands, 2013; Volume~2, Part~A, pp.~493--572.\n\\url{https://doi.org/10.1016/b978-0-44-453594-8.00007-0}"
+  },
+  "Deloof2003": {
+    "key": "Deloof2003",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Does Working Capital Management Affect Profitability of Belgian Firms?",
+    "authors": [
+      {
+        "family": "Deloof",
+        "given": "Marc"
+      }
+    ],
+    "year": 2003,
+    "journal": "Journal of Business Finance & Accounting",
+    "volume": "30",
+    "issue": "3-4",
+    "pages": "573-588",
+    "doi": "10.1111/1468-5957.00008",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1468-5957.00008",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2F1468-5957.00008",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1111%2F1468-5957.00008",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-5957.00008"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "",
+    "corrections_and_limits": [],
+    "relevance": "Working-capital measures, receivable/payable/inventory days and cash-conversion cycle. Not a supply-chain disruption/recovery validation paper.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{Deloof2003}\nDeloof, M.\nDoes Working Capital Management Affect Profitability of Belgian Firms?\n\\textit{Journal of Business Finance \\& Accounting} \\textbf{2003}, \\textit{30}, 573--588.\n\\url{https://doi.org/10.1111/1468-5957.00008}"
+  },
+  "HalleckVegaElhorst2015": {
+    "key": "HalleckVegaElhorst2015",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "The SLX Model",
+    "authors": [
+      {
+        "family": "Halleck Vega",
+        "given": "Solmaria"
+      },
+      {
+        "family": "Elhorst",
+        "given": "J. Paul"
+      }
+    ],
+    "year": 2015,
+    "journal": "Journal of Regional Science",
+    "volume": "55",
+    "issue": "3",
+    "pages": "339-363",
+    "doi": "10.1111/jors.12188",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jors.12188",
+    "publisher": "Wiley",
+    "evidence_url": "https://api.crossref.org/works/10.1111%2Fjors.12188",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1111%2Fjors.12188",
+      "https://onlinelibrary.wiley.com/doi/10.1111/jors.12188"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "",
+    "corrections_and_limits": [],
+    "relevance": "SLX spatially lagged explanatory-variable models and interpretation of spatial relationships; geographic association is not automatically a causal spillover.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{HalleckVegaElhorst2015}\nHalleck Vega, S.; Elhorst, J.P.\nThe SLX Model.\n\\textit{Journal of Regional Science} \\textbf{2015}, \\textit{55}, 339--363.\n\\url{https://doi.org/10.1111/jors.12188}"
+  },
+  "CameronMiller2015": {
+    "key": "CameronMiller2015",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+    "authors": [
+      {
+        "family": "Cameron",
+        "given": "A. Colin"
+      },
+      {
+        "family": "Miller",
+        "given": "Douglas L."
+      }
+    ],
+    "year": 2015,
+    "journal": "Journal of Human Resources",
+    "volume": "50",
+    "issue": "2",
+    "pages": "317-372",
+    "doi": "10.3368/jhr.50.2.317",
+    "url": "http://jhr.uwpress.org/lookup/doi/10.3368/jhr.50.2.317",
+    "publisher": "University of Wisconsin Press",
+    "evidence_url": "https://api.crossref.org/works/10.3368%2Fjhr.50.2.317",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.3368%2Fjhr.50.2.317",
+      "https://cameron.econ.ucdavis.edu/research/Cameron_Miller_JHR_2015.pdf",
+      "https://escholarship.org/uc/item/1jq5d0pq"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "",
+    "corrections_and_limits": [
+      "Crossref incorrectly splits the first author's name as given=A., family=Colin Cameron. The author-hosted published paper identifies A. Colin Cameron; surname is Cameron."
+    ],
+    "relevance": "Cluster-robust inference, clustering choices and few-cluster issues. Its author-hosted original resolves a Crossref author-name split error.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{CameronMiller2015}\nCameron, A.C.; Miller, D.L.\nA Practitioner's Guide to Cluster-Robust Inference.\n\\textit{Journal of Human Resources} \\textbf{2015}, \\textit{50}, 317--372.\n\\url{https://doi.org/10.3368/jhr.50.2.317}"
+  },
+  "CameronGelbachMiller2008": {
+    "key": "CameronGelbachMiller2008",
+    "metadata_status": "verified",
+    "type": "article",
+    "title": "Bootstrap-Based Improvements for Inference with Clustered Errors",
+    "authors": [
+      {
+        "family": "Cameron",
+        "given": "A. Colin"
+      },
+      {
+        "family": "Gelbach",
+        "given": "Jonah B."
+      },
+      {
+        "family": "Miller",
+        "given": "Douglas L."
+      }
+    ],
+    "year": 2008,
+    "journal": "Review of Economics and Statistics",
+    "volume": "90",
+    "issue": "3",
+    "pages": "414-427",
+    "doi": "10.1162/rest.90.3.414",
+    "url": "https://direct.mit.edu/rest/article/90/3/414-427/57731",
+    "publisher": "MIT Press",
+    "evidence_url": "https://api.crossref.org/works/10.1162%2Frest.90.3.414",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1162%2Frest.90.3.414",
+      "https://www.nber.org/papers/t0344"
+    ],
+    "verification_method": "Retrieved publisher-deposited Crossref DOI record; title, author order, print year, journal and pagination checked against the requested citation.",
+    "original_record": "",
+    "corrections_and_limits": [
+      "Use the 2008 journal publication DOI. NBER t0344 is the 2007 working-paper version; its primary page explicitly links the 2008 published version."
+    ],
+    "relevance": "Cluster bootstrap-t and wild cluster bootstrap inference with clustered errors, including finite-cluster concerns.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{CameronGelbachMiller2008}\nCameron, A.C.; Gelbach, J.B.; Miller, D.L.\nBootstrap-Based Improvements for Inference with Clustered Errors.\n\\textit{Review of Economics and Statistics} \\textbf{2008}, \\textit{90}, 414--427.\n\\url{https://doi.org/10.1162/rest.90.3.414}"
+  },
+  "GuoEtAl2020": {
+    "key": "GuoEtAl2020",
+    "metadata_status": "verified_previously_in_same_task",
+    "type": "article",
+    "title": "Measuring China’s Digital Financial Inclusion: Index Compilation and Spatial Characteristics",
+    "authors": [
+      {
+        "family": "Guo",
+        "given": "Feng"
+      },
+      {
+        "family": "Wang",
+        "given": "Jingyi"
+      },
+      {
+        "family": "Wang",
+        "given": "Fang"
+      },
+      {
+        "family": "Kong",
+        "given": "Tao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xun"
+      },
+      {
+        "family": "Cheng",
+        "given": "Zhiyun"
+      }
+    ],
+    "year": 2020,
+    "journal": "China Economic Quarterly",
+    "volume": "19",
+    "issue": "4",
+    "pages": "1401-1418",
+    "article_number": "",
+    "doi": "10.13821/j.cnki.ceq.2020.03.12",
+    "url": "https://doi.org/10.13821/j.cnki.ceq.2020.03.12",
+    "evidence_url": "https://idf.pku.edu.cn/zsbz/bjdxszphjrzs/index.htm",
+    "evidence_urls": [
+      "https://idf.pku.edu.cn/zsbz/bjdxszphjrzs/index.htm",
+      "https://nsd.pku.edu.cn/docs/20200803110415258728.pdf",
+      "https://ir.pku.edu.cn/handle/20.500.11897/581037"
+    ],
+    "verification_method": "Official workbook citation note and university-hosted original paper; the first PDF page was rendered and visually checked. Crossref did not return this CNKI DOI, so no Crossref record is claimed.",
+    "corrections_and_limits": [],
+    "relevance": "Required attribution for the official PKU Digital Financial Inclusion Index.",
+    "title_original": "测度中国数字普惠金融发展：指数编制与空间特征",
+    "language": "Chinese",
+    "note": "In Chinese",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{GuoEtAl2020}\nGuo, F.; Wang, J.; Wang, F.; Kong, T.; Zhang, X.; Cheng, Z.\nMeasuring China's Digital Financial Inclusion: Index Compilation and Spatial Characteristics.\n\\textit{China Economic Quarterly} \\textbf{2020}, \\textit{19}, 1401--1418. (In Chinese).\n\\url{https://doi.org/10.13821/j.cnki.ceq.2020.03.12}"
+  },
+  "LiuLiu2023": {
+    "key": "LiuLiu2023",
+    "metadata_status": "verified_previously_in_same_task",
+    "type": "article",
+    "title": "How digital technology improves the high-quality development of enterprises and capital markets: A liquidity perspective",
+    "authors": [
+      {
+        "family": "Liu",
+        "given": "Guangqiang"
+      },
+      {
+        "family": "Liu",
+        "given": "Boyang"
+      }
+    ],
+    "year": 2023,
+    "journal": "Finance Research Letters",
+    "volume": "53",
+    "issue": "",
+    "pages": "103683",
+    "article_number": "103683",
+    "doi": "10.1016/j.frl.2023.103683",
+    "url": "https://doi.org/10.1016/j.frl.2023.103683",
+    "evidence_url": "https://api.crossref.org/works/10.1016%2Fj.frl.2023.103683",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016%2Fj.frl.2023.103683",
+      "https://www.sciencedirect.com/science/article/pii/S1544612323000570"
+    ],
+    "verification_method": "Publisher-deposited Crossref metadata confirms title, authors, year, journal, volume and article number. Publisher full text was not accessible in the test.",
+    "corrections_and_limits": [
+      "The exact keyword dictionary, any claimed 76 terms and exact preprocessing or normalization were not independently verified. Do not attribute the new 25-term dictionary to this article."
+    ],
+    "relevance": "Relevant digitalization and capital-market background.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{LiuLiu2023}\nLiu, G.; Liu, B.\nHow digital technology improves the high-quality development of enterprises and capital markets: A liquidity perspective.\n\\textit{Finance Research Letters} \\textbf{2023}, \\textit{53}, 103683.\n\\url{https://doi.org/10.1016/j.frl.2023.103683}"
+  },
+  "LiuZhuCheng2024": {
+    "key": "LiuZhuCheng2024",
+    "metadata_status": "verified_previously_in_same_task",
+    "type": "article",
+    "title": "Enterprise digital transformation’s impact on stock liquidity: A corporate governance perspective",
+    "authors": [
+      {
+        "family": "Liu",
+        "given": "Hui"
+      },
+      {
+        "family": "Zhu",
+        "given": "Jia"
+      },
+      {
+        "family": "Cheng",
+        "given": "Huijie"
+      }
+    ],
+    "year": 2024,
+    "journal": "PLOS ONE",
+    "volume": "19",
+    "issue": "3",
+    "pages": "e0293818",
+    "article_number": "e0293818",
+    "doi": "10.1371/journal.pone.0293818",
+    "url": "https://doi.org/10.1371/journal.pone.0293818",
+    "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293818",
+    "evidence_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293818"
+    ],
+    "verification_method": "The primary journal HTML was retrieved and read, including Section 3.2.2 and the replacement-variable discussion. The page provides citation metadata and a CC BY notice.",
+    "corrections_and_limits": [
+      "This is not the lost 76-term dictionary and is not the new 25-term measure. Text frequency measures disclosure, not independently observed operational deployment."
+    ],
+    "relevance": "An openly described annual-report text measure: 99 feature terms, MD&A/business discussion sections, Jieba segmentation, summed occurrence counts. A text-length-normalized ratio is used as alternative DIG2.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{LiuZhuCheng2024}\nLiu, H.; Zhu, J.; Cheng, H.\nEnterprise digital transformation's impact on stock liquidity: A corporate governance perspective.\n\\textit{PLOS ONE} \\textbf{2024}, \\textit{19}, e0293818.\n\\url{https://doi.org/10.1371/journal.pone.0293818}"
+  },
+  "HendricksSinghal2005": {
+    "key": "HendricksSinghal2005",
+    "metadata_status": "verified_previously_in_same_task",
+    "type": "article",
+    "title": "Association Between Supply Chain Glitches and Operating Performance",
+    "authors": [
+      {
+        "family": "Hendricks",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Singhal",
+        "given": "Vinod R."
+      }
+    ],
+    "year": 2005,
+    "journal": "Management Science",
+    "volume": "51",
+    "issue": "5",
+    "pages": "695-711",
+    "article_number": "",
+    "doi": "10.1287/mnsc.1040.0353",
+    "url": "https://doi.org/10.1287/mnsc.1040.0353",
+    "evidence_url": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.1040.0353?journalCode=mnsc",
+    "evidence_urls": [
+      "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.1040.0353?journalCode=mnsc",
+      "https://api.crossref.org/works/10.1287%2Fmnsc.1040.0353"
+    ],
+    "verification_method": "INFORMS primary abstract and publisher-deposited Crossref metadata agree.",
+    "corrections_and_limits": [
+      "Annual revenue growth by itself is not validated as a complete supply-chain resilience construct by this paper."
+    ],
+    "relevance": "Observed announced supply-chain glitches are linked to operating outcomes and compared with control firms. This supports distinguishing identifiable disruption responses from ordinary financial performance.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{HendricksSinghal2005}\nHendricks, K.B.; Singhal, V.R.\nAssociation Between Supply Chain Glitches and Operating Performance.\n\\textit{Management Science} \\textbf{2005}, \\textit{51}, 695--711.\n\\url{https://doi.org/10.1287/mnsc.1040.0353}"
+  },
+  "ImaiKeeleTingley2010": {
+    "key": "ImaiKeeleTingley2010",
+    "metadata_status": "verified_previously_in_same_task",
+    "type": "article",
+    "title": "A General Approach to Causal Mediation Analysis",
+    "authors": [
+      {
+        "family": "Imai",
+        "given": "Kosuke"
+      },
+      {
+        "family": "Keele",
+        "given": "Luke"
+      },
+      {
+        "family": "Tingley",
+        "given": "Dustin"
+      }
+    ],
+    "year": 2010,
+    "journal": "Psychological Methods",
+    "volume": "15",
+    "issue": "4",
+    "pages": "309-334",
+    "article_number": "",
+    "doi": "10.1037/a0020761",
+    "url": "https://doi.org/10.1037/a0020761",
+    "evidence_url": "https://imai.fas.harvard.edu/research/files/BaronKenny.pdf",
+    "evidence_urls": [
+      "https://imai.fas.harvard.edu/research/files/BaronKenny.pdf",
+      "https://api.crossref.org/works/10.1037%2Fa0020761"
+    ],
+    "verification_method": "Author-hosted original paper and publisher-deposited Crossref metadata agree.",
+    "corrections_and_limits": [
+      "A product of observational regression coefficients is not automatically a causal pathway."
+    ],
+    "relevance": "Causal mediation requires explicit identification assumptions, including assumptions about unobserved mediator-outcome confounding; sensitivity analysis matters.",
+    "checked_date_client": "2026-12-12",
+    "mdpi_bibitem": "\\bibitem{ImaiKeeleTingley2010}\nImai, K.; Keele, L.; Tingley, D.\nA General Approach to Causal Mediation Analysis.\n\\textit{Psychological Methods} \\textbf{2010}, \\textit{15}, 309--334.\n\\url{https://doi.org/10.1037/a0020761}"
+  }
+}

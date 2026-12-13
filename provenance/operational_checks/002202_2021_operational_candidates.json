@@ -1,0 +1,40 @@
+{
+  "record": {
+    "stock_code": "002202",
+    "org_id": "9900003947",
+    "fiscal_year": 2021,
+    "title": "2021年年度报告",
+    "disclosure_date": "2022-03-26",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-03-26/1212688229.PDF",
+    "announcement_id": "1212688229",
+    "fetched_utc": "2026-12-12T02:00:25.241362+00:00",
+    "pdf_bytes": 5271619,
+    "sha256": "d63c20f715941efb78a61e307d65e4d39be635aa9da7a0cd7af2f1eddf559a48",
+    "pdf_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2021.pdf",
+    "pages": 289,
+    "extracted_characters": 340016,
+    "chinese_characters": 151344,
+    "later_cancelled": false,
+    "latest_full_version": {
+      "announcementId": "1212688229",
+      "announcementTitle": "2021年年度报告",
+      "disclosure_date": "2022-03-26",
+      "full_pdf_url": "https://static.cninfo.com.cn/finalpage/2022-03-26/1212688229.PDF",
+      "later_cancelled": false
+    },
+    "content_full_report_verified": true,
+    "content_selection_note": null,
+    "cover_title_text_detected": true,
+    "status": "ok",
+    "selection": "earliest",
+    "text_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2021.txt",
+    "metadata_path": "D:\\00-Project\\20261212-Sustainability-4728493-Revision\\data\\raw\\reports\\002202_2021.metadata.json"
+  },
+  "candidates": [
+    {
+      "page": 14,
+      "term": "对外销售机组",
+      "excerpt": "新疆金风科技股份有限公司 2021 年年度报告全文\n\n14\n\n十一年排名全国第一；全球新增装机容量12.04GW，全球市场份额12.14%，全球排名第二位。\n\n1）风力发电机组生产与销售\n\n报告期内，公司风力发电机组及零部件销售收入为人民币3,993,208.23万元；2021年对外销售机组容量\n\n10,683.22MW，其中GW6S/8S机组、GW3S/4S机组销售容量明显增加，分别同比增加305.01%和210.27%。\n\nGW6S/8S机组销售容量占比由2020年的3.72%增至18.26%，GW3S/4S机组销售容量占比由2020年的\n\n11.09%增至41.65%，MSPM（中速永磁）机组的销售容量为108.50MW，实现突破。\n\n下表为公司2021年及2020年产品销售明细：\n\n机型\n\n2021年 2020年 销售容量变动\n\n销售台数 销售容量（MW） 销售台数 销售容量（MW） （%）\n\nMSPM 19 108.50 — — —\n\n6S/8S 299 1,950.75 73 481.65 305.01\n\n3S/4S 1,090 4,449.42 388 1,434.06 210.27\n\n2S 1,497 4,114.40 4,436 10,714.30 -61.60\n\n1.5MW 40 60.15 200 301.65 -80.06\n\n合计 2,945 10,683.22 5,097 12,931.66 -17.39\n\n报告期内，公司外部待执行订单总量为13,274.95MW，分别为：1.5MW机组25.50 MW，2S平台产品\n\n2,852.80 MW，3S/4S平台产品7,863.85MW，MSPM机组2,532.80MW；公司外部中标未签订单为3,599.75MW，\n\n包括2S平台产品347.00MW，3S/4S平台产品968.60M"
+    }
+  ]
+}

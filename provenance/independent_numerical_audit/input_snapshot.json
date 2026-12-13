@@ -1,0 +1,28 @@
+{
+  "hashes": {
+    "code/run_analysis.py": "2f29a9aa1870c88289a24907febd3f91b0f00fd257b590c76acd31c7a037f30c",
+    "code/build_panel.py": "27f8bb8a65ca31a059222f418c63ce7984eeaf933b6c401dfa1f84aadd94ff8e",
+    "config/rebuild_protocol.json": "37a9ec10f26182dea15c4fcab48a3ed41f60d68da84288b8a50cf4234f384466",
+    "data/derived/analysis_panel.csv": "161a0cd7839736d4ab5c9734a757c3358b0d5eec228ff890274d0511cc5ccb40",
+    "analysis/results.json": "e7b2495ecd0d9fab0d5317efffce9ccebd3f15238af53e4705fb5573c317c36c",
+    "analysis/pathway_cluster_bootstrap.csv": "1af8478c77daee6e39fd7be6dad450277b00615f0ba4d8b52eeaac4733b2dece",
+    "analysis/marginal_effects.csv": "93c53e7d7033e2c139a529709e77c37243fcef9fc539bf9f67a0e6d6395f8450",
+    "data/derived/observed_firm_year_panel.csv": "9bb2c0ef345f30ac0e400d38b07f3f98bd4acf50fbcfeda882ca72e2c3ac884a",
+    "data/derived/report_features.csv": "bc401613664c8bff8046eca0bb54503c5f15e23bbd0238deaf5ec39ed0cf72df",
+    "data/derived/baseline_business_review.csv": "20f1d3fecce3352c05d4295215382f6c890bbfde0c475c871886261d6c38f146",
+    "data/derived/panel_construction_check.json": "e05751f6f23b51c4651681e04b02c465640d38b7d04a64b4abfe4e6af469c963"
+  },
+  "mtimes_utc": {
+    "code/run_analysis.py": "2026-12-12T02:31:08.008144+00:00",
+    "code/build_panel.py": "2026-12-12T02:27:36.426159+00:00",
+    "config/rebuild_protocol.json": "2026-12-12T02:22:53.839304+00:00",
+    "data/derived/analysis_panel.csv": "2026-12-12T02:27:37.876816+00:00",
+    "analysis/results.json": "2026-12-12T02:39:12.185871+00:00",
+    "analysis/pathway_cluster_bootstrap.csv": "2026-12-12T02:32:40.121372+00:00",
+    "analysis/marginal_effects.csv": "2026-12-12T02:32:44.534147+00:00",
+    "data/derived/observed_firm_year_panel.csv": "2026-12-12T02:27:37.864808+00:00",
+    "data/derived/report_features.csv": "2026-12-12T02:25:41.414731+00:00",
+    "data/derived/baseline_business_review.csv": "2026-12-12T02:26:35.920976+00:00",
+    "data/derived/panel_construction_check.json": "2026-12-12T02:27:37.878815+00:00"
+  }
+}

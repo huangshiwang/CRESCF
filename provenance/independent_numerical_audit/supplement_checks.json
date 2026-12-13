@@ -1,0 +1,315 @@
+{
+  "summary": {
+    "status": "PASS",
+    "checks_passed": 39,
+    "checks_failed": 0,
+    "timestamp_utc": "2026-12-12T02:47:31.924482+00:00",
+    "input_hashes": {
+      "code/pandemic_check.py": "163f6f2044bb3ee8df220bd8865760f53913a0ea6451214c20cf0c62e553a152",
+      "analysis/pandemic_descriptive_interactions.csv": "e7c9791e3814a4b4f549d07ff7642c7a678701cd9a4fc9b9576d7f6eaa9e0ed9",
+      "analysis/pandemic_descriptive_panel.csv": "671792ca1a5b3fe5777221d528ce86ab8fa7678a61f96a53d63d1da3a91be6bc",
+      "analysis/results.json": "e7b2495ecd0d9fab0d5317efffce9ccebd3f15238af53e4705fb5573c317c36c",
+      "data/derived/analysis_panel.csv": "161a0cd7839736d4ab5c9734a757c3358b0d5eec228ff890274d0511cc5ccb40",
+      "data/derived/observed_firm_year_panel.csv": "9bb2c0ef345f30ac0e400d38b07f3f98bd4acf50fbcfeda882ca72e2c3ac884a",
+      "data/derived/report_features.csv": "bc401613664c8bff8046eca0bb54503c5f15e23bbd0238deaf5ec39ed0cf72df",
+      "work/operational_checks/cr5_spotcheck.csv": "f4353d8ea25e381dc077bd661f11dbba8b7daf04000ff36c89d396417b7882e7",
+      "work/pre_pandemic_check/results.json": "20d533bcac4fa9bd65e6145d35ee39268bd387758f279b82a032dd45ca2cf83a"
+    },
+    "pandemic": {
+      "n": 171,
+      "firms": 19,
+      "years": [
+        2016,
+        2024
+      ],
+      "K_including_FE": 35,
+      "t_df": 18,
+      "small_sample_correction": 1.3194444444444446,
+      "t_critical": 2.10092204024096,
+      "joint_tests": {
+        "pre_period": {
+          "F": 1.1726571927717968,
+          "p": 0.34775060311782996,
+          "df_num": 3,
+          "df_denom": 18
+        },
+        "pandemic_and_after": {
+          "F": 1.102254052624446,
+          "p": 0.39340520444974797,
+          "df_num": 5,
+          "df_denom": 18
+        }
+      },
+      "all_individual_intervals_include_zero": true,
+      "exposure_disclosure_min": "2019-02-28",
+      "exposure_disclosure_max": "2019-04-30"
+    },
+    "current_result_matches_first_audit_byte_hash": true,
+    "original_audited_result_sha256": "e7b2495ecd0d9fab0d5317efffce9ccebd3f15238af53e4705fb5573c317c36c",
+    "cr5": {
+      "fixed_firm_year_pairs": 8,
+      "numeric_matches": 16,
+      "discrepancies": 0,
+      "resolved_previous_missing_value": "603218 FY2024 customer CR5 = 53.16 percent"
+    },
+    "limits": [
+      "Pandemic interactions are descriptive and do not identify a causal treatment effect.",
+      "The baseline exposure is measured in the FY2018 report disclosed in2019; interactions for2016-2018 are retrospective associations.",
+      "The CR5 refresh verifies the same eight fixed manual readings, not a representative parser accuracy study."
+    ]
+  },
+  "checks": [
+    {
+      "name": "current result hash matches first audit snapshot",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "original audited panel hash preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all previous result sections invariant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary M5 invariant",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pandemic fixed cohort and years",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pandemic panel key identity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no missing or nonpositive revenue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "saved observed revenue",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 12.94976741932
+      }
+    },
+    {
+      "name": "saved log revenue",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.105427357601002e-15,
+        "tolerance": 2.6586928758018934e-09
+      }
+    },
+    {
+      "name": "FY2018 source provenance",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "FY2018 exposure public before2020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "FY2018 disclosure exposure",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 9.71445146547012e-17,
+        "tolerance": 2.1333497305635666e-10
+      }
+    },
+    {
+      "name": "baseline exposure cross-sectional standardization",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 2.753464990394306e-10
+      }
+    },
+    {
+      "name": "baseline exposure fixed within firm",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "fixed descriptive median groups",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2019 revenue index",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.842170943040401e-14,
+        "tolerance": 5.997462925657641e-08
+      }
+    },
+    {
+      "name": "2019 index reference",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1.0100000000000001e-08
+      }
+    },
+    {
+      "name": "all nine interaction rows retained",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2019 only omitted interaction",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "2019 fixed reference coefficients",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 1e-10
+      }
+    },
+    {
+      "name": "2019 reference p unestimated",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pandemic independent b",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.164346397075633e-14,
+        "tolerance": 1.1347823866699782e-10
+      }
+    },
+    {
+      "name": "pandemic independent se",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.4432899320127035e-15,
+        "tolerance": 1.1251144995205212e-10
+      }
+    },
+    {
+      "name": "pandemic independent p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 5.367928324062632e-14,
+        "tolerance": 1.9021997347875458e-10
+      }
+    },
+    {
+      "name": "pandemic independent ci_low",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.2073675392798577e-14,
+        "tolerance": 1.3711160326562399e-10
+      }
+    },
+    {
+      "name": "pandemic independent ci_high",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.341982081015658e-14,
+        "tolerance": 1.353259107729663e-10
+      }
+    },
+    {
+      "name": "pandemic result metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "CSV/JSON interaction values",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.1102230246251565e-16,
+        "tolerance": 2.0250000000000002e-07
+      }
+    },
+    {
+      "name": "pre_period joint F",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 2.942091015256665e-13,
+        "tolerance": 2.172657192772091e-10
+      }
+    },
+    {
+      "name": "pre_period joint p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.053046538856961e-13,
+        "tolerance": 1.3477506031177248e-10
+      }
+    },
+    {
+      "name": "pre_period degrees of freedom",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "pandemic_and_after joint F",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 1.467714838554457e-13,
+        "tolerance": 2.102254052624299e-10
+      }
+    },
+    {
+      "name": "pandemic_and_after joint p",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 7.049916206369744e-14,
+        "tolerance": 1.3934052044498186e-10
+      }
+    },
+    {
+      "name": "pandemic_and_after degrees of freedom",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "CR5 selection remains fixed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "CR5 source PDFs unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "current customer CR5 vs manual",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 7.832e-09
+      }
+    },
+    {
+      "name": "current supplier CR5 vs manual",
+      "pass": true,
+      "detail": {
+        "max_abs_error": 0.0,
+        "tolerance": 6.139e-09
+      }
+    },
+    {
+      "name": "root and prior manual files unchanged",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}
