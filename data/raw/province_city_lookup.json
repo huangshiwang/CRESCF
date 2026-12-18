@@ -1,0 +1,3145 @@
+[
+  {
+    "city_name": "东城区",
+    "city_short": "东城区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110101
+  },
+  {
+    "city_name": "西城区",
+    "city_short": "西城区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110102
+  },
+  {
+    "city_name": "朝阳区",
+    "city_short": "朝阳区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110105
+  },
+  {
+    "city_name": "丰台区",
+    "city_short": "丰台区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110106
+  },
+  {
+    "city_name": "石景山区",
+    "city_short": "石景山区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110107
+  },
+  {
+    "city_name": "海淀区",
+    "city_short": "海淀区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110108
+  },
+  {
+    "city_name": "门头沟区",
+    "city_short": "门头沟区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110109
+  },
+  {
+    "city_name": "房山区",
+    "city_short": "房山区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110111
+  },
+  {
+    "city_name": "通州区",
+    "city_short": "通州区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110112
+  },
+  {
+    "city_name": "顺义区",
+    "city_short": "顺义区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110113
+  },
+  {
+    "city_name": "昌平区",
+    "city_short": "昌平区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110114
+  },
+  {
+    "city_name": "大兴区",
+    "city_short": "大兴区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110115
+  },
+  {
+    "city_name": "怀柔区",
+    "city_short": "怀柔区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110116
+  },
+  {
+    "city_name": "平谷区",
+    "city_short": "平谷区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110117
+  },
+  {
+    "city_name": "密云区",
+    "city_short": "密云区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110118
+  },
+  {
+    "city_name": "延庆区",
+    "city_short": "延庆区",
+    "province": "北京",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json",
+    "adcode": 110119
+  },
+  {
+    "city_name": "和平区",
+    "city_short": "和平区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120101
+  },
+  {
+    "city_name": "河东区",
+    "city_short": "河东区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120102
+  },
+  {
+    "city_name": "河西区",
+    "city_short": "河西区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120103
+  },
+  {
+    "city_name": "南开区",
+    "city_short": "南开区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120104
+  },
+  {
+    "city_name": "河北区",
+    "city_short": "河北区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120105
+  },
+  {
+    "city_name": "红桥区",
+    "city_short": "红桥区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120106
+  },
+  {
+    "city_name": "东丽区",
+    "city_short": "东丽区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120110
+  },
+  {
+    "city_name": "西青区",
+    "city_short": "西青区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120111
+  },
+  {
+    "city_name": "津南区",
+    "city_short": "津南区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120112
+  },
+  {
+    "city_name": "北辰区",
+    "city_short": "北辰区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120113
+  },
+  {
+    "city_name": "武清区",
+    "city_short": "武清区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120114
+  },
+  {
+    "city_name": "宝坻区",
+    "city_short": "宝坻区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120115
+  },
+  {
+    "city_name": "滨海新区",
+    "city_short": "滨海新区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120116
+  },
+  {
+    "city_name": "宁河区",
+    "city_short": "宁河区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120117
+  },
+  {
+    "city_name": "静海区",
+    "city_short": "静海区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120118
+  },
+  {
+    "city_name": "蓟州区",
+    "city_short": "蓟州区",
+    "province": "天津",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/120000_full.json",
+    "adcode": 120119
+  },
+  {
+    "city_name": "石家庄市",
+    "city_short": "石家庄",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130100
+  },
+  {
+    "city_name": "唐山市",
+    "city_short": "唐山",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130200
+  },
+  {
+    "city_name": "秦皇岛市",
+    "city_short": "秦皇岛",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130300
+  },
+  {
+    "city_name": "邯郸市",
+    "city_short": "邯郸",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130400
+  },
+  {
+    "city_name": "邢台市",
+    "city_short": "邢台",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130500
+  },
+  {
+    "city_name": "保定市",
+    "city_short": "保定",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130600
+  },
+  {
+    "city_name": "张家口市",
+    "city_short": "张家口",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130700
+  },
+  {
+    "city_name": "承德市",
+    "city_short": "承德",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130800
+  },
+  {
+    "city_name": "沧州市",
+    "city_short": "沧州",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 130900
+  },
+  {
+    "city_name": "廊坊市",
+    "city_short": "廊坊",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 131000
+  },
+  {
+    "city_name": "衡水市",
+    "city_short": "衡水",
+    "province": "河北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json",
+    "adcode": 131100
+  },
+  {
+    "city_name": "太原市",
+    "city_short": "太原",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140100
+  },
+  {
+    "city_name": "大同市",
+    "city_short": "大同",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140200
+  },
+  {
+    "city_name": "阳泉市",
+    "city_short": "阳泉",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140300
+  },
+  {
+    "city_name": "长治市",
+    "city_short": "长治",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140400
+  },
+  {
+    "city_name": "晋城市",
+    "city_short": "晋城",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140500
+  },
+  {
+    "city_name": "朔州市",
+    "city_short": "朔州",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140600
+  },
+  {
+    "city_name": "晋中市",
+    "city_short": "晋中",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140700
+  },
+  {
+    "city_name": "运城市",
+    "city_short": "运城",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140800
+  },
+  {
+    "city_name": "忻州市",
+    "city_short": "忻州",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 140900
+  },
+  {
+    "city_name": "临汾市",
+    "city_short": "临汾",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 141000
+  },
+  {
+    "city_name": "吕梁市",
+    "city_short": "吕梁",
+    "province": "山西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json",
+    "adcode": 141100
+  },
+  {
+    "city_name": "呼和浩特市",
+    "city_short": "呼和浩特",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150100
+  },
+  {
+    "city_name": "包头市",
+    "city_short": "包头",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150200
+  },
+  {
+    "city_name": "乌海市",
+    "city_short": "乌海",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150300
+  },
+  {
+    "city_name": "赤峰市",
+    "city_short": "赤峰",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150400
+  },
+  {
+    "city_name": "通辽市",
+    "city_short": "通辽",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150500
+  },
+  {
+    "city_name": "鄂尔多斯市",
+    "city_short": "鄂尔多斯",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150600
+  },
+  {
+    "city_name": "呼伦贝尔市",
+    "city_short": "呼伦贝尔",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150700
+  },
+  {
+    "city_name": "巴彦淖尔市",
+    "city_short": "巴彦淖尔",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150800
+  },
+  {
+    "city_name": "乌兰察布市",
+    "city_short": "乌兰察布",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 150900
+  },
+  {
+    "city_name": "兴安盟",
+    "city_short": "兴安盟",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 152200
+  },
+  {
+    "city_name": "锡林郭勒盟",
+    "city_short": "锡林郭勒盟",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 152500
+  },
+  {
+    "city_name": "阿拉善盟",
+    "city_short": "阿拉善盟",
+    "province": "内蒙古",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json",
+    "adcode": 152900
+  },
+  {
+    "city_name": "沈阳市",
+    "city_short": "沈阳",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210100
+  },
+  {
+    "city_name": "大连市",
+    "city_short": "大连",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210200
+  },
+  {
+    "city_name": "鞍山市",
+    "city_short": "鞍山",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210300
+  },
+  {
+    "city_name": "抚顺市",
+    "city_short": "抚顺",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210400
+  },
+  {
+    "city_name": "本溪市",
+    "city_short": "本溪",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210500
+  },
+  {
+    "city_name": "丹东市",
+    "city_short": "丹东",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210600
+  },
+  {
+    "city_name": "锦州市",
+    "city_short": "锦州",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210700
+  },
+  {
+    "city_name": "营口市",
+    "city_short": "营口",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210800
+  },
+  {
+    "city_name": "阜新市",
+    "city_short": "阜新",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 210900
+  },
+  {
+    "city_name": "辽阳市",
+    "city_short": "辽阳",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 211000
+  },
+  {
+    "city_name": "盘锦市",
+    "city_short": "盘锦",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 211100
+  },
+  {
+    "city_name": "铁岭市",
+    "city_short": "铁岭",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 211200
+  },
+  {
+    "city_name": "朝阳市",
+    "city_short": "朝阳",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 211300
+  },
+  {
+    "city_name": "葫芦岛市",
+    "city_short": "葫芦岛",
+    "province": "辽宁",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+    "adcode": 211400
+  },
+  {
+    "city_name": "长春市",
+    "city_short": "长春",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220100
+  },
+  {
+    "city_name": "吉林市",
+    "city_short": "吉林",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220200
+  },
+  {
+    "city_name": "四平市",
+    "city_short": "四平",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220300
+  },
+  {
+    "city_name": "辽源市",
+    "city_short": "辽源",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220400
+  },
+  {
+    "city_name": "通化市",
+    "city_short": "通化",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220500
+  },
+  {
+    "city_name": "白山市",
+    "city_short": "白山",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220600
+  },
+  {
+    "city_name": "松原市",
+    "city_short": "松原",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220700
+  },
+  {
+    "city_name": "白城市",
+    "city_short": "白城",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 220800
+  },
+  {
+    "city_name": "延边朝鲜族自治州",
+    "city_short": "延边朝鲜族自治州",
+    "province": "吉林",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json",
+    "adcode": 222400
+  },
+  {
+    "city_name": "哈尔滨市",
+    "city_short": "哈尔滨",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230100
+  },
+  {
+    "city_name": "齐齐哈尔市",
+    "city_short": "齐齐哈尔",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230200
+  },
+  {
+    "city_name": "鸡西市",
+    "city_short": "鸡西",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230300
+  },
+  {
+    "city_name": "鹤岗市",
+    "city_short": "鹤岗",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230400
+  },
+  {
+    "city_name": "双鸭山市",
+    "city_short": "双鸭山",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230500
+  },
+  {
+    "city_name": "大庆市",
+    "city_short": "大庆",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230600
+  },
+  {
+    "city_name": "伊春市",
+    "city_short": "伊春",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230700
+  },
+  {
+    "city_name": "佳木斯市",
+    "city_short": "佳木斯",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230800
+  },
+  {
+    "city_name": "七台河市",
+    "city_short": "七台河",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 230900
+  },
+  {
+    "city_name": "牡丹江市",
+    "city_short": "牡丹江",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 231000
+  },
+  {
+    "city_name": "黑河市",
+    "city_short": "黑河",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 231100
+  },
+  {
+    "city_name": "绥化市",
+    "city_short": "绥化",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 231200
+  },
+  {
+    "city_name": "大兴安岭地区",
+    "city_short": "大兴安岭地区",
+    "province": "黑龙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json",
+    "adcode": 232700
+  },
+  {
+    "city_name": "黄浦区",
+    "city_short": "黄浦区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310101
+  },
+  {
+    "city_name": "徐汇区",
+    "city_short": "徐汇区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310104
+  },
+  {
+    "city_name": "长宁区",
+    "city_short": "长宁区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310105
+  },
+  {
+    "city_name": "静安区",
+    "city_short": "静安区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310106
+  },
+  {
+    "city_name": "普陀区",
+    "city_short": "普陀区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310107
+  },
+  {
+    "city_name": "虹口区",
+    "city_short": "虹口区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310109
+  },
+  {
+    "city_name": "杨浦区",
+    "city_short": "杨浦区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310110
+  },
+  {
+    "city_name": "闵行区",
+    "city_short": "闵行区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310112
+  },
+  {
+    "city_name": "宝山区",
+    "city_short": "宝山区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310113
+  },
+  {
+    "city_name": "嘉定区",
+    "city_short": "嘉定区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310114
+  },
+  {
+    "city_name": "浦东新区",
+    "city_short": "浦东新区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310115
+  },
+  {
+    "city_name": "金山区",
+    "city_short": "金山区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310116
+  },
+  {
+    "city_name": "松江区",
+    "city_short": "松江区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310117
+  },
+  {
+    "city_name": "青浦区",
+    "city_short": "青浦区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310118
+  },
+  {
+    "city_name": "奉贤区",
+    "city_short": "奉贤区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310120
+  },
+  {
+    "city_name": "崇明区",
+    "city_short": "崇明区",
+    "province": "上海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/310000_full.json",
+    "adcode": 310151
+  },
+  {
+    "city_name": "南京市",
+    "city_short": "南京",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320100
+  },
+  {
+    "city_name": "无锡市",
+    "city_short": "无锡",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320200
+  },
+  {
+    "city_name": "徐州市",
+    "city_short": "徐州",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320300
+  },
+  {
+    "city_name": "常州市",
+    "city_short": "常州",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320400
+  },
+  {
+    "city_name": "苏州市",
+    "city_short": "苏州",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320500
+  },
+  {
+    "city_name": "南通市",
+    "city_short": "南通",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320600
+  },
+  {
+    "city_name": "连云港市",
+    "city_short": "连云港",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320700
+  },
+  {
+    "city_name": "淮安市",
+    "city_short": "淮安",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320800
+  },
+  {
+    "city_name": "盐城市",
+    "city_short": "盐城",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 320900
+  },
+  {
+    "city_name": "扬州市",
+    "city_short": "扬州",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 321000
+  },
+  {
+    "city_name": "镇江市",
+    "city_short": "镇江",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 321100
+  },
+  {
+    "city_name": "泰州市",
+    "city_short": "泰州",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 321200
+  },
+  {
+    "city_name": "宿迁市",
+    "city_short": "宿迁",
+    "province": "江苏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+    "adcode": 321300
+  },
+  {
+    "city_name": "杭州市",
+    "city_short": "杭州",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330100
+  },
+  {
+    "city_name": "宁波市",
+    "city_short": "宁波",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330200
+  },
+  {
+    "city_name": "温州市",
+    "city_short": "温州",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330300
+  },
+  {
+    "city_name": "嘉兴市",
+    "city_short": "嘉兴",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330400
+  },
+  {
+    "city_name": "湖州市",
+    "city_short": "湖州",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330500
+  },
+  {
+    "city_name": "绍兴市",
+    "city_short": "绍兴",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330600
+  },
+  {
+    "city_name": "金华市",
+    "city_short": "金华",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330700
+  },
+  {
+    "city_name": "衢州市",
+    "city_short": "衢州",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330800
+  },
+  {
+    "city_name": "舟山市",
+    "city_short": "舟山",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 330900
+  },
+  {
+    "city_name": "台州市",
+    "city_short": "台州",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 331000
+  },
+  {
+    "city_name": "丽水市",
+    "city_short": "丽水",
+    "province": "浙江",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+    "adcode": 331100
+  },
+  {
+    "city_name": "合肥市",
+    "city_short": "合肥",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340100
+  },
+  {
+    "city_name": "芜湖市",
+    "city_short": "芜湖",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340200
+  },
+  {
+    "city_name": "蚌埠市",
+    "city_short": "蚌埠",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340300
+  },
+  {
+    "city_name": "淮南市",
+    "city_short": "淮南",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340400
+  },
+  {
+    "city_name": "马鞍山市",
+    "city_short": "马鞍山",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340500
+  },
+  {
+    "city_name": "淮北市",
+    "city_short": "淮北",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340600
+  },
+  {
+    "city_name": "铜陵市",
+    "city_short": "铜陵",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340700
+  },
+  {
+    "city_name": "安庆市",
+    "city_short": "安庆",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 340800
+  },
+  {
+    "city_name": "黄山市",
+    "city_short": "黄山",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341000
+  },
+  {
+    "city_name": "滁州市",
+    "city_short": "滁州",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341100
+  },
+  {
+    "city_name": "阜阳市",
+    "city_short": "阜阳",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341200
+  },
+  {
+    "city_name": "宿州市",
+    "city_short": "宿州",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341300
+  },
+  {
+    "city_name": "六安市",
+    "city_short": "六安",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341500
+  },
+  {
+    "city_name": "亳州市",
+    "city_short": "亳州",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341600
+  },
+  {
+    "city_name": "池州市",
+    "city_short": "池州",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341700
+  },
+  {
+    "city_name": "宣城市",
+    "city_short": "宣城",
+    "province": "安徽",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+    "adcode": 341800
+  },
+  {
+    "city_name": "福州市",
+    "city_short": "福州",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350100
+  },
+  {
+    "city_name": "厦门市",
+    "city_short": "厦门",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350200
+  },
+  {
+    "city_name": "莆田市",
+    "city_short": "莆田",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350300
+  },
+  {
+    "city_name": "三明市",
+    "city_short": "三明",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350400
+  },
+  {
+    "city_name": "泉州市",
+    "city_short": "泉州",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350500
+  },
+  {
+    "city_name": "漳州市",
+    "city_short": "漳州",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350600
+  },
+  {
+    "city_name": "南平市",
+    "city_short": "南平",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350700
+  },
+  {
+    "city_name": "龙岩市",
+    "city_short": "龙岩",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350800
+  },
+  {
+    "city_name": "宁德市",
+    "city_short": "宁德",
+    "province": "福建",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+    "adcode": 350900
+  },
+  {
+    "city_name": "南昌市",
+    "city_short": "南昌",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360100
+  },
+  {
+    "city_name": "景德镇市",
+    "city_short": "景德镇",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360200
+  },
+  {
+    "city_name": "萍乡市",
+    "city_short": "萍乡",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360300
+  },
+  {
+    "city_name": "九江市",
+    "city_short": "九江",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360400
+  },
+  {
+    "city_name": "新余市",
+    "city_short": "新余",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360500
+  },
+  {
+    "city_name": "鹰潭市",
+    "city_short": "鹰潭",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360600
+  },
+  {
+    "city_name": "赣州市",
+    "city_short": "赣州",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360700
+  },
+  {
+    "city_name": "吉安市",
+    "city_short": "吉安",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360800
+  },
+  {
+    "city_name": "宜春市",
+    "city_short": "宜春",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 360900
+  },
+  {
+    "city_name": "抚州市",
+    "city_short": "抚州",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 361000
+  },
+  {
+    "city_name": "上饶市",
+    "city_short": "上饶",
+    "province": "江西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json",
+    "adcode": 361100
+  },
+  {
+    "city_name": "济南市",
+    "city_short": "济南",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370100
+  },
+  {
+    "city_name": "青岛市",
+    "city_short": "青岛",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370200
+  },
+  {
+    "city_name": "淄博市",
+    "city_short": "淄博",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370300
+  },
+  {
+    "city_name": "枣庄市",
+    "city_short": "枣庄",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370400
+  },
+  {
+    "city_name": "东营市",
+    "city_short": "东营",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370500
+  },
+  {
+    "city_name": "烟台市",
+    "city_short": "烟台",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370600
+  },
+  {
+    "city_name": "潍坊市",
+    "city_short": "潍坊",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370700
+  },
+  {
+    "city_name": "济宁市",
+    "city_short": "济宁",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370800
+  },
+  {
+    "city_name": "泰安市",
+    "city_short": "泰安",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 370900
+  },
+  {
+    "city_name": "威海市",
+    "city_short": "威海",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371000
+  },
+  {
+    "city_name": "日照市",
+    "city_short": "日照",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371100
+  },
+  {
+    "city_name": "临沂市",
+    "city_short": "临沂",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371300
+  },
+  {
+    "city_name": "德州市",
+    "city_short": "德州",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371400
+  },
+  {
+    "city_name": "聊城市",
+    "city_short": "聊城",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371500
+  },
+  {
+    "city_name": "滨州市",
+    "city_short": "滨州",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371600
+  },
+  {
+    "city_name": "菏泽市",
+    "city_short": "菏泽",
+    "province": "山东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+    "adcode": 371700
+  },
+  {
+    "city_name": "郑州市",
+    "city_short": "郑州",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410100
+  },
+  {
+    "city_name": "开封市",
+    "city_short": "开封",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410200
+  },
+  {
+    "city_name": "洛阳市",
+    "city_short": "洛阳",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410300
+  },
+  {
+    "city_name": "平顶山市",
+    "city_short": "平顶山",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410400
+  },
+  {
+    "city_name": "安阳市",
+    "city_short": "安阳",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410500
+  },
+  {
+    "city_name": "鹤壁市",
+    "city_short": "鹤壁",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410600
+  },
+  {
+    "city_name": "新乡市",
+    "city_short": "新乡",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410700
+  },
+  {
+    "city_name": "焦作市",
+    "city_short": "焦作",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410800
+  },
+  {
+    "city_name": "濮阳市",
+    "city_short": "濮阳",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 410900
+  },
+  {
+    "city_name": "许昌市",
+    "city_short": "许昌",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411000
+  },
+  {
+    "city_name": "漯河市",
+    "city_short": "漯河",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411100
+  },
+  {
+    "city_name": "三门峡市",
+    "city_short": "三门峡",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411200
+  },
+  {
+    "city_name": "南阳市",
+    "city_short": "南阳",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411300
+  },
+  {
+    "city_name": "商丘市",
+    "city_short": "商丘",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411400
+  },
+  {
+    "city_name": "信阳市",
+    "city_short": "信阳",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411500
+  },
+  {
+    "city_name": "周口市",
+    "city_short": "周口",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411600
+  },
+  {
+    "city_name": "驻马店市",
+    "city_short": "驻马店",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 411700
+  },
+  {
+    "city_name": "济源市",
+    "city_short": "济源",
+    "province": "河南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json",
+    "adcode": 419001
+  },
+  {
+    "city_name": "武汉市",
+    "city_short": "武汉",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420100
+  },
+  {
+    "city_name": "黄石市",
+    "city_short": "黄石",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420200
+  },
+  {
+    "city_name": "十堰市",
+    "city_short": "十堰",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420300
+  },
+  {
+    "city_name": "宜昌市",
+    "city_short": "宜昌",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420500
+  },
+  {
+    "city_name": "襄阳市",
+    "city_short": "襄阳",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420600
+  },
+  {
+    "city_name": "鄂州市",
+    "city_short": "鄂州",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420700
+  },
+  {
+    "city_name": "荆门市",
+    "city_short": "荆门",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420800
+  },
+  {
+    "city_name": "孝感市",
+    "city_short": "孝感",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 420900
+  },
+  {
+    "city_name": "荆州市",
+    "city_short": "荆州",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 421000
+  },
+  {
+    "city_name": "黄冈市",
+    "city_short": "黄冈",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 421100
+  },
+  {
+    "city_name": "咸宁市",
+    "city_short": "咸宁",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 421200
+  },
+  {
+    "city_name": "随州市",
+    "city_short": "随州",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 421300
+  },
+  {
+    "city_name": "恩施土家族苗族自治州",
+    "city_short": "恩施土家族苗族自治州",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 422800
+  },
+  {
+    "city_name": "仙桃市",
+    "city_short": "仙桃",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 429004
+  },
+  {
+    "city_name": "潜江市",
+    "city_short": "潜江",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 429005
+  },
+  {
+    "city_name": "天门市",
+    "city_short": "天门",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 429006
+  },
+  {
+    "city_name": "神农架林区",
+    "city_short": "神农架林区",
+    "province": "湖北",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+    "adcode": 429021
+  },
+  {
+    "city_name": "长沙市",
+    "city_short": "长沙",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430100
+  },
+  {
+    "city_name": "株洲市",
+    "city_short": "株洲",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430200
+  },
+  {
+    "city_name": "湘潭市",
+    "city_short": "湘潭",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430300
+  },
+  {
+    "city_name": "衡阳市",
+    "city_short": "衡阳",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430400
+  },
+  {
+    "city_name": "邵阳市",
+    "city_short": "邵阳",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430500
+  },
+  {
+    "city_name": "岳阳市",
+    "city_short": "岳阳",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430600
+  },
+  {
+    "city_name": "常德市",
+    "city_short": "常德",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430700
+  },
+  {
+    "city_name": "张家界市",
+    "city_short": "张家界",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430800
+  },
+  {
+    "city_name": "益阳市",
+    "city_short": "益阳",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 430900
+  },
+  {
+    "city_name": "郴州市",
+    "city_short": "郴州",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 431000
+  },
+  {
+    "city_name": "永州市",
+    "city_short": "永州",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 431100
+  },
+  {
+    "city_name": "怀化市",
+    "city_short": "怀化",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 431200
+  },
+  {
+    "city_name": "娄底市",
+    "city_short": "娄底",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 431300
+  },
+  {
+    "city_name": "湘西土家族苗族自治州",
+    "city_short": "湘西土家族苗族自治州",
+    "province": "湖南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+    "adcode": 433100
+  },
+  {
+    "city_name": "广州市",
+    "city_short": "广州",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440100
+  },
+  {
+    "city_name": "韶关市",
+    "city_short": "韶关",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440200
+  },
+  {
+    "city_name": "深圳市",
+    "city_short": "深圳",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440300
+  },
+  {
+    "city_name": "珠海市",
+    "city_short": "珠海",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440400
+  },
+  {
+    "city_name": "汕头市",
+    "city_short": "汕头",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440500
+  },
+  {
+    "city_name": "佛山市",
+    "city_short": "佛山",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440600
+  },
+  {
+    "city_name": "江门市",
+    "city_short": "江门",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440700
+  },
+  {
+    "city_name": "湛江市",
+    "city_short": "湛江",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440800
+  },
+  {
+    "city_name": "茂名市",
+    "city_short": "茂名",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 440900
+  },
+  {
+    "city_name": "肇庆市",
+    "city_short": "肇庆",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441200
+  },
+  {
+    "city_name": "惠州市",
+    "city_short": "惠州",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441300
+  },
+  {
+    "city_name": "梅州市",
+    "city_short": "梅州",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441400
+  },
+  {
+    "city_name": "汕尾市",
+    "city_short": "汕尾",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441500
+  },
+  {
+    "city_name": "河源市",
+    "city_short": "河源",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441600
+  },
+  {
+    "city_name": "阳江市",
+    "city_short": "阳江",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441700
+  },
+  {
+    "city_name": "清远市",
+    "city_short": "清远",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441800
+  },
+  {
+    "city_name": "东莞市",
+    "city_short": "东莞",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 441900
+  },
+  {
+    "city_name": "中山市",
+    "city_short": "中山",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 442000
+  },
+  {
+    "city_name": "潮州市",
+    "city_short": "潮州",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 445100
+  },
+  {
+    "city_name": "揭阳市",
+    "city_short": "揭阳",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 445200
+  },
+  {
+    "city_name": "云浮市",
+    "city_short": "云浮",
+    "province": "广东",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+    "adcode": 445300
+  },
+  {
+    "city_name": "南宁市",
+    "city_short": "南宁",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450100
+  },
+  {
+    "city_name": "柳州市",
+    "city_short": "柳州",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450200
+  },
+  {
+    "city_name": "桂林市",
+    "city_short": "桂林",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450300
+  },
+  {
+    "city_name": "梧州市",
+    "city_short": "梧州",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450400
+  },
+  {
+    "city_name": "北海市",
+    "city_short": "北海",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450500
+  },
+  {
+    "city_name": "防城港市",
+    "city_short": "防城港",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450600
+  },
+  {
+    "city_name": "钦州市",
+    "city_short": "钦州",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450700
+  },
+  {
+    "city_name": "贵港市",
+    "city_short": "贵港",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450800
+  },
+  {
+    "city_name": "玉林市",
+    "city_short": "玉林",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 450900
+  },
+  {
+    "city_name": "百色市",
+    "city_short": "百色",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 451000
+  },
+  {
+    "city_name": "贺州市",
+    "city_short": "贺州",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 451100
+  },
+  {
+    "city_name": "河池市",
+    "city_short": "河池",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 451200
+  },
+  {
+    "city_name": "来宾市",
+    "city_short": "来宾",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 451300
+  },
+  {
+    "city_name": "崇左市",
+    "city_short": "崇左",
+    "province": "广西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json",
+    "adcode": 451400
+  },
+  {
+    "city_name": "海口市",
+    "city_short": "海口",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 460100
+  },
+  {
+    "city_name": "三亚市",
+    "city_short": "三亚",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 460200
+  },
+  {
+    "city_name": "三沙市",
+    "city_short": "三沙",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 460300
+  },
+  {
+    "city_name": "儋州市",
+    "city_short": "儋州",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 460400
+  },
+  {
+    "city_name": "五指山市",
+    "city_short": "五指山",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469001
+  },
+  {
+    "city_name": "琼海市",
+    "city_short": "琼海",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469002
+  },
+  {
+    "city_name": "文昌市",
+    "city_short": "文昌",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469005
+  },
+  {
+    "city_name": "万宁市",
+    "city_short": "万宁",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469006
+  },
+  {
+    "city_name": "东方市",
+    "city_short": "东方",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469007
+  },
+  {
+    "city_name": "定安县",
+    "city_short": "定安县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469021
+  },
+  {
+    "city_name": "屯昌县",
+    "city_short": "屯昌县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469022
+  },
+  {
+    "city_name": "澄迈县",
+    "city_short": "澄迈县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469023
+  },
+  {
+    "city_name": "临高县",
+    "city_short": "临高县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469024
+  },
+  {
+    "city_name": "白沙黎族自治县",
+    "city_short": "白沙黎族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469025
+  },
+  {
+    "city_name": "昌江黎族自治县",
+    "city_short": "昌江黎族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469026
+  },
+  {
+    "city_name": "乐东黎族自治县",
+    "city_short": "乐东黎族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469027
+  },
+  {
+    "city_name": "陵水黎族自治县",
+    "city_short": "陵水黎族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469028
+  },
+  {
+    "city_name": "保亭黎族苗族自治县",
+    "city_short": "保亭黎族苗族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469029
+  },
+  {
+    "city_name": "琼中黎族苗族自治县",
+    "city_short": "琼中黎族苗族自治县",
+    "province": "海南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json",
+    "adcode": 469030
+  },
+  {
+    "city_name": "万州区",
+    "city_short": "万州区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500101
+  },
+  {
+    "city_name": "涪陵区",
+    "city_short": "涪陵区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500102
+  },
+  {
+    "city_name": "渝中区",
+    "city_short": "渝中区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500103
+  },
+  {
+    "city_name": "大渡口区",
+    "city_short": "大渡口区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500104
+  },
+  {
+    "city_name": "江北区",
+    "city_short": "江北区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500105
+  },
+  {
+    "city_name": "沙坪坝区",
+    "city_short": "沙坪坝区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500106
+  },
+  {
+    "city_name": "九龙坡区",
+    "city_short": "九龙坡区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500107
+  },
+  {
+    "city_name": "南岸区",
+    "city_short": "南岸区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500108
+  },
+  {
+    "city_name": "北碚区",
+    "city_short": "北碚区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500109
+  },
+  {
+    "city_name": "綦江区",
+    "city_short": "綦江区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500110
+  },
+  {
+    "city_name": "大足区",
+    "city_short": "大足区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500111
+  },
+  {
+    "city_name": "渝北区",
+    "city_short": "渝北区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500112
+  },
+  {
+    "city_name": "巴南区",
+    "city_short": "巴南区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500113
+  },
+  {
+    "city_name": "黔江区",
+    "city_short": "黔江区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500114
+  },
+  {
+    "city_name": "长寿区",
+    "city_short": "长寿区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500115
+  },
+  {
+    "city_name": "江津区",
+    "city_short": "江津区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500116
+  },
+  {
+    "city_name": "合川区",
+    "city_short": "合川区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500117
+  },
+  {
+    "city_name": "永川区",
+    "city_short": "永川区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500118
+  },
+  {
+    "city_name": "南川区",
+    "city_short": "南川区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500119
+  },
+  {
+    "city_name": "璧山区",
+    "city_short": "璧山区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500120
+  },
+  {
+    "city_name": "铜梁区",
+    "city_short": "铜梁区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500151
+  },
+  {
+    "city_name": "潼南区",
+    "city_short": "潼南区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500152
+  },
+  {
+    "city_name": "荣昌区",
+    "city_short": "荣昌区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500153
+  },
+  {
+    "city_name": "开州区",
+    "city_short": "开州区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500154
+  },
+  {
+    "city_name": "梁平区",
+    "city_short": "梁平区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500155
+  },
+  {
+    "city_name": "武隆区",
+    "city_short": "武隆区",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500156
+  },
+  {
+    "city_name": "城口县",
+    "city_short": "城口县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500229
+  },
+  {
+    "city_name": "丰都县",
+    "city_short": "丰都县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500230
+  },
+  {
+    "city_name": "垫江县",
+    "city_short": "垫江县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500231
+  },
+  {
+    "city_name": "忠县",
+    "city_short": "忠县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500233
+  },
+  {
+    "city_name": "云阳县",
+    "city_short": "云阳县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500235
+  },
+  {
+    "city_name": "奉节县",
+    "city_short": "奉节县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500236
+  },
+  {
+    "city_name": "巫山县",
+    "city_short": "巫山县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500237
+  },
+  {
+    "city_name": "巫溪县",
+    "city_short": "巫溪县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500238
+  },
+  {
+    "city_name": "石柱土家族自治县",
+    "city_short": "石柱土家族自治县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500240
+  },
+  {
+    "city_name": "秀山土家族苗族自治县",
+    "city_short": "秀山土家族苗族自治县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500241
+  },
+  {
+    "city_name": "酉阳土家族苗族自治县",
+    "city_short": "酉阳土家族苗族自治县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500242
+  },
+  {
+    "city_name": "彭水苗族土家族自治县",
+    "city_short": "彭水苗族土家族自治县",
+    "province": "重庆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "adcode": 500243
+  },
+  {
+    "city_name": "成都市",
+    "city_short": "成都",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510100
+  },
+  {
+    "city_name": "自贡市",
+    "city_short": "自贡",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510300
+  },
+  {
+    "city_name": "攀枝花市",
+    "city_short": "攀枝花",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510400
+  },
+  {
+    "city_name": "泸州市",
+    "city_short": "泸州",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510500
+  },
+  {
+    "city_name": "德阳市",
+    "city_short": "德阳",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510600
+  },
+  {
+    "city_name": "绵阳市",
+    "city_short": "绵阳",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510700
+  },
+  {
+    "city_name": "广元市",
+    "city_short": "广元",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510800
+  },
+  {
+    "city_name": "遂宁市",
+    "city_short": "遂宁",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 510900
+  },
+  {
+    "city_name": "内江市",
+    "city_short": "内江",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511000
+  },
+  {
+    "city_name": "乐山市",
+    "city_short": "乐山",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511100
+  },
+  {
+    "city_name": "南充市",
+    "city_short": "南充",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511300
+  },
+  {
+    "city_name": "眉山市",
+    "city_short": "眉山",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511400
+  },
+  {
+    "city_name": "宜宾市",
+    "city_short": "宜宾",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511500
+  },
+  {
+    "city_name": "广安市",
+    "city_short": "广安",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511600
+  },
+  {
+    "city_name": "达州市",
+    "city_short": "达州",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511700
+  },
+  {
+    "city_name": "雅安市",
+    "city_short": "雅安",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511800
+  },
+  {
+    "city_name": "巴中市",
+    "city_short": "巴中",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 511900
+  },
+  {
+    "city_name": "资阳市",
+    "city_short": "资阳",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 512000
+  },
+  {
+    "city_name": "阿坝藏族羌族自治州",
+    "city_short": "阿坝藏族羌族自治州",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 513200
+  },
+  {
+    "city_name": "甘孜藏族自治州",
+    "city_short": "甘孜藏族自治州",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 513300
+  },
+  {
+    "city_name": "凉山彝族自治州",
+    "city_short": "凉山彝族自治州",
+    "province": "四川",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+    "adcode": 513400
+  },
+  {
+    "city_name": "贵阳市",
+    "city_short": "贵阳",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520100
+  },
+  {
+    "city_name": "六盘水市",
+    "city_short": "六盘水",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520200
+  },
+  {
+    "city_name": "遵义市",
+    "city_short": "遵义",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520300
+  },
+  {
+    "city_name": "安顺市",
+    "city_short": "安顺",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520400
+  },
+  {
+    "city_name": "毕节市",
+    "city_short": "毕节",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520500
+  },
+  {
+    "city_name": "铜仁市",
+    "city_short": "铜仁",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 520600
+  },
+  {
+    "city_name": "黔西南布依族苗族自治州",
+    "city_short": "黔西南布依族苗族自治州",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 522300
+  },
+  {
+    "city_name": "黔东南苗族侗族自治州",
+    "city_short": "黔东南苗族侗族自治州",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 522600
+  },
+  {
+    "city_name": "黔南布依族苗族自治州",
+    "city_short": "黔南布依族苗族自治州",
+    "province": "贵州",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/520000_full.json",
+    "adcode": 522700
+  },
+  {
+    "city_name": "昆明市",
+    "city_short": "昆明",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530100
+  },
+  {
+    "city_name": "曲靖市",
+    "city_short": "曲靖",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530300
+  },
+  {
+    "city_name": "玉溪市",
+    "city_short": "玉溪",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530400
+  },
+  {
+    "city_name": "保山市",
+    "city_short": "保山",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530500
+  },
+  {
+    "city_name": "昭通市",
+    "city_short": "昭通",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530600
+  },
+  {
+    "city_name": "丽江市",
+    "city_short": "丽江",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530700
+  },
+  {
+    "city_name": "普洱市",
+    "city_short": "普洱",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530800
+  },
+  {
+    "city_name": "临沧市",
+    "city_short": "临沧",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 530900
+  },
+  {
+    "city_name": "楚雄彝族自治州",
+    "city_short": "楚雄彝族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 532300
+  },
+  {
+    "city_name": "红河哈尼族彝族自治州",
+    "city_short": "红河哈尼族彝族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 532500
+  },
+  {
+    "city_name": "文山壮族苗族自治州",
+    "city_short": "文山壮族苗族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 532600
+  },
+  {
+    "city_name": "西双版纳傣族自治州",
+    "city_short": "西双版纳傣族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 532800
+  },
+  {
+    "city_name": "大理白族自治州",
+    "city_short": "大理白族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 532900
+  },
+  {
+    "city_name": "德宏傣族景颇族自治州",
+    "city_short": "德宏傣族景颇族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 533100
+  },
+  {
+    "city_name": "怒江傈僳族自治州",
+    "city_short": "怒江傈僳族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 533300
+  },
+  {
+    "city_name": "迪庆藏族自治州",
+    "city_short": "迪庆藏族自治州",
+    "province": "云南",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/530000_full.json",
+    "adcode": 533400
+  },
+  {
+    "city_name": "拉萨市",
+    "city_short": "拉萨",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540100
+  },
+  {
+    "city_name": "日喀则市",
+    "city_short": "日喀则",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540200
+  },
+  {
+    "city_name": "昌都市",
+    "city_short": "昌都",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540300
+  },
+  {
+    "city_name": "林芝市",
+    "city_short": "林芝",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540400
+  },
+  {
+    "city_name": "山南市",
+    "city_short": "山南",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540500
+  },
+  {
+    "city_name": "那曲市",
+    "city_short": "那曲",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 540600
+  },
+  {
+    "city_name": "阿里地区",
+    "city_short": "阿里地区",
+    "province": "西藏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/540000_full.json",
+    "adcode": 542500
+  },
+  {
+    "city_name": "西安市",
+    "city_short": "西安",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610100
+  },
+  {
+    "city_name": "铜川市",
+    "city_short": "铜川",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610200
+  },
+  {
+    "city_name": "宝鸡市",
+    "city_short": "宝鸡",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610300
+  },
+  {
+    "city_name": "咸阳市",
+    "city_short": "咸阳",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610400
+  },
+  {
+    "city_name": "渭南市",
+    "city_short": "渭南",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610500
+  },
+  {
+    "city_name": "延安市",
+    "city_short": "延安",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610600
+  },
+  {
+    "city_name": "汉中市",
+    "city_short": "汉中",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610700
+  },
+  {
+    "city_name": "榆林市",
+    "city_short": "榆林",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610800
+  },
+  {
+    "city_name": "安康市",
+    "city_short": "安康",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 610900
+  },
+  {
+    "city_name": "商洛市",
+    "city_short": "商洛",
+    "province": "陕西",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+    "adcode": 611000
+  },
+  {
+    "city_name": "兰州市",
+    "city_short": "兰州",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620100
+  },
+  {
+    "city_name": "嘉峪关市",
+    "city_short": "嘉峪关",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620200
+  },
+  {
+    "city_name": "金昌市",
+    "city_short": "金昌",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620300
+  },
+  {
+    "city_name": "白银市",
+    "city_short": "白银",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620400
+  },
+  {
+    "city_name": "天水市",
+    "city_short": "天水",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620500
+  },
+  {
+    "city_name": "武威市",
+    "city_short": "武威",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620600
+  },
+  {
+    "city_name": "张掖市",
+    "city_short": "张掖",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620700
+  },
+  {
+    "city_name": "平凉市",
+    "city_short": "平凉",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620800
+  },
+  {
+    "city_name": "酒泉市",
+    "city_short": "酒泉",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 620900
+  },
+  {
+    "city_name": "庆阳市",
+    "city_short": "庆阳",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 621000
+  },
+  {
+    "city_name": "定西市",
+    "city_short": "定西",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 621100
+  },
+  {
+    "city_name": "陇南市",
+    "city_short": "陇南",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 621200
+  },
+  {
+    "city_name": "临夏回族自治州",
+    "city_short": "临夏回族自治州",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 622900
+  },
+  {
+    "city_name": "甘南藏族自治州",
+    "city_short": "甘南藏族自治州",
+    "province": "甘肃",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json",
+    "adcode": 623000
+  },
+  {
+    "city_name": "西宁市",
+    "city_short": "西宁",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 630100
+  },
+  {
+    "city_name": "海东市",
+    "city_short": "海东",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 630200
+  },
+  {
+    "city_name": "海北藏族自治州",
+    "city_short": "海北藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632200
+  },
+  {
+    "city_name": "黄南藏族自治州",
+    "city_short": "黄南藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632300
+  },
+  {
+    "city_name": "海南藏族自治州",
+    "city_short": "海南藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632500
+  },
+  {
+    "city_name": "果洛藏族自治州",
+    "city_short": "果洛藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632600
+  },
+  {
+    "city_name": "玉树藏族自治州",
+    "city_short": "玉树藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632700
+  },
+  {
+    "city_name": "海西蒙古族藏族自治州",
+    "city_short": "海西蒙古族藏族自治州",
+    "province": "青海",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/630000_full.json",
+    "adcode": 632800
+  },
+  {
+    "city_name": "银川市",
+    "city_short": "银川",
+    "province": "宁夏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/640000_full.json",
+    "adcode": 640100
+  },
+  {
+    "city_name": "石嘴山市",
+    "city_short": "石嘴山",
+    "province": "宁夏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/640000_full.json",
+    "adcode": 640200
+  },
+  {
+    "city_name": "吴忠市",
+    "city_short": "吴忠",
+    "province": "宁夏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/640000_full.json",
+    "adcode": 640300
+  },
+  {
+    "city_name": "固原市",
+    "city_short": "固原",
+    "province": "宁夏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/640000_full.json",
+    "adcode": 640400
+  },
+  {
+    "city_name": "中卫市",
+    "city_short": "中卫",
+    "province": "宁夏",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/640000_full.json",
+    "adcode": 640500
+  },
+  {
+    "city_name": "乌鲁木齐市",
+    "city_short": "乌鲁木齐",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 650100
+  },
+  {
+    "city_name": "克拉玛依市",
+    "city_short": "克拉玛依",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 650200
+  },
+  {
+    "city_name": "吐鲁番市",
+    "city_short": "吐鲁番",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 650400
+  },
+  {
+    "city_name": "哈密市",
+    "city_short": "哈密",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 650500
+  },
+  {
+    "city_name": "昌吉回族自治州",
+    "city_short": "昌吉回族自治州",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 652300
+  },
+  {
+    "city_name": "博尔塔拉蒙古自治州",
+    "city_short": "博尔塔拉蒙古自治州",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 652700
+  },
+  {
+    "city_name": "巴音郭楞蒙古自治州",
+    "city_short": "巴音郭楞蒙古自治州",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 652800
+  },
+  {
+    "city_name": "阿克苏地区",
+    "city_short": "阿克苏地区",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 652900
+  },
+  {
+    "city_name": "克孜勒苏柯尔克孜自治州",
+    "city_short": "克孜勒苏柯尔克孜自治州",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 653000
+  },
+  {
+    "city_name": "喀什地区",
+    "city_short": "喀什地区",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 653100
+  },
+  {
+    "city_name": "和田地区",
+    "city_short": "和田地区",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 653200
+  },
+  {
+    "city_name": "伊犁哈萨克自治州",
+    "city_short": "伊犁哈萨克自治州",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 654000
+  },
+  {
+    "city_name": "塔城地区",
+    "city_short": "塔城地区",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 654200
+  },
+  {
+    "city_name": "阿勒泰地区",
+    "city_short": "阿勒泰地区",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 654300
+  },
+  {
+    "city_name": "石河子市",
+    "city_short": "石河子",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659001
+  },
+  {
+    "city_name": "阿拉尔市",
+    "city_short": "阿拉尔",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659002
+  },
+  {
+    "city_name": "图木舒克市",
+    "city_short": "图木舒克",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659003
+  },
+  {
+    "city_name": "五家渠市",
+    "city_short": "五家渠",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659004
+  },
+  {
+    "city_name": "北屯市",
+    "city_short": "北屯",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659005
+  },
+  {
+    "city_name": "铁门关市",
+    "city_short": "铁门关",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659006
+  },
+  {
+    "city_name": "双河市",
+    "city_short": "双河",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659007
+  },
+  {
+    "city_name": "可克达拉市",
+    "city_short": "可克达拉",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659008
+  },
+  {
+    "city_name": "昆玉市",
+    "city_short": "昆玉",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659009
+  },
+  {
+    "city_name": "胡杨河市",
+    "city_short": "胡杨河",
+    "province": "新疆",
+    "source_url": "https://geo.datav.aliyun.com/areas_v3/bound/650000_full.json",
+    "adcode": 659010
+  }
+]
