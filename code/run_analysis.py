@@ -110,6 +110,37 @@ for i, (terms, fe) in enumerate(models, 1):
     print(json.dumps({'model': f'M{i}', **results['main'][f'M{i}']['coefficients'][DTD]}), flush=True)
 results['main']['M5']['wild_cluster'] = wild_cluster(*primary_fit, DTD)
 
+
+# R3 diagnostic. Keep M5's original exposure units across omissions.
+omissions = []
+base = results['main']['M5']['coefficients'][DTD]['b']
+for code, block in primary.groupby('code', sort=True):
+    keep = primary.loc[primary.code != code]
+    fit, kept, _ = estimate(keep, [DTD] + CONTROLS, fe='both', cluster='code')
+    assert len(block) == 7 and len(kept) == 126 and kept.code.nunique() == 18
+    assert fit.df_resid_inference == 17 and set(kept.year) == set(primary.year)
+    coef = packed(fit, kept, [DTD])['coefficients'][DTD]
+    # Independent within transformation checks the refit on the balanced panel.
+    z = kept[[Y, DTD] + CONTROLS]
+    within = z - z.groupby(kept.code).transform('mean') - z.groupby(kept.year).transform('mean') + z.mean()
+    verify = np.linalg.lstsq(within[[DTD] + CONTROLS], within[Y], rcond=None)[0][0]
+    assert abs(verify - coef['b']) < 1e-10
+    omissions.append(dict(omitted_code=code, sector=block.sector.iloc[0], n=len(kept),
+                          firms=kept.code.nunique(), **coef, difference=coef['b']-base))
+influence = pd.DataFrame(omissions)
+assert len(influence) == influence.omitted_code.nunique() == 19
+influence.to_csv(OUT / 'leave_one_firm_out.csv', index=False, encoding='utf-8-sig')
+
+
+# Descriptive sector fits. Group-specific controls and year effects differ from a pooled interaction.
+sector_rows = []
+for sector, part in primary.groupby('sector', sort=True):
+    fit, kept, _ = estimate(part, [DTD] + CONTROLS)
+    assert len(kept) == 7 * kept.code.nunique() == {'PV': 77, 'Wind': 56}[sector]
+    sector_rows.append(dict(sector=sector, n=len(kept), firms=kept.code.nunique(),
+                            **packed(fit, kept, [DTD])['coefficients'][DTD]))
+pd.DataFrame(sector_rows).to_csv(OUT / 'sector_fits.csv', index=False)
+
 for key, frame, terms, outcome, fe, cluster in [
     ('narrow_dictionary', primary, ['dtd_narrow_l2_z'] + CONTROLS, Y, 'both', 'code'),
     ('broader_candidate_cohort', data, [DTD] + CONTROLS, Y, 'both', 'code'),

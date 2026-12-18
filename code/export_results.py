@@ -185,7 +185,7 @@ def publish(key,title,frame,notes):
            ' & '.join(esc(c) for c in frame.columns)+r' \\',r'\midrule']
     lines += [' & '.join(esc(v) for v in row)+r' \\' for row in frame.itertuples(index=False,name=None)]
     lines += [r'\bottomrule',r'\end{tabular}',r'\end{adjustbox}',
-              r'\begin{adjustwidth}{0cm}{0cm}\footnotesize '+notes+r'\end{adjustwidth}',r'\end{table}']
+              r'\end{table}']
     content='\n'.join(lines)+'\n'
     (TABLES/(key+'.tex')).write_text(content,encoding='utf-8')
     TABLE_TEX[key]=content
