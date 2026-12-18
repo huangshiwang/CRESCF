@@ -1,0 +1,37 @@
+﻿code,sector,business,share,source,decision,pages
+000809,Wind,Land and municipal services,,not separately quantified,Other,9;12
+000821,PV,Packaging and industrial machinery,,not separately quantified,Other,9;16
+002056,PV,Magnetic materials and PV products,44.10,partial component,Mixed,10;19
+002079,PV,Electronics and solar silver paste,24.00,partial component,Mixed,10;16
+002129,PV,PV materials and generation,89.21,reported,Include,11;18
+002150,PV,Tool cabinets and electrical controls,,not separately quantified,Other,9;14
+002202,Wind,Wind turbines and services,84.81,reported,Include,9;19
+002459,PV,Railway and bridge lifting equipment,,not separately quantified,Other,9;13
+002487,Wind,Wind towers and steel structures,86.00,reported,Include,11;14
+002506,PV,Solar cells and modules,100.00,reported,Include,11;21
+002531,Wind,Wind towers and components,95.32,reported,Include,10;14
+002623,PV,Solar glass,70.01,reported,Include,10;17
+300051,PV,Software and online services,,not separately quantified,Other,9
+300080,PV,Wafer cutting and recycling,50.91,derived,Include,10;17
+300093,PV,Safety and fireproof glass,0.37,partial component,Other,8;13
+300118,PV,Solar cells and modules,57.43,reported,Include,9;13
+300129,Wind,Wind towers and offshore equipment,91.58,reported,Include,10
+300185,Wind,Castings and wind shafts,31.95,partial component,Mixed,9;14
+300274,PV,PV inverters and integration,96.68,reported,Include,10;16
+300316,PV,Crystal growth equipment,14.28,partial component,Mixed,9;13
+300345,PV,Grinding materials and coatings,,not separately quantified,Other,11;15
+300393,PV,PV backsheets and cells,100.00,reported,Include,12;19
+300443,Wind,Wind turbine shafts,92.78,reported,Include,11;14
+300569,Wind,Wind towers,99.33,reported,Include,10;14
+600072,Wind,Engineering and ship components,,not separately quantified,Other,9;12
+600207,PV,PV glass and gas supply,59.31,derived,Include,4;6;10
+600438,PV,"Agriculture, feed and PV",28.34,partial component,Other,5;11;14
+600481,PV,Heating and cooling equipment,,not separately quantified,Other,8;12
+600537,PV,Solar modules and cells,95.16,derived,Include,4;6;10
+600732,PV,Real estate,,not separately quantified,Other,9;13
+601012,PV,Monocrystalline solar products,100.00,derived,Include,8;12;18
+601218,Wind,Wind turbine hubs and bases,98.20,derived,Include,5;7;11
+603218,Wind,Wind power castings,73.31,derived,Include,5;8;14
+603398,PV,Toys and moulds,,not separately quantified,Other,8;15
+603778,PV,Landscaping and design,,not separately quantified,Other,9;15
+603806,PV,PV encapsulation film,86.33,derived,Include,6;8;12
